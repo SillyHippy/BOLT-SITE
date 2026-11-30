@@ -508,6 +508,22 @@ select.input-field {
   padding-top: calc(3.5rem + env(safe-area-inset-top, 0px) + 1rem);
 }
 
+/* Bare-article family (2026-11-30): the <article> itself carries py-8/py-12
+   and opens with the breadcrumb <header>. Its 3rem top padding put the
+   breadcrumb ~9px under the fixed nav. Clearance rides on the header's own
+   margin so hero-family articles (which open with a Quick Answer box or h2
+   after a self-padded hero) can never be double-padded by this rule. */
+.blog-shell article.py-8 > header:first-child,
+.blog-shell article.py-12 > header:first-child {
+  margin-top: calc(1.5rem + env(safe-area-inset-top, 0px));
+}
+
+/* Category index pages: the first section's inner div is the only 3rem-padded
+   row under the nav; later sections are mid-page and must keep py-12. */
+.blog-shell main > section:first-child > div.py-12 {
+  padding-top: calc(3.5rem + env(safe-area-inset-top, 0px) + 1rem) !important;
+}
+
 @media (max-width: 640px) {
   /* Compact, readable comparison tables on phones (no tap-target or zoom changes). */
   .blog-shell main table :is(th, td) {
@@ -715,5 +731,26 @@ select.input-field {
   .blog-shell section[class*="py-24"] {
     padding-top: 4rem !important;
     padding-bottom: 1.25rem !important;
+  }
+}
+
+/* ── Quick Answer heading icon + header gap (2026-11-30) ─────────────────────
+   QA-style h2 headings use flex items-center with an icon + long text; on a
+   phone the text wraps to 3 lines and the icon floats centered beside the
+   MIDDLE line (orphaned look). Top-align the flex row so the icon sits beside
+   line 1. Also the article header's mb-10 + box my-8 stacked into a ~72px
+   blank gap between the meta row and the Quick Answer box. */
+@media (max-width: 640px) {
+  .blog-shell article h2[class*="items-center"] {
+    align-items: flex-start !important;
+  }
+  .blog-shell article h2[class*="items-center"] > svg {
+    margin-top: 0.2em !important;
+  }
+  .blog-shell article > header.mb-10 {
+    margin-bottom: 1rem !important;
+  }
+  .blog-shell article > header.mb-10 + div.my-8 {
+    margin-top: 0.75rem !important;
   }
 }
