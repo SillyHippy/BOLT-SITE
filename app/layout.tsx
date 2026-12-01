@@ -157,7 +157,13 @@ export default function RootLayout({
           />
         </noscript>
         {children}
-        
+
+        {/* Bottom clearance so the fixed mobile CTA bar never covers the last line of page content */}
+        <div
+          aria-hidden="true"
+          className="h-24 md:hidden"
+          style={{ paddingBottom: 'env(safe-area-inset-bottom, 0px)' }}
+        />
         <StickyMobileCTA />
       </body>
     </html>

@@ -754,3 +754,8 @@ select.input-field {
     margin-top: 0.75rem !important;
   }
 }
+
+/* Safe-area bottom padding (used by the sticky mobile CTA phone line; Tailwind has no such default utility) */
+.pb-safe {
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
