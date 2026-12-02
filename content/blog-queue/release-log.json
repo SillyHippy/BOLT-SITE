@@ -6516,6 +6516,44 @@
       },
       "warnings": [],
       "mode": "published"
+    },
+    {
+      "slug": "verify-service-process-completed-correctly-oklahoma",
+      "title": "Verify Service of Process Was Completed Correctly Oklahoma",
+      "category": "Process Serving",
+      "releasedAt": "2026-12-02T12:46:31.272Z",
+      "releaseDate": "2026-12-02",
+      "quality": {
+        "words": 4020,
+        "headings": 25,
+        "paragraphs": 40
+      },
+      "images": {
+        "referenced": [],
+        "copiedBySlugCount": 0
+      },
+      "warnings": [],
+      "mode": "published"
+    },
+    {
+      "slug": "weather-seasonal-events-affect-process-serving-oklahoma",
+      "title": "Weather & Seasonal Effects on Oklahoma Process Serving",
+      "category": "Process Serving",
+      "releasedAt": "2026-12-02T12:46:31.275Z",
+      "releaseDate": "2026-12-02",
+      "quality": {
+        "words": 4684,
+        "headings": 26,
+        "paragraphs": 54
+      },
+      "images": {
+        "referenced": [],
+        "copiedBySlugCount": 0
+      },
+      "warnings": [
+        "FAQ answers short: 1 answers under 20 words"
+      ],
+      "mode": "published"
     }
   ],
   "failures": [
