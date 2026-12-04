@@ -6554,6 +6554,42 @@
         "FAQ answers short: 1 answers under 20 words"
       ],
       "mode": "published"
+    },
+    {
+      "slug": "what-to-expect-hiring-process-server-client-faq-oklahoma",
+      "title": "What to Expect When Hiring a Process Server in Oklahoma",
+      "category": "Process Serving",
+      "releasedAt": "2026-12-04T08:43:50.548Z",
+      "releaseDate": "2026-12-04",
+      "quality": {
+        "words": 4878,
+        "headings": 32,
+        "paragraphs": 48
+      },
+      "images": {
+        "referenced": [],
+        "copiedBySlugCount": 0
+      },
+      "warnings": [],
+      "mode": "published"
+    },
+    {
+      "slug": "serving-summons-answer-deadline-oklahoma",
+      "title": "What Happens After You're Served Papers in Oklahoma",
+      "category": "Process Serving",
+      "releasedAt": "2026-12-04T08:43:50.550Z",
+      "releaseDate": "2026-12-04",
+      "quality": {
+        "words": 2898,
+        "headings": 17,
+        "paragraphs": 25
+      },
+      "images": {
+        "referenced": [],
+        "copiedBySlugCount": 0
+      },
+      "warnings": [],
+      "mode": "published"
     }
   ],
   "failures": [
