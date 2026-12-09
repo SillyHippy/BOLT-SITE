@@ -6590,6 +6590,42 @@
       },
       "warnings": [],
       "mode": "published"
+    },
+    {
+      "slug": "default-judgment-oklahoma-avoid",
+      "title": "Default Judgment in Oklahoma: What It Is and How to Avoid It",
+      "category": "Process Serving",
+      "releasedAt": "2026-12-09T01:04:13.411Z",
+      "releaseDate": "2026-12-08",
+      "quality": {
+        "words": 2934,
+        "headings": 18,
+        "paragraphs": 28
+      },
+      "images": {
+        "referenced": [],
+        "copiedBySlugCount": 0
+      },
+      "warnings": [],
+      "mode": "published"
+    },
+    {
+      "slug": "writ-garnishment-execution-service-oklahoma",
+      "title": "Writ of Garnishment and Execution Service in Oklahoma",
+      "category": "Process Serving",
+      "releasedAt": "2026-12-09T01:04:13.413Z",
+      "releaseDate": "2026-12-08",
+      "quality": {
+        "words": 2916,
+        "headings": 22,
+        "paragraphs": 31
+      },
+      "images": {
+        "referenced": [],
+        "copiedBySlugCount": 0
+      },
+      "warnings": [],
+      "mode": "published"
     }
   ],
   "failures": [
