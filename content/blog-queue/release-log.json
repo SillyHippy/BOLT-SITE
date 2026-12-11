@@ -6626,6 +6626,42 @@
       },
       "warnings": [],
       "mode": "published"
+    },
+    {
+      "slug": "deposition-subpoena-witness-service-oklahoma",
+      "title": "Deposition and Subpoena Service in Oklahoma",
+      "category": "Process Serving",
+      "releasedAt": "2026-12-11T07:30:32.454Z",
+      "releaseDate": "2026-12-11",
+      "quality": {
+        "words": 2895,
+        "headings": 17,
+        "paragraphs": 24
+      },
+      "images": {
+        "referenced": [],
+        "copiedBySlugCount": 0
+      },
+      "warnings": [],
+      "mode": "published"
+    },
+    {
+      "slug": "probate-estate-process-serving-oklahoma",
+      "title": "Probate and Estate Process Serving in Oklahoma",
+      "category": "Process Serving",
+      "releasedAt": "2026-12-11T07:30:32.456Z",
+      "releaseDate": "2026-12-11",
+      "quality": {
+        "words": 2917,
+        "headings": 15,
+        "paragraphs": 27
+      },
+      "images": {
+        "referenced": [],
+        "copiedBySlugCount": 0
+      },
+      "warnings": [],
+      "mode": "published"
     }
   ],
   "failures": [
