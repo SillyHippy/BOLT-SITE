@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useRef, useCallback } from "react";
+import { useState, useRef, useCallback, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -10,8 +10,9 @@ const GOOGLE_APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwIiq716
 // ServeTracker intake relay (server-side holder of the scoped intake:write key; the key
 // itself never ships to the browser). RELAY_TOKEN is a shared secret that only authorizes
 // the relay to accept submissions — it is NOT the ServeTracker API key.
-const JLS_INTAKE_RELAY_URL = process.env.NEXT_PUBLIC_JLS_INTAKE_RELAY_URL || "https://intake-staging.daemoncloud.party/submit";
+const JLS_INTAKE_RELAY_URL = process.env.NEXT_PUBLIC_JLS_INTAKE_RELAY_URL || "https://sillyhippy.zo.space/api/service-request";
 const JLS_RELAY_TOKEN = process.env.NEXT_PUBLIC_JLS_RELAY_TOKEN || "staging_relay_token";
+const TURNSTILE_SITE_KEY = process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY || "0x4AAAAAAGxeSIUDEXIf6_RE";
 // ========================================
 
 const MAX_FILE_SIZE = 25 * 1024 * 1024; // 25MB — aligned with ServeTracker SaaS sniff limit
@@ -29,11 +30,51 @@ export function Footer() {
   const [showForm, setShowForm] = useState(false);
   const [submissionStatus, setSubmissionStatus] = useState("idle"); // 'idle', 'submitting', 'success', 'partial', 'error'
   const [honeypot, setHoneypot] = useState(""); // Spam protection - should stay empty
+  const [turnstileToken, setTurnstileToken] = useState("");
+  const turnstileRef = useRef<HTMLDivElement>(null);
   // Stable idempotency key per form mount: minted once when the Footer mounts, reused
   // for every submit attempt from this form instance so double-clicks collapse to one
   // case server-side (relay durable store). A NEW key is minted after a successful
   // submit (next legit submission must be allowed through).
   const idemKeyRef = useRef(`web-${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}`);
+
+  useEffect(() => {
+    if (!showForm) return;
+    const w = window as unknown as { turnstile?: { render: (el: HTMLElement, opts: Record<string, unknown>) => string; reset: (id?: string) => void; remove: (id?: string) => void } };
+    let widgetId: string | undefined;
+    const mount = () => {
+      if (!turnstileRef.current || !w.turnstile) return;
+      turnstileRef.current.innerHTML = "";
+      widgetId = w.turnstile.render(turnstileRef.current, {
+        sitekey: TURNSTILE_SITE_KEY,
+        callback: (token: string) => setTurnstileToken(token),
+        "expired-callback": () => setTurnstileToken(""),
+        "error-callback": () => setTurnstileToken(""),
+      });
+    };
+    if (w.turnstile) {
+      mount();
+    } else {
+      const existing = document.querySelector('script[data-jls-turnstile="1"]') as HTMLScriptElement | null;
+      if (existing) {
+        existing.addEventListener("load", mount);
+      } else {
+        const s = document.createElement("script");
+        s.src = "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit";
+        s.async = true;
+        s.dataset.jlsTurnstile = "1";
+        s.onload = mount;
+        document.head.appendChild(s);
+      }
+    }
+    return () => {
+      setTurnstileToken("");
+      try {
+        if (widgetId && w.turnstile) w.turnstile.remove(widgetId);
+      } catch { /* ignore */ }
+    };
+  }, [showForm]);
+
   
   // File upload states
   const [uploadFiles, setUploadFiles] = useState<UploadFile[]>([]);
@@ -309,9 +350,19 @@ export function Footer() {
         }
         intakePayload['_intake'] = 'true';
         intakePayload['_idem'] = idemKey;
+        if (!turnstileToken) {
+          setSubmissionStatus("error");
+          return;
+        }
+        intakePayload['cf-turnstile-response'] = turnstileToken;
         const intakeResp = await fetch(JLS_INTAKE_RELAY_URL, {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json', 'Idempotency-Key': idemKey, 'X-Relay-Token': JLS_RELAY_TOKEN },
+          headers: {
+            'Content-Type': 'application/json',
+            'Idempotency-Key': idemKey,
+            'X-Relay-Token': JLS_RELAY_TOKEN,
+            'CF-Turnstile-Response': turnstileToken,
+          },
           body: JSON.stringify(intakePayload),
         });
         const j = await intakeResp.json().catch(() => null);
@@ -700,6 +751,7 @@ export function Footer() {
                 </p>
 
                 <button 
+                <div ref={turnstileRef} className="my-4 flex justify-center min-h-[65px]" aria-label="Bot check" />
                   type="submit" 
                   disabled={submissionStatus === 'submitting'}
                   className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-md transition duration-300 disabled:bg-gray-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2"
