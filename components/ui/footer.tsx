@@ -750,8 +750,8 @@ export function Footer() {
                   Files will be securely uploaded to our system. You&apos;ll receive a confirmation email.
                 </p>
 
-                <button 
                 <div ref={turnstileRef} className="my-4 flex justify-center min-h-[65px]" aria-label="Bot check" />
+                <button 
                   type="submit" 
                   disabled={submissionStatus === 'submitting'}
                   className="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-md transition duration-300 disabled:bg-gray-400 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2"
