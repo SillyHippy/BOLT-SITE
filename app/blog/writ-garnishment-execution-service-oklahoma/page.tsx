@@ -107,7 +107,7 @@ export default function BlogPost() {
           image: 'https://justlegalsolutions.org/images/jls-logo.webp',
         }}
         faqItems={faqs}
-        keywords={
+        keywords={[
           'garnishment service Oklahoma',
           'legal support services',
           'writ of execution',
@@ -115,7 +115,7 @@ export default function BlogPost() {
           'skip tracing',
           'notary public',
           'Oklahoma courts'
-        }
+        ]}
       />
 
       <Navbar />
