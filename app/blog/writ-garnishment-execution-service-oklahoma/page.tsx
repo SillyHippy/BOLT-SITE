@@ -99,14 +99,6 @@ export default function BlogPost() {
           { name: 'Blog', item: 'https://justlegalsolutions.org/blog' },
           { name: 'Writ of Garnishment and Execution Service in Oklahoma', item: 'https://justlegalsolutions.org/blog/writ-garnishment-execution-service-oklahoma' }
         ]}
-        articleDetails={
-          headline: 'Writ of Garnishment and Execution Service in Oklahoma',
-          datePublished: '2026-12-08',
-          dateModified: '2026-12-08',
-          author: 'Just Legal Solutions Team',
-          
-          image: 'https://justlegalsolutions.org/images/jls-logo.webp'
-        }
         articleDetails={{
           headline: 'Writ of Garnishment and Execution Service in Oklahoma',
           datePublished: '2026-12-08',
