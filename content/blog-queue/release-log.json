@@ -6662,6 +6662,42 @@
       },
       "warnings": [],
       "mode": "published"
+    },
+    {
+      "slug": "serve-lawsuit-workplace-oklahoma",
+      "title": "How to Serve a Lawsuit at an Oklahoma Workplace",
+      "category": "Process Serving",
+      "releasedAt": "2026-12-16T07:14:09.987Z",
+      "releaseDate": "2026-12-16",
+      "quality": {
+        "words": 3011,
+        "headings": 18,
+        "paragraphs": 22
+      },
+      "images": {
+        "referenced": [],
+        "copiedBySlugCount": 0
+      },
+      "warnings": [],
+      "mode": "published"
+    },
+    {
+      "slug": "serve-legal-papers-apartment-complex-oklahoma",
+      "title": "Serving Papers at an Oklahoma Apartment Complex",
+      "category": "Process Serving",
+      "releasedAt": "2026-12-16T07:14:09.989Z",
+      "releaseDate": "2026-12-16",
+      "quality": {
+        "words": 3544,
+        "headings": 18,
+        "paragraphs": 28
+      },
+      "images": {
+        "referenced": [],
+        "copiedBySlugCount": 0
+      },
+      "warnings": [],
+      "mode": "published"
     }
   ],
   "failures": [
@@ -12486,6 +12522,19 @@
       ],
       "warnings": [],
       "checkedAt": "2026-07-28T16:28:10.622Z"
+    },
+    {
+      "slug": "serve-divorce-papers-spouse-moves-oklahoma-counties",
+      "title": "Serving Divorce Papers When a Spouse Moves Between Oklahoma Counties",
+      "category": "Process Serving",
+      "failedChecks": [
+        "SEO/schema: Missing metadata.keywords",
+        "SEO/schema: Missing metadata.robots",
+        "SEO/schema: Missing EEAT trust phrase about Oklahoma Title 12 O.S. 158.1.",
+        "SEO/schema: Missing EEAT geography/experience proof for all 77 Oklahoma counties."
+      ],
+      "warnings": [],
+      "checkedAt": "2026-12-16T07:14:09.976Z"
     }
   ]
 }
