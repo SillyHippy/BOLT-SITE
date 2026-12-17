@@ -6698,6 +6698,42 @@
       },
       "warnings": [],
       "mode": "published"
+    },
+    {
+      "slug": "serve-papers-sunday-oklahoma",
+      "title": "Can a Process Server Serve Papers on Sunday in Oklahoma?",
+      "category": "Process Serving",
+      "releasedAt": "2026-12-17T19:36:55.424Z",
+      "releaseDate": "2026-12-17",
+      "quality": {
+        "words": 3265,
+        "headings": 14,
+        "paragraphs": 38
+      },
+      "images": {
+        "referenced": [],
+        "copiedBySlugCount": 0
+      },
+      "warnings": [],
+      "mode": "published"
+    },
+    {
+      "slug": "evening-process-serving-oklahoma",
+      "title": "Evening Process Serving in Oklahoma: When the Defendant Works Days",
+      "category": "Process Serving",
+      "releasedAt": "2026-12-17T19:36:55.426Z",
+      "releaseDate": "2026-12-17",
+      "quality": {
+        "words": 3227,
+        "headings": 16,
+        "paragraphs": 29
+      },
+      "images": {
+        "referenced": [],
+        "copiedBySlugCount": 0
+      },
+      "warnings": [],
+      "mode": "published"
     }
   ],
   "failures": [
@@ -12535,6 +12571,19 @@
       ],
       "warnings": [],
       "checkedAt": "2026-12-16T07:14:09.976Z"
+    },
+    {
+      "slug": "serve-divorce-papers-spouse-moves-oklahoma-counties",
+      "title": "Serving Divorce Papers When a Spouse Moves Between Oklahoma Counties",
+      "category": "Process Serving",
+      "failedChecks": [
+        "SEO/schema: Missing metadata.keywords",
+        "SEO/schema: Missing metadata.robots",
+        "SEO/schema: Missing EEAT trust phrase about Oklahoma Title 12 O.S. 158.1.",
+        "SEO/schema: Missing EEAT geography/experience proof for all 77 Oklahoma counties."
+      ],
+      "warnings": [],
+      "checkedAt": "2026-12-17T19:36:55.406Z"
     }
   ]
 }
