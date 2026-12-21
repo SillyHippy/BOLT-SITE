@@ -7,7 +7,7 @@ const fs = require('fs');
 class SEOPerformanceBot {
   constructor() {
     this.baseUrl = 'https://justlegalsolutions.org';
-    this.indexNowKey = '6CC946BF0B766479F1E3E6C484F82A12';
+    this.indexNowKey = 'a1b2c3d4e5f6789012345678901234567890abcdef';
     this.metrics = {
       lastCheck: new Date(),
       sitemap: { status: 'unknown', lastUpdate: null },
@@ -40,7 +40,7 @@ class SEOPerformanceBot {
       const req = https.request(options, (res) => {
         console.log(`IndexNow Response: ${res.statusCode}`);
         this.metrics.indexNow.lastSubmission = new Date();
-        this.metrics.indexNow.status = res.statusCode === 202 ? 'success' : 'failed';
+        this.metrics.indexNow.status = (res.statusCode >= 200 && res.statusCode < 300) ? 'success' : 'failed';
         resolve(res.statusCode);
       });
 
