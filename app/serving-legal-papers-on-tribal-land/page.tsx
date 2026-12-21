@@ -127,7 +127,7 @@ export default function ServingLegalPapersOklahomaGuide() {
         pageDescription="Comprehensive roadmap for Oklahoma process servers working on state and tribal land, including Cherokee, Muscogee (Creek), and Choctaw Nation procedures."
         pageUrl="https://justlegalsolutions.org/serving-legal-papers-on-tribal-land"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Tribal Land Process Serving', 'Process Serving', 'Skip Tracing']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

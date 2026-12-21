@@ -278,7 +278,7 @@ export default function McclainCountyCountyPage() {
         title="Process Server McClain County, OK | Purcell"
         description="Licensed process server in McClain County, Oklahoma. Serving Purcell, Newcastle, and all surrounding communities."
         faqItems={pageFAQs.slice(0, 6)}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Counties', item: 'https://justlegalsolutions.org/counties' },

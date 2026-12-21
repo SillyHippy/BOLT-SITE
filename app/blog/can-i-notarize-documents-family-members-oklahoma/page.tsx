@@ -563,7 +563,7 @@ export default function BlogPost() {
         </article>
               <section className="bg-gray-100 rounded-lg p-6 mb-8">
           <h2 className="text-xl font-semibold mb-3">Transparent Pricing</h2>
-          <p className="text-gray-700">View our complete pricing for all service tiers on our <Link href="/pricing" className="text-blue-600 font-semibold">pricing page</Link>. No hidden fees — ever.</p>
+          <p className="text-gray-700">View our complete pricing for all service tiers on our <Link href="/pricing" className="text-blue-600 font-semibold">pricing page</Link>. All charges are disclosed upfront.</p>
         </section>
       </main>
 

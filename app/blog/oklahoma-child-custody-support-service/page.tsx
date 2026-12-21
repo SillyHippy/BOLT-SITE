@@ -86,7 +86,7 @@ export default function OklahomaChildCustodySupportService() {
         pageDescription="Learn how service of process works for child custody and support cases in Oklahoma. Covers modifications, paternity, DHS cases, and tribal court issues."
         pageUrl="https://justlegalsolutions.org/blog/oklahoma-child-custody-support-service"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Same-Day Service']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

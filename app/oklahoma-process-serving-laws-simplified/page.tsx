@@ -171,7 +171,7 @@ export default function OklahomaProcessServingLawsSimplified() {
         description="Oklahoma's process serving statutes (12 O.S. § 158.1, § 2004, § 2005) translated into simple, plain English. Understand licensing, service methods, and proof of service without legalese."
         breadcrumbs={breadcrumbItems}
         faqItems={faqItems}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         articleDetails={{
           headline:
             'Oklahoma Process Serving Laws Explained in Plain English',

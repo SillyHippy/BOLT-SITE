@@ -86,7 +86,7 @@ export default function ServeOutOfStateDefendantOklahoma() {
         pageDescription="Learn how to serve papers on an out-of-state defendant in Oklahoma. Covers long-arm statute, interstate service, Hague Convention, and practical solutions."
         pageUrl="https://justlegalsolutions.org/blog/serve-out-of-state-defendant-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Same-Day Service']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

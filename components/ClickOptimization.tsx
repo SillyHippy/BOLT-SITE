@@ -22,7 +22,7 @@ export default function ClickOptimization({
     "url": url,
     "image": image,
     "telephone": "+15393676832",
-    "priceRange": "$35-$265",
+    "priceRange": "$40-$295",
     "address": {
       "@type": "PostalAddress",
       "streetAddress": "564 E 138th PL",
@@ -55,11 +55,11 @@ export default function ClickOptimization({
         {
           "@type": "Offer",
           "url": "https://justlegalsolutions.org/services",
-          "price": "30.00",
+          "price": "40.00",
           "priceCurrency": "USD",
           "priceSpecification": {
             "@type": "PriceSpecification",
-            "price": "30.00",
+            "price": "40.00",
             "priceCurrency": "USD",
             "valueAddedTaxIncluded": false
           },
@@ -72,11 +72,11 @@ export default function ClickOptimization({
         {
           "@type": "Offer",
           "url": "https://justlegalsolutions.org/services",
-          "price": "60.00",
+          "price": "90.00",
           "priceCurrency": "USD",
           "priceSpecification": {
             "@type": "PriceSpecification",
-            "price": "60.00",
+            "price": "90.00",
             "priceCurrency": "USD",
             "valueAddedTaxIncluded": false
           },
@@ -89,11 +89,11 @@ export default function ClickOptimization({
         {
           "@type": "Offer",
           "url": "https://justlegalsolutions.org/services",
-          "price": "100.00",
+          "price": "130.00",
           "priceCurrency": "USD",
           "priceSpecification": {
             "@type": "PriceSpecification",
-            "price": "100.00",
+            "price": "130.00",
             "priceCurrency": "USD",
             "valueAddedTaxIncluded": false
           },
@@ -106,11 +106,11 @@ export default function ClickOptimization({
         {
           "@type": "Offer",
           "url": "https://justlegalsolutions.org/services",
-          "price": "150.00",
+          "price": "180.00",
           "priceCurrency": "USD",
           "priceSpecification": {
             "@type": "PriceSpecification",
-            "price": "150.00",
+            "price": "180.00",
             "priceCurrency": "USD",
             "valueAddedTaxIncluded": false
           },
@@ -123,11 +123,11 @@ export default function ClickOptimization({
         {
           "@type": "Offer",
           "url": "https://justlegalsolutions.org/services",
-          "price": "265.00",
+          "price": "295.00",
           "priceCurrency": "USD",
           "priceSpecification": {
             "@type": "PriceSpecification",
-            "price": "265.00",
+            "price": "295.00",
             "priceCurrency": "USD",
             "valueAddedTaxIncluded": false
           },

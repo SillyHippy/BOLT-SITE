@@ -86,7 +86,7 @@ export default function LoanSigningAgentOklahoma() {
         pageDescription="Oklahoma loan signing agent guide 2026: NNA certification, mortgage closing process, common docs, and pricing that typically starts at $75–$200 per signing."
         pageUrl="https://justlegalsolutions.org/blog/loan-signing-agent-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Loan Signing Agent', 'Mobile Notary', 'Remote Online Notarization']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

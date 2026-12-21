@@ -86,7 +86,7 @@ export default function ProcessServingHealthcareHospitalsOklahoma() {
         pageDescription="Specialized process serving for Oklahoma healthcare. HIPAA considerations, medical malpractice service, hospital policies, and serving medical professionals."
         pageUrl="https://justlegalsolutions.org/blog/process-serving-healthcare-hospitals-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Same-Day Service']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

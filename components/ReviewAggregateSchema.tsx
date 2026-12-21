@@ -15,7 +15,7 @@ export default function ReviewAggregateSchema() {
         "url": "https://justlegalsolutions.org",
         "telephone": "+15393676832",
         "image": "https://justlegalsolutions.org/images/jls-logo.webp",
-        "priceRange": "$35-$200",
+        "priceRange": "$40-$295",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "564 E 138th PL",
@@ -26,8 +26,8 @@ export default function ReviewAggregateSchema() {
         }
       },
       "ratingValue": "4.9",
-      "ratingCount": "156",
-      "reviewCount": "156",
+      "ratingCount": "170",
+      "reviewCount": "170",
       "bestRating": "5",
       "worstRating": "1",
       "description": "Reviews collected from Google Business Profile, internal client surveys, phone consultations, text-message feedback, and email testimonials."
@@ -41,7 +41,7 @@ export default function ReviewAggregateSchema() {
       "Documentation",
       "Same-Day Service",
       "Emergency Availability",
-      "Flat-Rate Pricing",
+      "Transparent Pricing",
       "Law Firm Partnership"
     ],
     "mainEntity": {
@@ -60,10 +60,10 @@ export default function ReviewAggregateSchema() {
       "aggregateRating": {
         "@type": "AggregateRating",
         "ratingValue": "4.9",
-        "reviewCount": "156"
+        "reviewCount": "170"
       },
       "telephone": "+15393676832",
-      "priceRange": "$60-$265"
+      "priceRange": "$40-$295"
     },
     "provider": [
       {

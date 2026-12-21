@@ -79,7 +79,7 @@ export default function AIOptimizedContentSchema({
         "addressCountry": "US"
       },
       "telephone": "+15393676832",
-      "priceRange": "$35-$200",
+      "priceRange": "$40-$295",
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "36.154",
@@ -88,7 +88,7 @@ export default function AIOptimizedContentSchema({
       "aggregateRating": {
         "@type": "AggregateRating",
         "ratingValue": "4.9",
-        "reviewCount": "156",
+        "reviewCount": "170",
         "bestRating": "5",
         "worstRating": "1"
       },

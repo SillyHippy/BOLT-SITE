@@ -274,7 +274,7 @@ export default function BeckhamCountyCountyPage() {
         title="Process Server Beckham County, OK | Elk City"
         description="Licensed process server in Beckham County, Oklahoma. Serving Elk City, Sayre, and all surrounding communities."
         faqItems={pageFAQs.slice(0, 6)}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Counties', item: 'https://justlegalsolutions.org/counties' },

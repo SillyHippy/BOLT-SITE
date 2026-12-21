@@ -53,7 +53,7 @@ const faqs: { question: string; answer: string }[] = [
   },
   {
     question: "How much does each service level cost in Oklahoma?",
-    answer: "At Just Legal Solutions, Standard Service starts at $60 (first attempt within 10 business days), Rush Service at $100 (within 72 hours), Same-Day Rush at $150 (within 24 hours), Triple-Attempt Rush at $200 (3 attempts within 72 hours), and 2-Hour Emergency at $265. Competitors in Oklahoma typically charge $80-$100 for standard, $140-$225 for rush, and $160-$250 for same-day. National averages run $85-$146 routine, $150-$235 rush, and $250-$310+ same-day. See our pricing page for full details.",
+    answer: "At Just Legal Solutions, Standard Service starts at $90 (first attempt within 10 business days), Rush Service at $130 (within 72 hours), Same-Day Rush at $180 (within 24 hours), Triple-Attempt Rush at $255 (3 attempts within 72 hours), and 2-Hour Emergency at $295. Competitors in Oklahoma typically charge $80-$100 for standard, $140-$225 for rush, and $160-$250 for same-day. National averages run $85-$146 routine, $150-$235 rush, and $250-$310+ same-day. See our pricing page for full details.",
   },
   {
     question: "How does Oklahoma's 180-day service deadline affect which speed I choose?",

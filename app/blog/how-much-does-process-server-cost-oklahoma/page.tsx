@@ -51,7 +51,7 @@ const faqs = [
   },
   {
     question: 'What is the cheapest process serving option in Oklahoma?',
-    answer: 'The most affordable option is Single-Attempt Posting at $30, which involves one delivery attempt at the defendant\'s last known address. This works best when you are confident the recipient will be available or when court rules allow for posting service. However, if the defendant is evasive, you may need our Triple-Attempt package at $200, which provides up to three attempts at different times and increases the likelihood of successful service substantially.',
+    answer: 'The most affordable option is Single-Attempt Posting at $40, which involves one delivery attempt at the defendant\'s last known address. This works best when you are confident the recipient will be available or when court rules allow for posting service. However, if the defendant is evasive, you may need our Triple-Attempt package at $255, which provides up to three attempts at different times and increases the likelihood of successful service substantially.',
   },
   {
     question: 'Are there additional fees beyond the base process serving price?',
@@ -103,15 +103,15 @@ export default function BlogPost() {
         <section className="bg-white rounded-lg shadow-sm p-6 mb-8">
           <h2 className="text-2xl font-semibold mb-4">Understanding Oklahoma Process Server Pricing Tiers</h2>
           <p className="mb-4">
-            At Just Legal Solutions, we offer transparent, tiered pricing designed to match every legal need and budget. After serving thousands of documents across Oklahoma since 2020, we've structured our pricing to be straightforward with no hidden fees. Here's our complete pricing breakdown:
+            At Just Legal Solutions, we offer transparent, tiered pricing designed to match every legal need and budget. After serving thousands of documents across Oklahoma since 2020, we've structured our pricing to be straightforward, with every charge disclosed upfront. Here's our complete pricing breakdown:
           </p>
 
           <h3 className="text-xl font-semibold mb-3 mt-6">Single-Attempt Posting — $40</h3>
           <p className="mb-4">
-            Our most affordable option, Single-Attempt Posting at $30, involves one attempt to serve your documents at the defendant's last known address. This tier is ideal when you have high confidence the recipient will be available, such as serving a cooperative party or when the address has been recently confirmed. While this is a budget-friendly entry point, it's important to understand that if the defendant isn't available on the first attempt, you'll need to upgrade to a multi-attempt package. Many of our Tulsa-area clients use this option for routine service on responsive parties.
+            Our most affordable option, Single-Attempt Posting at $40, involves one attempt to serve your documents at the defendant's last known address. This tier is ideal when you have high confidence the recipient will be available, such as serving a cooperative party or when the address has been recently confirmed. While this is a budget-friendly entry point, it's important to understand that if the defendant isn't available on the first attempt, you'll need to upgrade to a multi-attempt package. Many of our Tulsa-area clients use this option for routine service on responsive parties.
           </p>
           <p className="mb-4">
-            The $35 price point makes professional process serving accessible even for individuals handling small claims or uncomplicated family law matters without attorney representation. However, if your case involves a potentially evasive defendant, we typically recommend investing in our Standard or Triple-Attempt packages to ensure successful delivery.
+            The $40 price point makes professional process serving accessible even for individuals handling small claims or uncomplicated family law matters without attorney representation. However, if your case involves a potentially evasive defendant, we typically recommend investing in our Standard or Triple-Attempt packages to ensure successful delivery.
           </p>
 
           <h3 className="text-xl font-semibold mb-3 mt-6">Standard Service — $90</h3>
@@ -138,9 +138,9 @@ export default function BlogPost() {
             At Just Legal Solutions, we've handled hundreds of same-day requests across Oklahoma. Our network of licensed process servers positioned throughout all 77 counties enables us to respond quickly even in rural areas. Same-Day Service includes GPS-verified delivery, photo documentation when appropriate, and immediate electronic proof of service upon completion.
           </p>
 
-          <h3 className="text-xl font-semibold mb-3 mt-6">Triple-Attempt Package — $200</h3>
+          <h3 className="text-xl font-semibold mb-3 mt-6">Triple-Attempt Package — $255</h3>
           <p className="mb-4">
-            Our Triple-Attempt Package at $200 is designed for difficult serves. This comprehensive service includes up to three separate delivery attempts at strategically different times — typically morning, afternoon, and evening — maximizing the probability of catching the defendant at home. This package often includes preliminary skip-tracing to verify the address and identify optimal service windows based on the subject's likely schedule.
+            Our Triple-Attempt Package at $255 is designed for difficult serves. This comprehensive service includes up to three separate delivery attempts at strategically different times — typically morning, afternoon, and evening — maximizing the probability of catching the defendant at home. This package often includes preliminary skip-tracing to verify the address and identify optimal service windows based on the subject's likely schedule.
           </p>
           <p className="mb-4">
             If you've already attempted service once and been unsuccessful, or if you know the defendant has a history of avoiding service, the Triple-Attempt Package offers the best value for achieving successful delivery. Many of our attorney clients in Tulsa and Oklahoma City use this option as their default for defendants with known evasive tendencies.
@@ -203,7 +203,7 @@ export default function BlogPost() {
             <strong>Just Legal Solutions Standard:</strong> $90
           </p>
           <p className="mb-4">
-            Oklahoma's process serving costs are consistently among the most affordable in the nation. This reflects our state's lower cost of living, competitive service market, and the presence of numerous licensed process servers throughout the state. Even our premium After-Hours Service at $265 is often less expensive than standard service in coastal metropolitan areas.
+            Oklahoma's process serving costs are consistently among the most affordable in the nation. This reflects our state's lower cost of living, competitive service market, and the presence of numerous licensed process servers throughout the state. Even our premium After-Hours Service at $295 is often less expensive than standard service in coastal metropolitan areas.
           </p>
           <p className="mb-4">
             Major Texas cities like Dallas and Houston typically charge $100-$175 for standard service. Kansas City and Denver markets range from $75-$125. The most expensive markets — New York City, Los Angeles, San Francisco — routinely charge $150-$300+ for basic service. Oklahoma residents and attorneys benefit significantly from these lower regional costs while still receiving professional, legally compliant service.
@@ -229,10 +229,10 @@ export default function BlogPost() {
             Accurate budgeting helps your legal matter proceed smoothly. Here are practical tips from our team's experience serving thousands of cases across Oklahoma:
           </p>
           <p className="mb-4">
-            <strong>Start with your case timeline.</strong> If you have 30+ days before a hearing or deadline, Standard Service at $60 is usually sufficient. If you're within 7-10 days of a critical deadline, budget for Rush ($100) or Same-Day ($150) service. Emergency situations always warrant the premium tiers.
+            <strong>Start with your case timeline.</strong> If you have 30+ days before a hearing or deadline, Standard Service at $90 is usually sufficient. If you're within 7-10 days of a critical deadline, budget for Rush ($130) or Same-Day ($180) service. Emergency situations always warrant the premium tiers.
           </p>
           <p className="mb-4">
-            <strong>Assess defendant cooperativity.</strong> If the defendant is a business partner, former spouse, or someone you expect to be responsive, standard service will likely succeed. If the defendant has a history of avoiding service, has moved recently, or has reason to evade delivery, budget for the Triple-Attempt ($255) or After-Hours ($265) package.
+            <strong>Assess defendant cooperativity.</strong> If the defendant is a business partner, former spouse, or someone you expect to be responsive, standard service will likely succeed. If the defendant has a history of avoiding service, has moved recently, or has reason to evade delivery, budget for the Triple-Attempt ($255) or After-Hours ($295) package.
           </p>
           <p className="mb-4">
             <strong>Consider court cost recovery.</strong> In most Oklahoma civil cases, prevailing parties can recover reasonable process serving fees as court costs. Keep detailed receipts from your process server, and include these costs in your judgment request. While recovery isn't guaranteed, it significantly reduces your net expense.

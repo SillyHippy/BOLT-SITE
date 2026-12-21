@@ -86,7 +86,7 @@ export default function OklahomaEvictionMoratoriumHistory2026() {
         pageDescription="Oklahoma eviction moratorium history and current rules. Learn what protections remain, ERA funds, and what landlords need to know in 2026."
         pageUrl="https://justlegalsolutions.org/blog/oklahoma-eviction-moratorium-history"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Same-Day Service']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

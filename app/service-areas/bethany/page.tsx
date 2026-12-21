@@ -58,7 +58,7 @@ const breadcrumbItems = [
 const bethanyFAQs = [
   {
     question: "How much does a process server cost in Bethany?",
-    answer: "Our professional process serving offers competitive rates with transparent pricing. Standard service starts at competitive flat rates with no hidden mileage fees within Oklahoma County. We provide detailed quotes based on your specific needs. Contact us at (539) 367-6832 for current rates and service options."
+    answer: "Our professional process serving offers competitive rates with transparent pricing. Standard service starts at competitive rates, with distance charges quoted upfront within Oklahoma County. We provide detailed quotes based on your specific needs. Contact us at (539) 367-6832 for current rates and service options."
   },
   {
     question: "How long does it take to serve papers in Bethany?",

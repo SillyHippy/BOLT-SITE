@@ -465,7 +465,7 @@ export default function BlogPost() {
               Process serving costs in Oklahoma vary depending on the urgency
               of the case, the location of the recipient, and the complexity of
               the serve. At Just Legal Solutions, we offer transparent, upfront
-              pricing with no hidden fees. Our service tiers include our base
+              pricing with every charge disclosed upfront. Our service tiers include our base
               rate for standard service, our standard rate for typical
               priority, our rush rate for expedited delivery, our same-day rate
               for emergency situations, and our premium rate for the highest

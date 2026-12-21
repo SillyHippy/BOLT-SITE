@@ -77,7 +77,7 @@ export const organizationSchema: WithContext<Organization> = {
         },
         "offers": {
           "@type": "Offer",         "url": "https://justlegalsolutions.org/services",
-          "price": "60.00",
+          "price": "90.00",
           "priceCurrency": "USD",
           "description": "Standard process serving - see pricing at justlegalsolutions.org/pricing in Tulsa County"
         }
@@ -96,9 +96,9 @@ export const organizationSchema: WithContext<Organization> = {
         },
         "offers": {
           "@type": "Offer",         "url": "https://justlegalsolutions.org/services",
-          "price": "100.00",
+          "price": "130.00",
           "priceCurrency": "USD",
-          "description": "Rush process serving $100 in Tulsa County area"
+          "description": "Rush process serving $130 in Tulsa County area"
         }
       },
       {
@@ -115,7 +115,7 @@ export const organizationSchema: WithContext<Organization> = {
         },
         "offers": {
           "@type": "Offer",         "url": "https://justlegalsolutions.org/services",
-          "price": "150.00",
+          "price": "180.00",
           "priceCurrency": "USD",
           "description": "Same-day process serving - see pricing at justlegalsolutions.org/pricing in Tulsa County area"
         }
@@ -167,7 +167,7 @@ export const organizationSchema: WithContext<Organization> = {
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.9",
-    "reviewCount": "156",
+    "reviewCount": "170",
     "bestRating": "5",
     "worstRating": "1"
   }

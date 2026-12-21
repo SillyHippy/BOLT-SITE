@@ -86,7 +86,7 @@ export default function CertifiedMailVsPersonalServiceOklahoma() {
         pageDescription="Learn when certified mail service is allowed in Oklahoma vs. when personal service is required. 12 O.S. § 2004 rules, return receipts, and strategic considerations."
         pageUrl="https://justlegalsolutions.org/blog/certified-mail-vs-personal-service-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Same-Day Service']}
         breadcrumbs={[
           { name: 'Home', url: '/' },
@@ -495,7 +495,7 @@ export default function CertifiedMailVsPersonalServiceOklahoma() {
             </ul>
             <p>Deciding between certified mail and personal service isn&apos;t always straightforward. The wrong choice can delay your case, increase costs, or create vulnerabilities if the defendant challenges service. At Just Legal Solutions, we help Oklahoma attorneys and self-represented litigants make informed decisions about service of process.</p>
             <p>Our licensed process servers understand the nuances of <strong>12 O.S. § 2004</strong> and can advise on the best approach for your specific case. Whether you need cost-effective certified mail handling, same-day personal service in Tulsa County, or assistance with difficult-to-serve defendants, we provide professional service that holds up in court.</p>
-            <p><strong>Call Just Legal Solutions today at <Link href="tel:5393676832" className="text-blue-600 hover:underline">(539) 367-6832</Link></strong> to discuss your service needs. We serve all 77 Oklahoma counties with flat-rate pricing, real-time updates, and the documentation you need to move your case forward.</p>
+            <p><strong>Call Just Legal Solutions today at <Link href="tel:5393676832" className="text-blue-600 hover:underline">(539) 367-6832</Link></strong> to discuss your service needs. We serve all 77 Oklahoma counties with transparent pricing, real-time updates, and the documentation you need to move your case forward.</p>
             <p><em>The information provided in this article is for educational purposes only and does not constitute legal advice. Oklahoma statutes and court rules change over time. Always consult 12 O.S. § 2004 or a qualified Oklahoma attorney for guidance specific to your case. Just Legal Solutions is a licensed process serving company, not a law firm.</em></p>
 
             <hr className="my-8 border-gray-200" />

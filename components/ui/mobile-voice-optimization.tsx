@@ -34,7 +34,7 @@ export default function MobileVoiceOptimization({
           </div>
           
           <div data-voice-query="how much does process serving cost" className="voice-optimized">
-            Process serving costs $35-265. Same-day service $150. Call {phone} for quotes.
+            Process serving costs $40-295. Same-day service $180. Call {phone} for quotes.
           </div>
           
           <div data-voice-query="fastest process server oklahoma" className="voice-optimized">
@@ -62,7 +62,7 @@ export default function MobileVoiceOptimization({
           <span data-nlp="conversational">Need papers served? {businessName} helps with all legal documents</span>
           <span data-nlp="local-intent">Looking for {primaryService} in {location}? We&apos;re here to help</span>
           <span data-nlp="urgent-intent">Need it done today? Same-day service available</span>
-          <span data-nlp="cost-intent">Standard rates starting at $60 — visit our pricing page for details</span>
+          <span data-nlp="cost-intent">Standard rates starting at $90 — visit our pricing page for details</span>
         </div>
         
         {/* 2025 Mobile Search Signals */}

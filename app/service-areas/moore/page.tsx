@@ -58,7 +58,7 @@ const breadcrumbItems = [
 const mooreFAQs = [
   {
     question: "How much does a process server cost in Moore?",
-    answer: "Our professional process serving offers competitive rates with transparent pricing. Standard service starts at competitive flat rates with no hidden mileage fees within Cleveland County. We provide detailed quotes based on your specific needs. Contact us at (539) 367-6832 for current rates and service options."
+    answer: "Our professional process serving offers competitive rates with transparent pricing. Standard service starts at competitive rates, with distance charges quoted upfront within Cleveland County. We provide detailed quotes based on your specific needs. Contact us at (539) 367-6832 for current rates and service options."
   },
   {
     question: "How long does it take to serve papers in Moore?",

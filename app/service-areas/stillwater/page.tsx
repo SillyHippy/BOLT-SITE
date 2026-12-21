@@ -193,7 +193,7 @@ export default function StillwaterProcessServerPage() {
         <section className="bg-white rounded-2xl shadow-lg overflow-hidden">
           <div className="p-6 bg-gradient-to-r from-blue-700 to-blue-800 text-white">
             <h2 className="text-2xl font-bold mb-1 flex items-center gap-2"><DollarSign className="h-6 w-6" /> Service Pricing for Stillwater</h2>
-            <p className="text-blue-100">Flat rates — no hidden mileage fees for any Payne County address</p>
+            <p className="text-blue-100">Starting rates — distance charges quoted upfront for any Payne County address</p>
           </div>
           <div className="p-8 overflow-x-auto">
             <table className="min-w-full text-sm">
@@ -321,7 +321,7 @@ export default function StillwaterProcessServerPage() {
         title="Process Server Stillwater, OK | OSU & Payne County | Same-Day Service"
         description="Licensed process server in Stillwater, Oklahoma. Payne County filings, OSU campus coordination, Stillwater Medical, and rural Payne County including Perkins, Cushing, and Yale."
         faqItems={stillwaterFAQs.slice(0, 4).map(f => ({ question: f.question, answer: f.answer }))}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Service Areas', item: 'https://justlegalsolutions.org/service-areas' },

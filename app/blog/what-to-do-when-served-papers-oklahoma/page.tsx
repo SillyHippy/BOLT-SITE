@@ -90,7 +90,7 @@ export default function WhatToDoWhenServedPapersOklahoma() {
         pageDescription="Just got served papers in Oklahoma? Here's exactly what to do: read carefully, count your days, find a lawyer, and protect your rights. Step-by-step guide."
         pageUrl="https://justlegalsolutions.org/blog/what-to-do-when-served-papers-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Same-Day Service']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

@@ -180,7 +180,7 @@ export default function BlogPost() {
             As with any service industry, increased demand affects availability and pricing in the process serving market. During peak periods, particularly at month-end and around court calendar deadlines, rush and same-day slots may book quickly. Attorneys who wait until the last minute to arrange service may find limited options or experience delays that jeopardize their cases.
           </p>
           <p className="mb-4">
-            We\'ve served thousands of documents across all 77 Oklahoma counties, and we\'ve learned that proactive planning is the best strategy for managing process serving costs and timelines. For current pricing on all our service tiers, view our pricing page. We offer transparent pricing with no hidden fees, so you always know what to expect before requesting service.
+            We\'ve served thousands of documents across all 77 Oklahoma counties, and we\'ve learned that proactive planning is the best strategy for managing process serving costs and timelines. For current pricing on all our service tiers, view our pricing page. We offer transparent pricing with all charges disclosed upfront, so you always know what to expect before requesting service.
           </p>
           <p className="mb-4">
             Establishing a relationship with a trusted process server before you have an urgent need is one of the smartest moves any attorney or legal professional can make. When you have a reliable partner on speed dial, you can focus on your clients and your cases with confidence that service will be handled professionally and on time.

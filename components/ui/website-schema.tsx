@@ -91,7 +91,7 @@ export default function WebsiteSchema({
           "name": "Sapulpa"
         }
       ],
-      "priceRange": "$35-$200",
+      "priceRange": "$40-$295",
       "geo": {
         "@type": "GeoCoordinates",
         "latitude": "36.154",
@@ -99,8 +99,8 @@ export default function WebsiteSchema({
       },
       "aggregateRating": {
         "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "reviewCount": "157",
+        "ratingValue": "4.9",
+        "reviewCount": "170",
         "bestRating": "5",
         "worstRating": "1"
       },

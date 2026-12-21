@@ -230,7 +230,7 @@ export default function BlogPost() {
             Consider what is at stake. If service fails, your case timeline is disrupted. If service is challenged and found deficient, you may need to start over. If the 180-day deadline passes during these complications, your case could be dismissed. The few dollars saved by choosing the cheapest option pale in comparison to the cost of re-filing, extending deadlines, or losing your case entirely.
           </p>
           <p className="mb-4">
-            Evaluate process servers on their credentials, experience, reviews, and the quality of their service, not just their price. Look for licensing and bonding under Oklahoma law. Ask about their experience with your type of case. Read reviews from other attorneys and litigants. At Just Legal Solutions, we have earned a 4.9-star rating from over 156 reviews by providing reliable, professional service across all 77 Oklahoma counties. Our transparent pricing reflects the quality and reliability we deliver on every service.
+            Evaluate process servers on their credentials, experience, reviews, and the quality of their service, not just their price. Look for licensing and bonding under Oklahoma law. Ask about their experience with your type of case. Read reviews from other attorneys and litigants. At Just Legal Solutions, we have earned a 4.9-star rating from over 170 reviews by providing reliable, professional service across all 77 Oklahoma counties. Our transparent pricing reflects the quality and reliability we deliver on every service.
           </p>
         </section>
 

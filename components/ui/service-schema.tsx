@@ -12,7 +12,7 @@ export default function ServiceSchema({
   serviceName,
   serviceDescription,
   serviceArea,
-  priceRange = "$35-$265",
+  priceRange = "$40-$295",
   serviceType = "Process Serving"
 }: ServiceSchemaProps) {
   const serviceSchema = {
@@ -59,7 +59,7 @@ export default function ServiceSchema({
             "name": "Single-Attempt Posting",
             "description": "Single-attempt posting/service for straightforward addresses. Includes notarized affidavit of attempt."
           },
-          "price": "35",
+          "price": "40",
           "priceCurrency": "USD"
         },
         {
@@ -69,7 +69,7 @@ export default function ServiceSchema({
             "name": "Standard Process Serving",
             "description": "Professional legal document delivery within 5-7 business days, up to 3 attempts. Includes notarized affidavit of service."
           },
-          "price": "60",
+          "price": "90",
           "priceCurrency": "USD"
         },
         {
@@ -79,7 +79,7 @@ export default function ServiceSchema({
             "name": "Rush Process Serving",
             "description": "Expedited legal document delivery within 1-3 business days."
           },
-          "price": "100",
+          "price": "130",
           "priceCurrency": "USD"
         },
         {
@@ -89,7 +89,7 @@ export default function ServiceSchema({
             "name": "Same-Day Process Serving",
             "description": "Same-business-day legal document delivery within 4-8 hours."
           },
-          "price": "150",
+          "price": "180",
           "priceCurrency": "USD"
         },
         {
@@ -99,7 +99,7 @@ export default function ServiceSchema({
             "name": "Triple-Attempt Service",
             "description": "Up to three documented attempts at multiple addresses or time windows."
           },
-          "price": "200",
+          "price": "255",
           "priceCurrency": "USD"
         },
         {
@@ -109,7 +109,7 @@ export default function ServiceSchema({
             "name": "After-Hours Rush",
             "description": "Critical legal document delivery outside business hours with 2-hour response."
           },
-          "price": "265",
+          "price": "295",
           "priceCurrency": "USD"
         }
       ]

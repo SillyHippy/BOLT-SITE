@@ -32,14 +32,14 @@ export const metadata: Metadata = {
     other: {
         'ai-content-type': 'service-page',
         'ai-summary': 'Legal courier services across Oklahoma including courthouse filing, document pickup and delivery, file-stamped copy returns, and secure chain-of-custody transport. Distinct from process serving. From $40.',
-        'ai-key-facts': 'Legal courier from $30, courthouse filing, document delivery, statewide, chain-of-custody tracking, (539) 367-6832.',
+        'ai-key-facts': 'Legal courier from $40, courthouse filing, document delivery, statewide, chain-of-custody tracking, (539) 367-6832.',
     },
 };
 
 const faqs = [
     { question: "What's the difference between a legal courier and a process server?", answer: "A process server delivers legal documents to parties in a lawsuit as required by law (service of process). A legal courier handles non-service document tasks: filing documents with the court, picking up file-stamped copies, transporting documents between law offices, delivering documents to court reporters, and other logistics. Just Legal Solutions provides both services — see our process serving page for formal service of process." },
     { question: "Can you file documents at the courthouse for me?", answer: "Yes. We pick up your documents from your office (or receive them electronically), file them at the appropriate Oklahoma district court clerk's office, and return file-stamped copies to you. We handle filings at Tulsa County Courthouse, Oklahoma County Courthouse, and courts across all 77 counties." },
-    { question: "How much does legal courier service cost?", answer: "Legal courier services start at $35 for standard same-county pickups and deliveries. Courthouse filing runs $35-$50 depending on complexity (filing fees are separate and charged at cost). Custom routes and multi-stop deliveries are quoted based on distance and number of stops. Call (539) 367-6832 for a custom quote." },
+    { question: "How much does legal courier service cost?", answer: "Legal courier services start at $40 for standard same-county pickups and deliveries. Courthouse filing runs $35-$50 depending on complexity (filing fees are separate and charged at cost). Custom routes and multi-stop deliveries are quoted based on distance and number of stops. Call (539) 367-6832 for a custom quote." },
     { question: "Do you handle confidential documents?", answer: "Yes. All documents are handled under strict chain-of-custody protocols. We track pickup time, transport method, and delivery confirmation for every item. Our couriers are bonded and trained in handling confidential legal materials. We can provide signed chain-of-custody logs for sensitive matters." },
 ];
 
@@ -162,7 +162,7 @@ export default function CourierServicesPage() {
                     </div>
                 </div>
             </div>
-            <UnifiedSchema pageType="service" title="Legal Courier Services Oklahoma" description="Courthouse filing, document delivery, and secure legal transport across Oklahoma." url="https://justlegalsolutions.org/courier-services" image="https://justlegalsolutions.org/image-pack/images/image-030-courier-services-og.webp" keywords={['legal courier', 'courthouse filing', 'document delivery oklahoma']} reviewCount={156} services={['Courthouse Filing', 'Document Pickup & Delivery', 'File-Stamped Copy Returns', 'Secure Document Transport']} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Courier Services', url: '/courier-services' }]} />
+            <UnifiedSchema pageType="service" title="Legal Courier Services Oklahoma" description="Courthouse filing, document delivery, and secure legal transport across Oklahoma." url="https://justlegalsolutions.org/courier-services" image="https://justlegalsolutions.org/image-pack/images/image-030-courier-services-og.webp" keywords={['legal courier', 'courthouse filing', 'document delivery oklahoma']} reviewCount={170} services={['Courthouse Filing', 'Document Pickup & Delivery', 'File-Stamped Copy Returns', 'Secure Document Transport']} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Courier Services', url: '/courier-services' }]} />
         </>
     );
 }

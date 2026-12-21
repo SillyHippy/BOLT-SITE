@@ -86,7 +86,7 @@ export default function HowLongRespondLawsuitOklahoma() {
         pageDescription="How long do you have to respond to a lawsuit in Oklahoma? Learn the 20-day rule, different case types, military exceptions, and what filing an answer means."
         pageUrl="https://justlegalsolutions.org/blog/how-long-respond-lawsuit-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Same-Day Service']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

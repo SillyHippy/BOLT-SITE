@@ -349,7 +349,7 @@ export default function ContactPage() {
             </div>
             <div className="bg-slate-50 rounded-lg p-4">
               <h3 className="font-semibold text-blue-800 mb-2">How much does process serving cost?</h3>
-              <p className="text-gray-700">Standard service starts at $90 with all-inclusive flat-rate pricing — no mileage, no per-attempt fees, no hidden charges. View our complete <Link href="/pricing" className="text-blue-600 hover:underline font-medium">pricing page</Link> for all service options including same-day, rush, and statewide rates.</p>
+              <p className="text-gray-700">Standard service starts at $90, with distance charges quoted upfront. View our complete <Link href="/pricing" className="text-blue-600 hover:underline font-medium">pricing page</Link> for all service options including same-day, rush, and statewide rates.</p>
             </div>
             <div className="bg-slate-50 rounded-lg p-4">
               <h3 className="font-semibold text-blue-800 mb-2">Do you offer weekend or emergency service?</h3>

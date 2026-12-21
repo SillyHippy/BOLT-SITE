@@ -186,7 +186,7 @@ export default function TulsaCountyProcessServer() {
         faqItems={tulsaCountyFAQs}
         aggregateRating={{
           ratingValue: 4.9,
-          reviewCount: 156,
+          reviewCount: 170,
           bestRating: 5,
           worstRating: 1
         }}
@@ -944,7 +944,7 @@ export default function TulsaCountyProcessServer() {
                 View Complete Pricing & Service Options
               </Link>
               <p className="text-sm text-gray-600 mt-4">
-                Transparent pricing • No hidden fees • Same professional standards county-wide
+                Transparent pricing • Distance charges quoted upfront • Same professional standards county-wide
               </p>
             </div>
           </div>
@@ -966,11 +966,6 @@ export default function TulsaCountyProcessServer() {
                 <MapPin className="w-12 h-12 text-blue-600 mx-auto mb-4" />
                 <h3 className="font-bold text-gray-900 mb-2">County-Wide Coverage</h3>
                 <p className="text-gray-600">Complete coverage of all 8 cities and unincorporated areas throughout Tulsa County&apos;s 587 square miles.</p>
-              </div>
-              <div className="text-center">
-                <CheckCircle className="w-12 h-12 text-blue-600 mx-auto mb-4" />
-                <h3 className="font-bold text-gray-900 mb-2">95% Success Rate</h3>
-                <p className="text-gray-600">Highest success rate in Tulsa County with professional skip tracing and persistent service attempts.</p>
               </div>
               <div className="text-center">
                 <Building2 className="w-12 h-12 text-blue-600 mx-auto mb-4" />

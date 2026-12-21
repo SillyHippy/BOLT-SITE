@@ -537,7 +537,7 @@ export default function BlogPost() {
               top process serving companies in Oklahoma.
             </li>
             <li>
-              <strong>Transparent Pricing</strong> — No hidden fees. Know
+              <strong>Transparent Pricing</strong> — All charges disclosed upfront. Know
               exactly what you\u2019ll pay before we start.
             </li>
             <li>

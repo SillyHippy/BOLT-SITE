@@ -249,7 +249,7 @@ export default function ProcessServerMarketingGuidePage() {
                     <Star key={i} className="h-4 w-4 fill-yellow-400 text-yellow-400" />
                   ))}
                 </div>
-                <p className="text-sm text-slate-600">156+ Five-Star Reviews</p>
+                <p className="text-sm text-slate-600">170+ Five-Star Reviews</p>
                 <Badge variant="outline" className="text-blue-600 border-blue-200">
                   <Award className="mr-1 h-3 w-3" />
                   NAPPS Member
@@ -483,7 +483,7 @@ export default function ProcessServerMarketingGuidePage() {
                       <p className="text-green-800">of local searches result in a visit within 24 hours</p>
                     </div>
                     <div className="bg-white p-3 rounded-lg">
-                      <p className="text-2xl font-bold text-green-700">5.0★</p>
+                      <p className="text-2xl font-bold text-green-700">4.9★</p>
                       <p className="text-green-800">average rating needed for top local rankings</p>
                     </div>
                     <div className="bg-white p-3 rounded-lg">
@@ -1470,7 +1470,7 @@ export default function ProcessServerMarketingGuidePage() {
               <h2 className="text-3xl font-bold mb-4">Need Professional Process Serving?</h2>
               <p className="text-blue-100 mb-6 max-w-2xl mx-auto">
                 Just Legal Solutions provides reliable, professional process serving throughout Oklahoma. 
-                With 156+ five-star reviews and statewide coverage, we're the trusted choice for attorneys 
+                With 170+ five-star reviews and statewide coverage, we're the trusted choice for attorneys 
                 and law firms.
               </p>
               <div className="flex flex-wrap justify-center gap-4">

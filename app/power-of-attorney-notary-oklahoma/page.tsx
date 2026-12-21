@@ -68,7 +68,7 @@ const localBusinessSchema = {
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "5",
-    "reviewCount": "156"
+    "reviewCount": "170"
   }
 };
 
@@ -249,7 +249,7 @@ export default function PowerOfAttorneyNotaryPage() {
               When you need to grant someone authority to act on your behalf, a properly executed power of attorney (POA) is essential. At <strong>Just Legal Solutions</strong>, we specialize in power of attorney notarization services throughout Oklahoma, ensuring your documents meet all legal requirements under the <strong>Oklahoma Uniform Power of Attorney Act (58 O.S. § 3001 et seq.)</strong>. Whether you need a durable POA for financial matters, a medical POA for healthcare decisions, or a springing POA that activates under specific conditions, our experienced notaries provide professional, reliable service when and where you need it.
             </p>
             <p className="text-gray-700 leading-relaxed mt-4">
-              With <strong>156+ five-star reviews</strong> and <strong>24/7 mobile notary availability</strong>, we're Oklahoma's trusted choice for POA notarization. Our bilingual (English/Spanish) team serves clients across Tulsa, Oklahoma City, and throughout the state, including emergency hospital and bedside notarization services for urgent situations.
+              With <strong>170+ five-star reviews</strong> and <strong>24/7 mobile notary availability</strong>, we're Oklahoma's trusted choice for POA notarization. Our bilingual (English/Spanish) team serves clients across Tulsa, Oklahoma City, and throughout the state, including emergency hospital and bedside notarization services for urgent situations.
             </p>
           </div>
         </div>

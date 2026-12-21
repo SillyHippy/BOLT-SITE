@@ -426,7 +426,7 @@ export default function BlogPost() {
             Just Legal Solutions was founded in 2020 with a clear mission:
             provide professional, reliable process serving across every
             Oklahoma county, including the most remote and challenging rural
-            locations. With a 4.9-star rating from over 156 reviews, our track
+            locations. With a 4.9-star rating from over 170 reviews, our track
             record speaks to our commitment to excellence regardless of
             geography.
           </p>

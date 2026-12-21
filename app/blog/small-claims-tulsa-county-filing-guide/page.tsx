@@ -555,7 +555,7 @@ export default function BlogPost() {
             throughout Tulsa County and across all of Oklahoma every day.
             Our team is licensed and bonded under Oklahoma Title 12 O.S.
             158.1, with 50+ years of combined experience and a 4.9-star
-            rating from over 156 reviews. When you need reliable small
+            rating from over 170 reviews. When you need reliable small
             claims service, we are here to help.{' '}
             <Link href="/contact" className="text-blue-600 hover:underline">
               Contact us today

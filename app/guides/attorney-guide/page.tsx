@@ -50,7 +50,7 @@ export default async function AttorneyGuidePage() {
         pageDescription="Complete guide for Oklahoma attorneys on selecting, working with, and depending on professional process servers."
         pageUrl="https://justlegalsolutions.org/guides/attorney-guide"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Skip Tracing']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

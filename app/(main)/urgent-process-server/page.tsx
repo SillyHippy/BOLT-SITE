@@ -5,7 +5,7 @@ import UnifiedSchema from '@/components/UnifiedSchema';
 
 export const metadata: Metadata = {
   title: 'Fastest Way to Serve Papers in Oklahoma 2026 | Same-Day & 2-Hour Emergency',
-  description: 'The fastest way to serve papers in Oklahoma is hiring a licensed process server with same-day delivery. Just Legal Solutions offers 2-hour emergency service starting at $265. Available 24/7 across all 77 counties.',
+  description: 'The fastest way to serve papers in Oklahoma is hiring a licensed process server with same-day delivery. Just Legal Solutions offers 2-hour emergency service starting at $295. Available 24/7 across all 77 counties.',
   keywords: ['fastest way to serve papers', 'urgent process server tulsa', 'same day process serving', 'emergency document delivery', 'fast process server oklahoma', '2 hour process serving', 'emergency court papers', 'rush legal documents tulsa', 'how to serve papers fast oklahoma'],
   authors: [{ name: 'Just Legal Solutions' }],
   creator: 'Just Legal Solutions',
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Fastest Way to Serve Papers | Same-Day & 2-Hour Emergency',
-    description: 'The fastest way to serve papers is hiring a licensed process server. Just Legal Solutions offers 2-hour emergency service starting at $265.',
+    description: 'The fastest way to serve papers is hiring a licensed process server. Just Legal Solutions offers 2-hour emergency service starting at $295.',
     images: ['https://justlegalsolutions.org/image-pack/images/image-015-urgent-process-server-hero.webp']
   },
   alternates: {
@@ -39,19 +39,19 @@ export const metadata: Metadata = {
   },
   other: {
     'ai-content-type': 'guide',
-    'ai-summary': 'Emergency process server starting at $295 for 2-hour immediate delivery across Oklahoma. Same-day rush is $180 (4-8 hours), and standard professional service ($90-$125, 5-7 days). Highly trusted by law firms. Single attempts start at $40.',
-    'ai-key-facts': 'Fastest paper serving: 2-hour emergency $265, same-day $150, standard $90+, single attempts $40+. GPS-verified, licensed servers, responsive support, (539) 367-6832.',
+    'ai-summary': 'Emergency process server starting at $295 for 2-hour immediate delivery across Oklahoma. Same-day rush is $180 (4-8 hours), and standard professional service (starting at $90, 5-7 days). Highly trusted by law firms. Single attempts start at $40.',
+    'ai-key-facts': 'Fastest paper serving: 2-hour emergency $295, same-day $180, standard $90+, single attempts $40+. GPS-verified, licensed servers, responsive support, (539) 367-6832.',
   },
 };
 
 const urgentFaqs = [
   {
     question: "What is the fastest way to serve papers?",
-    answer: "Our fastest option is our 2-hour emergency service for $265, which includes immediate dispatch. We also offer same-day rush for $150 (delivered within 4-8 hours), and standard service at $60, or single attempts starting at $35. Professional process servers complete service 70% faster than sheriff departments, which can take 2-6 weeks. Call (539) 367-6832 for immediate service anywhere in Oklahoma."
+    answer: "Our fastest option is our 2-hour emergency service for $295, which includes immediate dispatch. We also offer same-day rush for $180 (delivered within 4-8 hours), and standard service at $90, or single attempts starting at $40. Professional process servers complete service 70% faster than sheriff departments, which can take 2-6 weeks. Call (539) 367-6832 for immediate service anywhere in Oklahoma."
   },
   {
     question: "How fast can a process server serve papers in Oklahoma?",
-    answer: "A professional process server can serve papers within 2 hours for emergency matters in the Tulsa metro area. Same-day rush service is available for $150, with most standard serves completed within 1-3 business days. By comparison, the Tulsa County Sheriff takes an average of 2-6 weeks."
+    answer: "A professional process server can serve papers within 2 hours for emergency matters in the Tulsa metro area. Same-day rush service is available for $180, with most standard serves completed within 1-3 business days. By comparison, the Tulsa County Sheriff takes an average of 2-6 weeks."
   },
   {
     question: "Can I serve papers on someone the same day?",
@@ -63,7 +63,7 @@ const urgentFaqs = [
   },
   {
     question: "What is the fastest way to serve divorce papers in Oklahoma?",
-    answer: "The fastest way to serve divorce papers in Oklahoma is through a licensed process server offering same-day or 2-hour emergency service. Under Oklahoma Title 12, divorce petitions must be personally served. Just Legal Solutions can serve divorce papers within hours, compared to weeks through the sheriff. Standard service is $90, and single attempts start at $35."
+    answer: "The fastest way to serve divorce papers in Oklahoma is through a licensed process server offering same-day or 2-hour emergency service. Under Oklahoma Title 12, divorce petitions must be personally served. Just Legal Solutions can serve divorce papers within hours, compared to weeks through the sheriff. Standard service is $90, and single attempts start at $40."
   },
   {
     question: "Can papers be served at night or on weekends in Oklahoma?",
@@ -165,7 +165,7 @@ const UrgentProcessServerPage = () => {
               What Is the Fastest Way to Serve Papers in Oklahoma?
             </h1>
             <p className="text-lg text-gray-800 leading-relaxed">
-              <strong>The fastest way to serve papers is to hire a licensed process server who offers same-day or 2-hour emergency delivery.</strong> In Oklahoma, professional process servers complete service 70% faster than the county sheriff, who averages 2&ndash;6 weeks. Just Legal Solutions provides <strong>2-hour emergency service for $265</strong>, same-day rush serving for $150, and standard process serving <strong>for $60</strong>, with single attempts starting at $35. We operate 24/7 and serve all 77 Oklahoma counties with GPS-verified proof of service. Call <a href="tel:5393676832" className="text-green-700 font-bold hover:underline">(539) 367-6832</a> for immediate assistance.
+              <strong>The fastest way to serve papers is to hire a licensed process server who offers same-day or 2-hour emergency delivery.</strong> In Oklahoma, professional process servers complete service 70% faster than the county sheriff, who averages 2&ndash;6 weeks. Just Legal Solutions provides <strong>2-hour emergency service for $295</strong>, same-day rush serving for $180, and standard process serving <strong>for $90</strong>, with single attempts starting at $40. We operate 24/7 and serve all 77 Oklahoma counties with GPS-verified proof of service. Call <a href="tel:5393676832" className="text-green-700 font-bold hover:underline">(539) 367-6832</a> for immediate assistance.
             </p>
           </div>
 
@@ -313,7 +313,7 @@ const UrgentProcessServerPage = () => {
                   <tr className="bg-green-50">
                     <td className="border border-gray-300 px-4 py-3 font-semibold">2-Hour Emergency (Process Server)</td>
                     <td className="border border-gray-300 px-4 py-3 font-bold text-green-700">2 hours</td>
-                    <td className="border border-gray-300 px-4 py-3">$265</td>
+                    <td className="border border-gray-300 px-4 py-3">$295</td>
                     <td className="border border-gray-300 px-4 py-3">85%+ first-attempt success</td>
                   </tr>
                   <tr className="bg-green-50">
@@ -325,8 +325,8 @@ const UrgentProcessServerPage = () => {
                   <tr>
                     <td className="border border-gray-300 px-4 py-3 font-semibold">Standard (Process Server)</td>
                     <td className="border border-gray-300 px-4 py-3">1&ndash;7 business days</td>
-                    <td className="border border-gray-300 px-4 py-3">$90&ndash;$125</td>
-                    <td className="border border-gray-300 px-4 py-3">95%+ overall success rate</td>
+                    <td className="border border-gray-300 px-4 py-3">starting at $90</td>
+                    <td className="border border-gray-300 px-4 py-3">Up to 3 attempts included</td>
                   </tr>
                   <tr className="bg-red-50">
                     <td className="border border-gray-300 px-4 py-3 font-semibold">County Sheriff</td>
@@ -470,7 +470,7 @@ const UrgentProcessServerPage = () => {
               <div className="bg-white border-2 border-red-300 p-6 rounded-lg text-center shadow-lg">
                 <div className="bg-red-600 text-white text-xs font-bold px-3 py-1 rounded-full inline-block mb-2">EMERGENCY</div>
                 <h3 className="text-lg font-bold text-gray-900 mb-2">2-Hour Emergency</h3>
-                <div className="text-4xl font-bold text-red-600 mb-2">$265</div>
+                <div className="text-4xl font-bold text-red-600 mb-2">$295</div>
                 <div className="text-sm text-gray-500 mb-4">Immediate dispatch &bull; 2 hours</div>
                 <ul className="text-sm text-gray-600 space-y-1 text-left">
                   <li>&#x2713; 1 immediate attempt within 2-hour window</li>
@@ -618,11 +618,11 @@ const UrgentProcessServerPage = () => {
       <UnifiedSchema
         pageType="service"
         title="Fastest Way to Serve Papers in Oklahoma | Same-Day & 2-Hour Emergency"
-        description="The fastest way to serve papers in Oklahoma is hiring a licensed process server. 2-hour emergency service, same-day delivery, 24/7 availability. Standard service is $90, single attempts start at $35."
+        description="The fastest way to serve papers in Oklahoma is hiring a licensed process server. 2-hour emergency service, same-day delivery, 24/7 availability. Standard service is $90, single attempts start at $40."
         url="https://justlegalsolutions.org/urgent-process-server"
         image="https://justlegalsolutions.org/image-pack/images/image-015-urgent-process-server-hero.webp"
         keywords={['fastest way to serve papers', 'urgent process server tulsa', 'same day process serving', 'emergency document delivery', 'fast process server oklahoma', '2 hour process serving']}
-        reviewCount={156} services={['2-Hour Emergency Service', 'Same-Day Rush Service', 'Standard Process Serving']}
+        reviewCount={170} services={['2-Hour Emergency Service', 'Same-Day Rush Service', 'Standard Process Serving']}
         breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Urgent Process Server', url: '/urgent-process-server' }]}
         faqItems={urgentFaqs}
         howToSteps={howToSteps}

@@ -351,7 +351,7 @@ export default function WagonerCountyCountyPage() {
         title="Process Server Wagoner County, OK | Wagoner"
         description="Licensed process server in Wagoner County, Oklahoma. Serving Wagoner, Coweta, and all surrounding communities."
         faqItems={pageFAQs.slice(0, 4)}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Counties', item: 'https://justlegalsolutions.org/counties' },

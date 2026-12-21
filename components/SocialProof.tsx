@@ -10,8 +10,8 @@ interface SocialProofProps {
 // Move static array outside component to prevent reallocation on every render
 const trustBadges = [
   { icon: '🏆', text: 'Licensed & Bonded', subtext: 'State Certified' },
-  { icon: '⭐', text: '4.9/5 Rating', subtext: '500+ Reviews' },
-  { icon: '🚀', text: 'Same-Day Service', subtext: '95% Success Rate' },
+  { icon: '⭐', text: '4.9/5 Rating', subtext: '170+ Reviews' },
+  { icon: '🚀', text: 'Same-Day Service' },
   { icon: '💯', text: 'Money Back Guarantee', subtext: '100% Satisfaction' },
   { icon: '📞', text: '24/7 Availability', subtext: 'Always Ready' },
   { icon: '🔒', text: 'Fully Insured', subtext: 'Protected Service' }

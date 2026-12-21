@@ -466,7 +466,7 @@ export default function MultiplePagesNotaryCostPage() {
               , our certified signing agents are National Notary Association
               (NNA) certified and experienced with all major loan document
               platforms. We provide transparent, upfront quotes for every
-              loan signing with no hidden fees.
+              loan signing, with all charges disclosed upfront.
             </p>
 
             <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">
@@ -536,7 +536,7 @@ export default function MultiplePagesNotaryCostPage() {
               </a>
               , we will ask about your documents, location, timing, and any
               special requirements, then provide a clear, itemized quote with
-              no hidden fees. Our mobile notaries serve all 77 Oklahoma
+              all charges disclosed upfront. Our mobile notaries serve all 77 Oklahoma
               counties with same-day availability, and our 4.9-star rating
               reflects our commitment to professional, reliable, fairly-priced
               notary services.
@@ -624,7 +624,7 @@ export default function MultiplePagesNotaryCostPage() {
         </section>
         <section className="bg-gray-100 rounded-lg p-6 mb-8">
           <h2 className="text-xl font-semibold mb-3">Transparent Pricing</h2>
-          <p className="text-gray-700">View our complete pricing on our <Link href="/pricing" className="text-blue-600 font-semibold">pricing page</Link>. No hidden fees.</p>
+          <p className="text-gray-700">View our complete pricing on our <Link href="/pricing" className="text-blue-600 font-semibold">pricing page</Link>. All charges are disclosed upfront.</p>
         </section>
       </main>
 

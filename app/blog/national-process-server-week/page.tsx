@@ -323,7 +323,7 @@ export default function BlogPost() {
           </p>
           <p className="mb-4">
             At Just Legal Solutions, we are proud to be part of this
-            community. We maintain a 4.9-star rating from over 156 verified
+            community. We maintain a 4.9-star rating from over 170 verified
             reviews, reflecting the trust that Oklahoma attorneys place in our
             services. Our team is licensed and bonded, and we bring over 50
             years of combined experience to every service we perform.
@@ -418,7 +418,7 @@ export default function BlogPost() {
             reliable and efficient service possible. GPS-verified proof of
             service, same-day and rush options, after-hours availability, and
             transparent pricing are just some of the ways we demonstrate our
-            commitment to excellence. Our 4.9-star rating from over 156
+            commitment to excellence. Our 4.9-star rating from over 170
             verified reviews reflects the trust that Oklahoma attorneys place
             in our services.
           </p>

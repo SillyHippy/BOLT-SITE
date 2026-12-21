@@ -277,7 +277,7 @@ export default function SequoyahCountyCountyPage() {
         title="Process Server Sequoyah County, OK | Sallisaw"
         description="Licensed process server in Sequoyah County, Oklahoma. Serving Sallisaw, Vian, Roland, and all surrounding communities."
         faqItems={pageFAQs.slice(0, 6)}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Counties', item: 'https://justlegalsolutions.org/counties' },

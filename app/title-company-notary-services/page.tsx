@@ -299,7 +299,7 @@ export default function TitleCompanyNotaryServicesPage() {
                   Real estate transactions require precision, accuracy, and strict adherence to legal requirements. As a professional notary serving title companies throughout Tulsa and Oklahoma, Just Legal Solutions provides the reliable notarization services your closings demand.
                 </p>
                 <p className="text-lg text-gray-700 mb-4 leading-relaxed">
-                  With over 156 five-star reviews and years of experience handling complex real estate documents, we understand the unique needs of title companies, escrow firms, and lenders. Our mobile notary services ensure your clients can sign documents conveniently while maintaining the highest standards of professionalism and legal compliance.
+                  With over 170 five-star reviews and years of experience handling complex real estate documents, we understand the unique needs of title companies, escrow firms, and lenders. Our mobile notary services ensure your clients can sign documents conveniently while maintaining the highest standards of professionalism and legal compliance.
                 </p>
                 <p className="text-lg text-gray-700 leading-relaxed">
                   Whether you need a single closing notarized or require ongoing partnership arrangements with volume pricing, Joseph Iannazzi and Just Legal Solutions deliver the expertise and responsiveness your business requires.

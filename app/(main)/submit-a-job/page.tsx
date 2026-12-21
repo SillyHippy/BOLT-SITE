@@ -77,7 +77,7 @@ export default function SubmitAJobPage() {
         pageDescription="Submit a process serving job to Just Legal Solutions — serve request form, no login, phone and email fallbacks."
         pageUrl="https://justlegalsolutions.org/submit-a-job"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving Intake', 'Serve Request Form', 'Document Upload']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

@@ -401,7 +401,7 @@ export default function BlogPost() {
           </ul>
           <p className="mb-4">
             We have served thousands of documents across all 77 Oklahoma
-            counties, and our 4.9-star rating from over 156 reviews reflects
+            counties, and our 4.9-star rating from over 170 reviews reflects
             our commitment to excellence in every service we perform.
           </p>
         </section>

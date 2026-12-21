@@ -86,7 +86,7 @@ export default function OklahomaNotaryFeesGuide() {
         pageDescription="Oklahoma notary fees 2026: $5 max per signature under 49 O.S. § 5. Mobile notary travel fees, RON rates, after-hours surcharges & more."
         pageUrl="https://justlegalsolutions.org/blog/oklahoma-notary-fees-guide"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Notary Services', 'Mobile Notary', 'Remote Online Notarization']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

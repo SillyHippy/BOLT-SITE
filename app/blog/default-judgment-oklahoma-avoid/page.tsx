@@ -257,7 +257,7 @@ export default function BlogPost() {
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-6 my-8">
             <h3 className="text-xl font-bold text-blue-900 mb-3">Building a Default That Survives? Start With Service.</h3>
             <p className="text-blue-800 mb-4">
-              Just Legal Solutions serves all 77 Oklahoma counties from our Glenpool home office with flat-rate pricing, GPS-tracked service, and court-ready affidavits delivered within 24 hours.
+              Just Legal Solutions serves all 77 Oklahoma counties from our Glenpool home office with transparent pricing, GPS-tracked service, and court-ready affidavits delivered within 24 hours.
             </p>
             <div className="flex flex-col sm:flex-row gap-3">
               <a href="tel:5393676832" className="inline-flex items-center justify-center px-5 py-2.5 bg-blue-600 text-white font-medium rounded-lg hover:bg-blue-700 transition-colors">

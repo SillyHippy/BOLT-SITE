@@ -57,7 +57,7 @@ export default function BusinessSchema() {
       "Courier Services",
       "Skip Tracing"
     ],
-    "priceRange": "$35-$200",
+    "priceRange": "$40-$295",
     "openingHours": ["Mo-Su 00:00-24:00"],
     "openingHoursSpecification": [
       {
@@ -82,7 +82,7 @@ export default function BusinessSchema() {
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.9",
-      "reviewCount": "156",
+      "reviewCount": "170",
       "bestRating": "5",
       "worstRating": "1"
     },

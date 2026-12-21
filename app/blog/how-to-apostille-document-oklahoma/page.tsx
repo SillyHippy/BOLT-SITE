@@ -105,7 +105,7 @@ export default function HowToApostilleDocumentOklahoma() {
         pageDescription="Learn how to apostille a document in Oklahoma. Step-by-step guide covering processing times, $25 fee, common mistakes, and which documents qualify."
         pageUrl="https://justlegalsolutions.org/blog/how-to-apostille-document-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Apostille Services', 'Notary Services', 'Document Authentication']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

@@ -67,7 +67,7 @@ const faqs = [
   },
   {
     question: 'How much does it cost to have divorce papers served in Tulsa?',
-    answer: 'The cost of serving divorce papers in Tulsa varies depending on the service method, location of the respondent, and urgency of the request. Standard service typically involves one to three attempts at the respondent\'s known address. Rush and same-day service options are available for time-sensitive situations. Service by publication costs more due to newspaper publishing fees and the additional court process involved. For current pricing on all our process serving options, visit our pricing page. At Just Legal Solutions, we offer transparent, upfront pricing with no hidden fees.',
+    answer: 'The cost of serving divorce papers in Tulsa varies depending on the service method, location of the respondent, and urgency of the request. Standard service typically involves one to three attempts at the respondent\'s known address. Rush and same-day service options are available for time-sensitive situations. Service by publication costs more due to newspaper publishing fees and the additional court process involved. For current pricing on all our process serving options, visit our pricing page. At Just Legal Solutions, we offer transparent, upfront pricing with every charge disclosed before service begins.',
   },
 ];
 
@@ -235,7 +235,7 @@ export default function BlogPost() {
             Standard service typically covers one to three attempts at a single known address. If the respondent has moved or is evading service, additional attempts or skip tracing may be necessary, which can increase costs. Rush and same-day service options are available for situations where time is critical — for example, when the 20-day response window is about to expire or when temporary orders are urgently needed.
           </p>
           <p className="mb-4">
-            At Just Legal Solutions, we believe in transparent pricing with no hidden fees. We offer our standard rate for routine service, our rush rate for expedited matters, and our same-day rate for emergency situations. Visit our pricing page for detailed information about our rates. Remember: investing in professional service from the start can save you money by preventing delays, failed service attempts, and court complications down the road.
+            At Just Legal Solutions, we believe in transparent pricing with every charge disclosed upfront. We offer our standard rate for routine service, our rush rate for expedited matters, and our same-day rate for emergency situations. Visit our pricing page for detailed information about our rates. Remember: investing in professional service from the start can save you money by preventing delays, failed service attempts, and court complications down the road.
           </p>
         </section>
 

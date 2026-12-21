@@ -376,7 +376,7 @@ export default function BlogPost() {
           </p>
           <p className="mb-4">
             With over 50 years of combined experience, licensed and bonded under Oklahoma Title 12
-            O.S. 158.1, and a 4.9-star rating from more than 156 reviews, we are Oklahoma&apos;s
+            O.S. 158.1, and a 4.9-star rating from more than 170 reviews, we are Oklahoma&apos;s
             trusted choice for process serving across all 77 counties.
           </p>
           <p className="mb-4">

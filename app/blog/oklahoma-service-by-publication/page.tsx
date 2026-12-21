@@ -16,7 +16,7 @@ export const metadata = {
   description: 'Complete guide to service by publication in Oklahoma. Learn due diligence, costs, affidavits, and court requirements. Call (539) 367-6832.',
   keywords: 'service by publication oklahoma, 12 O.S. § 2004(C)(3), alternative service oklahoma, constructive service, affidavit of diligent search, oklahoma process server',
   aiSummary: 'Service by publication in Oklahoma is a legal method of notifying defendants when personal service is impossible after due diligence. Under 12 O.S. § 2004(C)(3), plaintiffs must demonstrate exhaustive efforts to locate the defendant, file an affidavit of diligent search, and publish notice in an approved newspaper for four consecutive weeks. Costs range from $200-$600 including court fees, publication charges, and affidavit preparation. This constructive service method allows legal proceedings to continue when defendants cannot be found through traditional means.',
-  aiKeyFacts: '12 O.S. § 2004(C)(3) governs service by publication in Oklahoma; Due diligence requires multiple search attempts before court approval; Publication must run 4 consecutive weeks in court-approved newspaper; Affidavit of diligent search must detail all locator efforts; Costs typically $200-$600 total; Defendant has 41 days from first publication to respond; Skip tracing ($35) can help locate defendants before resorting to publication; Only available when defendant\'s whereabouts are unknown despite reasonable efforts',
+  aiKeyFacts: '12 O.S. § 2004(C)(3) governs service by publication in Oklahoma; Due diligence requires multiple search attempts before court approval; Publication must run 4 consecutive weeks in court-approved newspaper; Affidavit of diligent search must detail all locator efforts; Costs typically $200-$600 total; Defendant has 41 days from first publication to respond; Skip tracing (starts at $50) can help locate defendants before resorting to publication; Only available when defendant\'s whereabouts are unknown despite reasonable efforts',
   openGraph: {
     title: 'Oklahoma Service by Publication Guide | Legal Requirements Explained',
     description: 'Master Oklahoma service by publication under 12 O.S. § 2004(C)(3). Learn due diligence requirements, approved newspapers, costs, and affidavit procedures.',
@@ -64,7 +64,7 @@ const faqs = [
   },
   {
     question: 'What are the costs associated with service by publication in Oklahoma?',
-    answer: 'Service by publication in Oklahoma involves several cost components: court filing fees for the motion and affidavit typically range from $50-$150; newspaper publication costs vary by circulation and location, generally $150-$400 for four weeks; process server fees for due diligence efforts range from $75-$150; skip tracing services, if needed, average $35-$100; and attorney fees for preparing affidavits and motions range from $200-$500. Total costs typically fall between $200-$600 for straightforward cases, though complex matters requiring extensive due diligence may exceed this range. Some courts allow recovery of publication costs as part of a successful judgment. Just Legal Solutions offers competitive skip tracing at $35 to help locate defendants before resorting to the more expensive publication process.'
+    answer: 'Service by publication in Oklahoma involves several cost components: court filing fees for the motion and affidavit typically range from $50-$150; newspaper publication costs vary by circulation and location, generally $150-$400 for four weeks; process server fees for due diligence efforts range from $75-$150; skip tracing services, if needed, average $35-$100; and attorney fees for preparing affidavits and motions range from $200-$500. Total costs typically fall between $200-$600 for straightforward cases, though complex matters requiring extensive due diligence may exceed this range. Some courts allow recovery of publication costs as part of a successful judgment. Just Legal Solutions offers competitive skip tracing, starting at $50, to help locate defendants before resorting to the more expensive publication process.'
   },
   {
     question: 'What is an affidavit of diligent search and what must it include?',
@@ -80,7 +80,7 @@ const faqs = [
   },
   {
     question: 'How can skip tracing help avoid service by publication?',
-    answer: 'Skip tracing is a cost-effective alternative to service by publication that can locate defendants who appear to have disappeared. At Just Legal Solutions, our professional skip tracing service costs only $35 and utilizes advanced databases, public records, and investigative techniques to find current addresses, phone numbers, employment information, and other locating data. Skip tracing can uncover recent address changes, forwarding information, family connections, and digital footprints that traditional searches miss. By locating the defendant, personal service becomes possible, saving the significant costs and delays of publication service. We recommend attempting skip tracing before pursuing publication, as successful location allows for proper personal service and strengthens the validity of any subsequent judgment. Contact us at (539) 367-6832 to discuss skip tracing options for your case.'
+    answer: 'Skip tracing is a cost-effective alternative to service by publication that can locate defendants who appear to have disappeared. At Just Legal Solutions, our professional skip tracing service starts at just $50 and utilizes advanced databases, public records, and investigative techniques to find current addresses, phone numbers, employment information, and other locating data. Skip tracing can uncover recent address changes, forwarding information, family connections, and digital footprints that traditional searches miss. By locating the defendant, personal service becomes possible, saving the significant costs and delays of publication service. We recommend attempting skip tracing before pursuing publication, as successful location allows for proper personal service and strengthens the validity of any subsequent judgment. Contact us at (539) 367-6832 to discuss skip tracing options for your case.'
   }
 ];
 
@@ -340,7 +340,7 @@ export default function OklahomaServiceByPublicationGuide() {
                 Professional Skip Tracing: A Cost-Effective Alternative
               </h4>
               <p className="text-amber-800 mb-4">
-                Before committing to expensive publication costs, consider professional skip tracing services. At Just Legal Solutions, our comprehensive skip tracing service costs only <strong>$35</strong> and can often locate defendants who appear to have disappeared. Our advanced databases and investigative techniques have helped countless clients avoid the delays and expenses of service by publication.
+                Before committing to expensive publication costs, consider professional skip tracing services. At Just Legal Solutions, our comprehensive skip tracing service starts at just <strong>$50</strong> and can often locate defendants who appear to have disappeared. Our advanced databases and investigative techniques have helped countless clients avoid the delays and expenses of service by publication.
               </p>
               <a
                 href="tel:539-367-6832"
@@ -574,7 +574,7 @@ export default function OklahomaServiceByPublicationGuide() {
                 Cost-Saving Tip: Try Skip Tracing First
               </h4>
               <p className="text-green-800 mb-4">
-                At Just Legal Solutions, our professional skip tracing service costs only <strong>$35</strong> and can often locate defendants who appear unreachable. Successfully locating the defendant through skip tracing eliminates the need for expensive publication costs and provides stronger service validity. Many clients save hundreds of dollars by attempting skip tracing before pursuing publication.
+                At Just Legal Solutions, our professional skip tracing service starts at just <strong>$50</strong> and can often locate defendants who appear unreachable. Successfully locating the defendant through skip tracing eliminates the need for expensive publication costs and provides stronger service validity. Many clients save hundreds of dollars by attempting skip tracing before pursuing publication.
               </p>
               <div className="flex flex-wrap gap-4">
                 <a
@@ -786,7 +786,7 @@ export default function OklahomaServiceByPublicationGuide() {
             </p>
 
             <p>
-              Before committing to the expense and delay of service by publication, plaintiffs should consider professional skip tracing services as a cost-effective alternative. At Just Legal Solutions, our <strong>$35 skip tracing service</strong> has helped numerous clients locate defendants who appeared unreachable, avoiding publication costs while ensuring stronger service validity.
+              Before committing to the expense and delay of service by publication, plaintiffs should consider professional skip tracing services as a cost-effective alternative. At Just Legal Solutions, our skip tracing service, <strong>starting at $50</strong>, has helped numerous clients locate defendants who appeared unreachable, avoiding publication costs while ensuring stronger service validity.
             </p>
 
             <div className="not-prose bg-blue-900 text-white rounded-xl p-8 my-8">
@@ -854,7 +854,7 @@ export default function OklahomaServiceByPublicationGuide() {
           </Link>
           <Link href="/pricing" className="group block p-5 bg-gradient-to-br from-blue-50 to-white rounded-xl border border-blue-100 hover:border-blue-300 hover:shadow-[0_0_15px_rgba(59,130,246,0.15)] transition-all duration-300">
             <span className="font-semibold text-blue-900 group-hover:text-blue-700 transition-colors">Process Server Pricing in Oklahoma</span>
-            <p className="text-sm text-gray-600 mt-1">Transparent flat-rate pricing starting at $90 — no mileage fees, no hidden charges.</p>
+            <p className="text-sm text-gray-600 mt-1">Transparent pricing starting at $90, with distance charges quoted upfront.</p>
           </Link>
           <Link href="/oklahoma-process-server-faq" className="group block p-5 bg-gradient-to-br from-blue-50 to-white rounded-xl border border-blue-100 hover:border-blue-300 hover:shadow-[0_0_15px_rgba(59,130,246,0.15)] transition-all duration-300">
             <span className="font-semibold text-blue-900 group-hover:text-blue-700 transition-colors">Oklahoma Process Server FAQ</span>

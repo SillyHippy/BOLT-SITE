@@ -266,7 +266,7 @@ export default function BlogPost() {
             <li><strong>Verify the fee upfront.</strong> A reputable notary service will give you a clear, itemized quote before the appointment.</li>
           </ul>
           <p className="mb-4">
-            At Just Legal Solutions, we are committed to fair, transparent pricing. When you call us at <a href="tel:539-367-6832" className="text-blue-600">(539) 367-6832</a> or book online, we will provide a complete quote with no hidden fees.
+            At Just Legal Solutions, we are committed to fair, transparent pricing. When you call us at <a href="tel:539-367-6832" className="text-blue-600">(539) 367-6832</a> or book online, we will provide a complete quote with all charges disclosed upfront.
           </p>
         </section>
 

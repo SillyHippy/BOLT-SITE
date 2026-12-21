@@ -243,7 +243,7 @@ export default function OklahomaProcessServingStatistics2026() {
         description="Original 2026 Oklahoma process serving statistics: costs, success rates, turnaround times, Tulsa County filings, statewide data across all 77 counties. Based on industry data and Oklahoma court records."
         breadcrumbs={breadcrumbItems}
         faqItems={faqItems}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         articleDetails={{
           headline: 'Oklahoma Process Serving Statistics & Data (2026)',
           author: 'Joseph Iannazzi',

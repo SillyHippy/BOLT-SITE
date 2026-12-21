@@ -433,8 +433,7 @@ export default function BlogPost() {
             delivery to the most distant counties must account for realistic
             drive times. Our team is always transparent about pricing before
             you commit to service, and we work to find the most cost-effective
-            approach that still meets your timeline. We never add hidden fees
-            or surprise charges. For a detailed breakdown of our pricing
+            approach that still meets your timeline. Any additional charges are disclosed upfront. For a detailed breakdown of our pricing
             structure, please{' '}
             <Link href="/pricing" className="text-blue-600 hover:underline">
               visit our pricing page
@@ -453,7 +452,7 @@ export default function BlogPost() {
             Since 2020, we have grown from a Tulsa-focused operation to a truly
             statewide provider serving all 77 Oklahoma counties with the same
             commitment to quality and professionalism that earned us a 4.9-star
-            rating from over 156 client reviews.
+            rating from over 170 client reviews.
           </p>
           <p className="mb-4">
             Our team has served thousands of documents across all 77 Oklahoma

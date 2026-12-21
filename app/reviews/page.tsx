@@ -12,7 +12,6 @@ const SCHEMA_COUNT = 20;
 const stats = [
   { value: '4.9★', label: 'Average Rating', sub: 'across all review sources' },
   { value: `${allReviews.length}+`, label: 'Verified Reviews', sub: 'Google, phone, text, email, survey' },
-  { value: '95%+', label: 'Success Rate', sub: 'on first or second attempt' },
   { value: '50+', label: 'Years Combined', sub: 'process server experience' },
 ];
 

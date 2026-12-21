@@ -141,7 +141,7 @@ export default function EvictionNoticeProcessServer() {
           ],
         }}
         priceRange="$40-$295"
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         faqItems={faqItems}
         breadcrumbs={[
           { name: 'Home', item: 'https://justlegalsolutions.org/' },

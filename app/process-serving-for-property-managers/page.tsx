@@ -111,7 +111,7 @@ export default function ProcessServingForPropertyManagers() {
           pageDescription="FED summons, eviction notices, and lease violation service for Oklahoma property management companies. GPS-verified, documented service across the Tulsa metro."
           pageUrl="https://justlegalsolutions.org/process-serving-for-property-managers"
           siteName="Just Legal Solutions"
-          reviewCount={156}
+          reviewCount={170}
           services={['Process Serving for Property Managers', 'Eviction Notice Service', 'FED Summons Service', 'Lease Violation Notice Delivery']}
           breadcrumbs={[
             { name: 'Home', url: '/' },

@@ -86,7 +86,7 @@ export default function ContestImproperServiceOklahoma() {
         pageDescription="Learn how to contest improper service of process in Oklahoma. Covers motions to quash, due process challenges, common defects, and case law examples."
         pageUrl="https://justlegalsolutions.org/blog/contest-improper-service-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Same-Day Service']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

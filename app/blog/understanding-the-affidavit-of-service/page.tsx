@@ -98,7 +98,7 @@ export default function AffidavitGuide() {
         pageDescription="Complete guide to Oklahoma Affidavits of Service under 12 O.S. § 2004(G). What must be included, service methods, deadlines, and why details matter."
         pageUrl="https://justlegalsolutions.org/blog/understanding-the-affidavit-of-service"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Affidavit of Service', 'Legal Document Delivery', 'Skip Tracing']}
         breadcrumbs={[
           { name: 'Home', url: '/' },
@@ -393,7 +393,7 @@ export default function AffidavitGuide() {
                 </Link>
                 <Link href="/pricing" className="group block p-5 bg-gradient-to-br from-blue-50 to-white rounded-xl border border-blue-100 hover:border-blue-300 hover:shadow-[0_0_15px_rgba(59,130,246,0.15)] transition-all duration-300">
                   <span className="font-semibold text-blue-900 group-hover:text-blue-700 transition-colors">Process Server Pricing in Oklahoma</span>
-                  <p className="text-sm text-gray-600 mt-1">Transparent flat-rate pricing starting at $90 — no mileage fees, no hidden charges.</p>
+                  <p className="text-sm text-gray-600 mt-1">Transparent pricing starting at $90, with distance charges quoted upfront.</p>
                 </Link>
                 <Link href="/oklahoma-process-server-faq" className="group block p-5 bg-gradient-to-br from-blue-50 to-white rounded-xl border border-blue-100 hover:border-blue-300 hover:shadow-[0_0_15px_rgba(59,130,246,0.15)] transition-all duration-300">
                   <span className="font-semibold text-blue-900 group-hover:text-blue-700 transition-colors">Oklahoma Process Server FAQ</span>
@@ -428,7 +428,7 @@ export default function AffidavitGuide() {
               </Link>
               <Link href="/pricing" className="group block p-5 bg-gradient-to-br from-blue-50 to-white rounded-xl border border-blue-100 hover:border-blue-300 hover:shadow-[0_0_15px_rgba(59,130,246,0.15)] transition-all duration-300">
                 <span className="font-semibold text-blue-900 group-hover:text-blue-700 transition-colors">Process Server Pricing in Oklahoma</span>
-                <p className="text-sm text-gray-600 mt-1">Transparent flat-rate pricing starting at $90 — no mileage fees, no hidden charges.</p>
+                <p className="text-sm text-gray-600 mt-1">Transparent pricing starting at $90, with distance charges quoted upfront.</p>
               </Link>
               <Link href="/oklahoma-process-server-faq" className="group block p-5 bg-gradient-to-br from-blue-50 to-white rounded-xl border border-blue-100 hover:border-blue-300 hover:shadow-[0_0_15px_rgba(59,130,246,0.15)] transition-all duration-300">
                 <span className="font-semibold text-blue-900 group-hover:text-blue-700 transition-colors">Oklahoma Process Server FAQ</span>

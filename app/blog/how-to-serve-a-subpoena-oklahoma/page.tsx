@@ -124,7 +124,7 @@ export default function HowToServeSubpoenaOklahoma() {
         pageDescription="Complete guide to serving subpoenas in Oklahoma. Learn subpoena types, service requirements under 12 O.S. § 2004, witness fees, contempt consequences, and more."
         pageUrl="https://justlegalsolutions.org/blog/how-to-serve-a-subpoena-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Subpoena Service', 'Legal Document Delivery']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

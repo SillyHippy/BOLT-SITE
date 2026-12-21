@@ -403,7 +403,7 @@ export default function ProcessServerLicenseOklahomaPage() {
                     </div>
                 </div>
             </div>
-            <UnifiedSchema pageType="service" title="Process Server License Oklahoma" description="Complete guide to Oklahoma process server licensing requirements, application process, and costs under 12 O.S. § 158.1." url="https://justlegalsolutions.org/process-server-license-oklahoma" image="https://justlegalsolutions.org/image-pack/images/image-081-process-server-license-oklahoma-card.webp" keywords={['process server license oklahoma', 'oklahoma process server license', 'licensed process server']} reviewCount={156} services={['Licensed Process Serving', 'Bonded Document Service', 'GPS-Verified Service']} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Process Serving', url: '/process-serving' }, { name: 'Process Server License', url: '/process-server-license-oklahoma' }]} />
+            <UnifiedSchema pageType="service" title="Process Server License Oklahoma" description="Complete guide to Oklahoma process server licensing requirements, application process, and costs under 12 O.S. § 158.1." url="https://justlegalsolutions.org/process-server-license-oklahoma" image="https://justlegalsolutions.org/image-pack/images/image-081-process-server-license-oklahoma-card.webp" keywords={['process server license oklahoma', 'oklahoma process server license', 'licensed process server']} reviewCount={170} services={['Licensed Process Serving', 'Bonded Document Service', 'GPS-Verified Service']} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Process Serving', url: '/process-serving' }, { name: 'Process Server License', url: '/process-server-license-oklahoma' }]} />
         </>
     );
 }

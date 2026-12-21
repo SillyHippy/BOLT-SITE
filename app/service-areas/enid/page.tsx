@@ -295,7 +295,7 @@ export default function EnidProcessServerPage() {
         title="Process Server Enid, OK | Garfield County | Vance AFB Service"
         description="Licensed process server in Enid, Oklahoma. Garfield County filings, Vance AFB coordination, Integris Bass, St. Mary Hospital, and rural Garfield County."
         faqItems={enidFAQs.slice(0, 4).map(f => ({ question: f.question, answer: f.answer }))}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Service Areas', item: 'https://justlegalsolutions.org/service-areas' },

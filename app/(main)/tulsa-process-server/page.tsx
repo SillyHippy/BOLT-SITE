@@ -1075,7 +1075,7 @@ export default function TulsaProcessServerPage() {
         datePublished={tulsaFreshness.datePublished}
         dateModified={tulsaFreshness.dateModified}
         image="https://justlegalsolutions.org/image-pack/images/image-023-tulsa-process-server-og.webp"
-        reviewCount={156}
+        reviewCount={170}
         location={{
           name: 'Tulsa County',
           address: 'Tulsa, OK',
@@ -1088,10 +1088,10 @@ export default function TulsaProcessServerPage() {
           'Legal Document Service',
           'Professional Process Serving'
         ]}
-        priceRange="$40-$200"
+        priceRange="$40-$295"
         aggregateRating={{
           ratingValue: 4.9,
-          reviewCount: 156
+          reviewCount: 170
         }}
         faqItems={faqData.mainEntity.map((item) => ({
           question: item.name,

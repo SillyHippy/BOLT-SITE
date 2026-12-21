@@ -86,7 +86,7 @@ export default function JanuaryProcessServingSpikeOklahoma() {
         pageDescription="Why do legal filings spike in January? Learn about post-holiday divorce filings, lease terminations, and how to prepare for Oklahoma's busiest legal season."
         pageUrl="https://justlegalsolutions.org/blog/january-process-serving-spike-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Same-Day Service']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

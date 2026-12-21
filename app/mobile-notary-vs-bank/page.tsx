@@ -41,7 +41,7 @@ export default function MobileVsBankPage() {
         pageDescription="Compare mobile notary services vs bank notary services. Learn which option offers better value, availability, and expertise for your notarization needs."
         pageUrl="https://justlegalsolutions.org/mobile-notary-vs-bank"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Mobile Notary', 'Notary Services', 'Document Notarization']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

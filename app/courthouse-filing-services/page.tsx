@@ -103,7 +103,7 @@ export default function CourthouseFilingServices() {
           pageDescription="Professional courthouse filing services in Oklahoma. Same-day filing at Tulsa County and Creek County District Courts with full chain of custody documentation."
           pageUrl="https://justlegalsolutions.org/courthouse-filing-services"
           siteName="Just Legal Solutions"
-          reviewCount={156}
+          reviewCount={170}
           services={['Courthouse Filing Services', 'Document Filing', 'Court Document Retrieval']}
           breadcrumbs={[
             { name: 'Home', url: '/' },

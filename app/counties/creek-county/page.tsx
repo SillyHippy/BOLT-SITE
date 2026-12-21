@@ -118,7 +118,7 @@ export default function CreekCountyProcessServer() {
         }}
         breadcrumbItems={breadcrumbItems}
         faqItems={creekCountyFAQs}
-        reviewCount={156}
+        reviewCount={170}
       />
 <LocalPromoBanner zips={[]} />
 

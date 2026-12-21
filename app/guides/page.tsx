@@ -80,7 +80,7 @@ export default function GuidesIndexPage() {
         pageDescription="Comprehensive guides on process serving in Oklahoma. Attorney resources, rural serving strategies, tribal land jurisdictions, and military base procedures."
         pageUrl="https://justlegalsolutions.org/guides"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         breadcrumbs={[
           { name: 'Home', url: '/' },
           { name: 'Guides', url: '/guides' },

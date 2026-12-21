@@ -452,7 +452,7 @@ export default function WeekendAfterHoursNotaryPage() {
                rel="nofollow noopener noreferrer">
                 Just Legal Solutions
               </a>
-              , we provide transparent, all-in quotes with no hidden fees.
+              , we provide transparent quotes with all charges disclosed upfront.
             </p>
 
             <h2 className="text-2xl font-bold text-gray-900 mt-10 mb-4">

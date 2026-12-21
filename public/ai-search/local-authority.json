@@ -100,22 +100,19 @@
         "Tuesday",
         "Wednesday",
         "Thursday",
-        "Friday"
+        "Friday",
+        "Saturday",
+        "Sunday"
       ],
-      "opens": "08:00",
-      "closes": "17:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": "Saturday",
-      "opens": "09:00",
-      "closes": "15:00"
+      "opens": "00:00",
+      "closes": "23:59",
+      "description": "24/7 process serving availability"
     }
   ],
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": 156,
+    "ratingValue": "4.9",
+    "reviewCount": 170,
     "bestRating": "5"
   }
 }

@@ -28,7 +28,8 @@ const scripts = [
   { name: 'AI Entity Signals', file: 'ai-entity-signals.js' },
   { name: 'AI Competitor Differentiation', file: 'ai-competitor-signals.js' },
   { name: 'AI Local Authority', file: 'ai-local-authority.js' },
-  { name: 'AI Social Activity', file: 'ai-social-signals.js' }
+  { name: 'AI Social Activity', file: 'ai-social-signals.js' },
+  { name: 'AI Search Corpus Index', file: 'generate-ai-search-index.js' }
 ];
 
 let successCount = 0;

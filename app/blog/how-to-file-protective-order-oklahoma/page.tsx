@@ -103,7 +103,7 @@ export default function HowToFileProtectiveOrderOklahoma() {
         pageDescription="Learn how to file a protective order in Oklahoma. Step-by-step guide covering emergency VPOs, permanent orders, court procedures, and service requirements."
         pageUrl="https://justlegalsolutions.org/blog/how-to-file-protective-order-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Same-Day Service']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

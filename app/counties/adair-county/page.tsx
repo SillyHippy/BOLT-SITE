@@ -277,7 +277,7 @@ export default function AdairCountyCountyPage() {
         title="Process Server Adair County, OK | Stilwell"
         description="Licensed process server in Adair County, Oklahoma. Serving Stilwell, Westville, and all surrounding communities."
         faqItems={pageFAQs.slice(0, 6)}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Counties', item: 'https://justlegalsolutions.org/counties' },

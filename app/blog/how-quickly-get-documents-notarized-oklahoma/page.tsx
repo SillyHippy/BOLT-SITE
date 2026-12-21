@@ -290,7 +290,7 @@ export default function BlogPost() {
             <li><strong>Rush and emergency service</strong> for critical deadlines</li>
             <li><strong>Evening and weekend appointments</strong> when other services are closed</li>
             <li><strong>Licensed and bonded notaries</strong> with years of experience</li>
-            <li><strong>Transparent <Link href="/pricing" className="text-blue-600">pricing</Link></strong> with no hidden fees</li>
+            <li><strong>Transparent <Link href="/pricing" className="text-blue-600">pricing</Link></strong> with all charges disclosed upfront</li>
             <li><strong>4.9-star client rating</strong> based on hundreds of successful appointments</li>
             <li><strong>50+ years of combined team experience</strong> handling every document type</li>
             <li><strong>Professional, punctual service</strong> that respects your time</li>

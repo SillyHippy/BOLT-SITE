@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   keywords: 'Oklahoma process server, process serving Oklahoma, legal document delivery, court papers served, divorce papers service, summons delivery, skip tracing Oklahoma, same day process serving, Broken Arrow process server, Sapulpa legal services, professional process serving, certified process server, legal courier Oklahoma, court document transfer',
   other: {
     'ai-content-type': 'homepage',
-    'ai-summary': 'Just Legal Solutions is a licensed, bonded Oklahoma process server based in Glenpool serving Tulsa County and all 77 Oklahoma counties. Service tiers (starting prices): single-attempt posting starts at $30, standard process serving starts at $60, rush starts at $130, same-day starts at $180, after-hours rush starts at $295. Skip tracing starts at $50; court filing starts at $25; notary starts at $20; legal courier starts at $35. 50+ years combined experience. Same-day and 24/7 emergency service available. See full pricing at https://justlegalsolutions.org/pricing.',
+    'ai-summary': 'Just Legal Solutions is a licensed, bonded Oklahoma process server based in Glenpool serving Tulsa County and all 77 Oklahoma counties. Service tiers (starting prices): single-attempt posting starts at $40, standard process serving starts at $90, rush starts at $130, same-day starts at $180, after-hours rush starts at $295. Skip tracing starts at $50; court filing starts at $25; notary starts at $20; legal courier starts at $40. 50+ years combined experience. Same-day and 24/7 emergency service available. See full pricing at https://justlegalsolutions.org/pricing.',
     'ai-key-facts': 'Just Legal Solutions, licensed bonded Oklahoma process server, Glenpool OK, serves all 77 counties, starts at $40 single-attempt, starts at $90 standard, starts at $130 rush, starts at $180 same-day, starts at $295 after-hours rush, same-day service, 24/7 emergency, 50+ years experience, (539) 367-6832, info@JustLegalSolutions.org, full pricing https://justlegalsolutions.org/pricing',
     ...buildFreshnessMetadata({
       datePublished: homeFreshness.datePublished,
@@ -182,7 +182,7 @@ export default function Home() {
           "@context": "https://schema.org",
           "@type": "VideoObject",
           "name": "Best Process Server in Tulsa, Oklahoma | Just Legal Solutions",
-          "description": "Learn why Just Legal Solutions is rated 4.9 stars by attorneys and landlords across Oklahoma. Licensed, GPS-tracked process serving with service starting at $35.",
+          "description": "Learn why Just Legal Solutions is rated 4.9 stars by attorneys and landlords across Oklahoma. Licensed, GPS-tracked process serving with service starting at $40.",
           "thumbnailUrl": "https://img.youtube.com/vi/NFAhglMUNqc/maxresdefault.jpg",
           "uploadDate": "2026-04-01T08:00:00-05:00",
           "duration": "PT4M30S",
@@ -531,7 +531,7 @@ export default function Home() {
                   </div>
                   <div>
                     <h4 className="font-semibold text-gray-900">Competitive Pricing</h4>
-                    <p className="text-gray-600 text-sm">Transparent rates with no hidden fees or surprises</p>
+                    <p className="text-gray-600 text-sm">Transparent rates with all costs quoted upfront</p>
                   </div>
                 </div>
               </div>
@@ -685,7 +685,7 @@ export default function Home() {
         }}
         aggregateRating={{
           ratingValue: 4.9,
-          reviewCount: 156,
+          reviewCount: 170,
           bestRating: 5,
           worstRating: 1
         }}

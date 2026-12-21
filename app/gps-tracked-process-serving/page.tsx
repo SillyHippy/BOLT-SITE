@@ -99,7 +99,7 @@ export default function GPSTrackedProcessServing() {
           pageDescription="GPS-verified process serving in Oklahoma with timestamped location data, photo documentation, and court-admissible proof of service."
           pageUrl="https://justlegalsolutions.org/gps-tracked-process-serving"
           siteName="Just Legal Solutions"
-          reviewCount={156}
+          reviewCount={170}
           services={['GPS Tracked Process Serving', 'Process Serving', 'Legal Document Delivery']}
           breadcrumbs={[
             { name: 'Home', url: '/' },

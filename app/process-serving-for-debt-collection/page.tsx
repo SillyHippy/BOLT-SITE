@@ -107,7 +107,7 @@ export default function ProcessServingForDebtCollection() {
           pageDescription="High-volume process serving for Oklahoma debt collection agencies — collection lawsuit service, skip tracing, FDCPA-compliant documentation, and GPS-verified statewide coverage."
           pageUrl="https://justlegalsolutions.org/process-serving-for-debt-collection"
           siteName="Just Legal Solutions"
-          reviewCount={156}
+          reviewCount={170}
           services={['Process Serving for Debt Collection', 'Collection Lawsuit Service', 'Skip Tracing', 'Affidavit of Service']}
           breadcrumbs={[
             { name: 'Home', url: '/' },

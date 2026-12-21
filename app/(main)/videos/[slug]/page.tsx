@@ -138,7 +138,7 @@ export default async function VideoPage({ params }: { params: Promise<{ slug: st
     },
     {
       question: 'How does same-day process serving work in Tulsa?',
-      answer: 'When you contact us before noon, we can dispatch a licensed process server the same day in most Tulsa-metro cases. Same-day rush service starts at $150 and includes GPS-tracked attempts and expedited affidavits.',
+      answer: 'When you contact us before noon, we can dispatch a licensed process server the same day in most Tulsa-metro cases. Same-day rush service starts at $180 and includes GPS-tracked attempts and expedited affidavits.',
     },
     {
       question: 'What is the fastest way to serve papers in Oklahoma?',
@@ -410,7 +410,7 @@ export default async function VideoPage({ params }: { params: Promise<{ slug: st
               Serving Glenpool, Broken Arrow, Owasso, Bixby, Jenks, Sand Springs, and statewide locations.
             </p>
             <p className="text-sm text-gray-600 mt-2">
-              <strong>Same-day service available</strong> | Emergency 2-hour delivery | Starting at $90 flat-rate
+              <strong>Same-day service available</strong> | Emergency 2-hour delivery | Starting at $90 with distance charges quoted upfront
             </p>
           </div>
 
@@ -511,7 +511,7 @@ export default async function VideoPage({ params }: { params: Promise<{ slug: st
             <h2 className="text-2xl font-bold text-white mb-3">Need Process Serving in Oklahoma?</h2>
             <p className="text-blue-100 text-base max-w-xl mx-auto mb-6">
               <strong>Licensed, GPS-tracked process server</strong> covering all 77 Oklahoma counties. 
-              Starting at <strong className="text-white">$90 flat-rate</strong> with same-day service available.
+              Starting at <strong className="text-white">$90</strong> with same-day service available.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link

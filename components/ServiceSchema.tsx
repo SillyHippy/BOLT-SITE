@@ -43,7 +43,7 @@ export default function ServiceSchema() {
             "description": "Professional document delivery within 3-5 business days",
             "url": "https://justlegalsolutions.org/services"
           },
-          "price": "60",
+          "price": "90",
           "priceCurrency": "USD"
         },
         {
@@ -54,7 +54,7 @@ export default function ServiceSchema() {
             "description": "Expedited document delivery within 1-2 business days",
             "url": "https://justlegalsolutions.org/services"
           },
-          "price": "100",
+          "price": "130",
           "priceCurrency": "USD"
         },
         {
@@ -65,7 +65,7 @@ export default function ServiceSchema() {
             "description": "Urgent document delivery on the same day",
             "url": "https://justlegalsolutions.org/services"
           },
-          "price": "150",
+          "price": "180",
           "priceCurrency": "USD"
         },
         {
@@ -76,12 +76,12 @@ export default function ServiceSchema() {
             "description": "Critical document delivery within 2 hours",
             "url": "https://justlegalsolutions.org/services"
           },
-          "price": "200",
+          "price": "295",
           "priceCurrency": "USD"
         }
       ]
     },
-    "priceRange": "$35-$200",
+    "priceRange": "$40-$295",
     "image": "https://justlegalsolutions.org/images/jls-logo.webp",
     "geo": {
       "@type": "GeoCoordinates",
@@ -99,7 +99,7 @@ export default function ServiceSchema() {
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": 4.9,
-      "reviewCount": 156,
+      "reviewCount": 170,
       "bestRating": 5,
       "worstRating": 1
     },

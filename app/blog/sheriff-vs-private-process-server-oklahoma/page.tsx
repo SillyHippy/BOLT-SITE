@@ -86,7 +86,7 @@ export default function SheriffVsPrivateProcessServerOklahoma() {
         pageDescription="Compare sheriff vs. private process servers in Oklahoma. Cost, speed, success rates, flexibility, and which option is right for your legal needs."
         pageUrl="https://justlegalsolutions.org/blog/sheriff-vs-private-process-server-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Same-Day Service']}
         breadcrumbs={[
           { name: 'Home', url: '/' },
@@ -292,19 +292,19 @@ export default function SheriffVsPrivateProcessServerOklahoma() {
                 <tbody>
                   <tr className="border-b">
                     <td className="px-4 py-3 text-sm text-gray-700">Standard service (Tulsa metro)</td>
-                    <td className="px-4 py-3 text-sm text-gray-700">$90.00 - $85.00</td>
+                    <td className="px-4 py-3 text-sm text-gray-700">$85.00 - $90.00</td>
                   </tr>
                   <tr className="border-b">
                     <td className="px-4 py-3 text-sm text-gray-700">Standard service (Oklahoma City metro)</td>
-                    <td className="px-4 py-3 text-sm text-gray-700">$90.00 - $85.00</td>
+                    <td className="px-4 py-3 text-sm text-gray-700">$85.00 - $90.00</td>
                   </tr>
                   <tr className="border-b">
                     <td className="px-4 py-3 text-sm text-gray-700">Rural/remote counties</td>
-                    <td className="px-4 py-3 text-sm text-gray-700">$130.00 - $125.00</td>
+                    <td className="px-4 py-3 text-sm text-gray-700">$125.00 - $130.00</td>
                   </tr>
                   <tr className="border-b">
                     <td className="px-4 py-3 text-sm text-gray-700">Rush/same-day service</td>
-                    <td className="px-4 py-3 text-sm text-gray-700">$180.00 - $200.00</td>
+                    <td className="px-4 py-3 text-sm text-gray-700">Starting at $180.00</td>
                   </tr>
                   <tr className="border-b">
                     <td className="px-4 py-3 text-sm text-gray-700">Emergency (2-hour) service</td>
@@ -741,7 +741,7 @@ export default function SheriffVsPrivateProcessServerOklahoma() {
             <ul>
               <li><strong><Link href="/pricing" className="text-blue-600 hover:underline">Oklahoma Process Server Pricing Guide</Link></strong> – Detailed breakdown of costs across Oklahoma counties and service types</li>
               <li><strong><Link href="/same-day-process-server" className="text-blue-600 hover:underline">Same-Day Process Server Services</Link></strong> – When you need documents served urgently in Tulsa and surrounding areas</li>
-              <li><strong><Link href="/pricing" className="text-blue-600 hover:underline">How Much Does a Process Server Cost in Oklahoma?</Link></strong> – Transparent pricing for all service levels with no hidden fees</li>
+              <li><strong><Link href="/pricing" className="text-blue-600 hover:underline">How Much Does a Process Server Cost in Oklahoma?</Link></strong> – Transparent pricing for all service levels, with all charges disclosed upfront</li>
               <li><strong><Link href="/oklahoma-process-server-faq" className="text-blue-600 hover:underline">Oklahoma Process Server FAQ</Link></strong> – Answers to common questions about process serving requirements and procedures</li>
               <li><strong><Link href="/process-serving" className="text-blue-600 hover:underline">Professional Process Serving Services</Link></strong> – Complete overview of our service offerings and coverage areas</li>
             </ul>
@@ -787,7 +787,7 @@ export default function SheriffVsPrivateProcessServerOklahoma() {
               </Link>
               <Link href="/pricing" className="group block p-5 bg-gradient-to-br from-blue-50 to-white rounded-xl border border-blue-100 hover:border-blue-300 hover:shadow-[0_0_15px_rgba(59,130,246,0.15)] transition-all duration-300">
                 <span className="font-semibold text-blue-900 group-hover:text-blue-700 transition-colors">How Much Does a Process Server Cost in Oklahoma?</span>
-                <p className="text-sm text-gray-600 mt-1"> – Transparent pricing for all service levels with no hidden fees</p>
+                <p className="text-sm text-gray-600 mt-1"> – Transparent pricing for all service levels, with all charges disclosed upfront</p>
               </Link>
               <Link href="/oklahoma-process-server-faq" className="group block p-5 bg-gradient-to-br from-blue-50 to-white rounded-xl border border-blue-100 hover:border-blue-300 hover:shadow-[0_0_15px_rgba(59,130,246,0.15)] transition-all duration-300">
                 <span className="font-semibold text-blue-900 group-hover:text-blue-700 transition-colors">Oklahoma Process Server FAQ</span>

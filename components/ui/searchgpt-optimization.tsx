@@ -210,7 +210,7 @@ export default function SearchGPTOptimization({
     "aggregateRating": {
       "@type": "AggregateRating",
       "ratingValue": "4.9",
-      "reviewCount": "156",
+      "reviewCount": "170",
       "description": "Consistently rated as Oklahoma's top process serving company"
     }
   };

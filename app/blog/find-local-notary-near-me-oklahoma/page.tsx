@@ -16,7 +16,7 @@ const faqs = [
   {
     question: "How much does a notary cost at a UPS Store in Oklahoma?",
     answer:
-      "UPS Store notary fees typically range from $5 to $15 per signature in Oklahoma, depending on the document type and location. However, this does not include the cost of parking, travel time, or waiting in line. Mobile notary services like Just Legal Solutions offer competitive flat-rate pricing that includes travel to your location, often saving you both time and money when you factor in all associated costs.",
+      "UPS Store notary fees typically range from $5 to $15 per signature in Oklahoma, depending on the document type and location. However, this does not include the cost of parking, travel time, or waiting in line. Mobile notary services like Just Legal Solutions offer transparent pricing with travel to your location quoted upfront, often saving you both time and money when you factor in all associated costs.",
   },
   {
     question: "Can I get documents notarized at a bank in Oklahoma?",
@@ -551,9 +551,8 @@ export default function BlogPost() {
             multiple documents.
           </p>
           <p className="text-gray-700 leading-relaxed mb-6">
-            At Just Legal Solutions, we offer transparent, flat-rate mobile
-            notary pricing so you know exactly what you'll pay before we
-            arrive. Call us at{" "}
+            At Just Legal Solutions, we offer transparent mobile notary
+            pricing so you know exactly what you'll pay before we arrive. Call us at{" "}
             <strong>(539) 367-6832</strong> for a no-obligation quote.
           </p>
 

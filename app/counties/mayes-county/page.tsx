@@ -278,7 +278,7 @@ export default function MayesCountyCountyPage() {
         title="Process Server Mayes County, OK | Pryor"
         description="Licensed process server in Mayes County, Oklahoma. Serving Pryor, Chouteau, and all surrounding communities."
         faqItems={pageFAQs.slice(0, 6)}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Counties', item: 'https://justlegalsolutions.org/counties' },

@@ -204,7 +204,7 @@ export default function LegalPostingProcessServer() {
                 <li><Link href="/service-areas/broken-arrow" className="underline">Broken Arrow Process Server</Link></li>
                 <li><Link href="/service-areas/glenpool" className="underline">Glenpool Process Server</Link></li>
                 <li><Link href="/service-areas/owasso" className="underline">Owasso Process Server</Link></li>
-                <li><Link href="/pricing" className="underline">Posting &amp; Mailing Service Pricing</Link> &mdash; Transparent flat-rate pricing for legal posting</li>
+                <li><Link href="/pricing" className="underline">Posting &amp; Mailing Service Pricing</Link> &mdash; Transparent starting-rate pricing for legal posting</li>
               </ul>
             </section>
           </div>
@@ -222,7 +222,7 @@ export default function LegalPostingProcessServer() {
         serviceName="Legal Posting Process Server"
         serviceDescription="Professional legal posting and public notice services throughout Oklahoma with expert process server support."
         serviceArea="Oklahoma"
-        priceRange="$40-$200"
+        priceRange="$40-$295"
         telephone="+1-539-367-6832"
         address={{
           streetAddress: "Statewide Service",
@@ -231,7 +231,7 @@ export default function LegalPostingProcessServer() {
           postalCode: "74101",
           addressCountry: "US"
         }}
-        reviewCount={156}
+        reviewCount={170}
         faqItems={transformedFaqs}
       />
     </>

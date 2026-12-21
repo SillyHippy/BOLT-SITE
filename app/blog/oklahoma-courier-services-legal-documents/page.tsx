@@ -183,7 +183,7 @@ export default function BlogPost() {
             Legal courier pricing depends on several factors including distance, delivery speed, document volume, and any special handling requirements. Local deliveries within a single metropolitan area typically fall at our base rate. Deliveries spanning greater distances or requiring transit between cities are priced according to mileage and time. Rush and same-day services are priced at premium rates reflecting the priority handling and dedicated resources involved. Scheduled recurring deliveries often qualify for reduced rates due to the efficiency of planned routes.
           </p>
           <p className="mb-4">
-            When evaluating courier costs, consider the value of the service in context. A missed filing deadline can result in case dismissal, sanctions, or loss of client confidence. A compromised confidential document can lead to malpractice exposure. The cost of professional legal courier service is minimal compared to the risks of relying on untracked, unbonded delivery methods. For current pricing on all our delivery services, view our pricing page. We are committed to transparent pricing with no hidden fees.
+            When evaluating courier costs, consider the value of the service in context. A missed filing deadline can result in case dismissal, sanctions, or loss of client confidence. A compromised confidential document can lead to malpractice exposure. The cost of professional legal courier service is minimal compared to the risks of relying on untracked, unbonded delivery methods. For current pricing on all our delivery services, view our pricing page. We are committed to transparent pricing with all charges disclosed upfront.
           </p>
         </section>
 
@@ -233,7 +233,7 @@ export default function BlogPost() {
         <section className="bg-blue-50 rounded-lg p-6 mb-8">
           <h2 className="text-2xl font-semibold mb-4">Secure Legal Document Delivery Across Oklahoma</h2>
           <p className="mb-4">
-            When your legal documents need to move safely, quickly, and with full accountability, trust the bonded couriers at Just Legal Solutions. With 50 years of combined experience, GPS-verified tracking, and coverage of all 77 Oklahoma counties, we provide the secure transport that legal professionals demand. Licensed and bonded under Oklahoma Title 12 O.S. 158.1, rated 4.9 stars from over 156 reviews, and committed to transparent pricing with no hidden fees.
+            When your legal documents need to move safely, quickly, and with full accountability, trust the bonded couriers at Just Legal Solutions. With 50 years of combined experience, GPS-verified tracking, and coverage of all 77 Oklahoma counties, we provide the secure transport that legal professionals demand. Licensed and bonded under Oklahoma Title 12 O.S. 158.1, rated 4.9 stars from over 170 reviews, and committed to transparent pricing with all charges disclosed upfront.
           </p>
           <p className="mb-4">For current pricing on all our services, <Link href="/pricing" className="text-blue-600 font-semibold">view our pricing page</Link>.</p>
           <p className="font-semibold">Call <a href="tel:539-367-6832" className="text-blue-600">(539) 367-6832</a> or <Link href="/" className="text-blue-600">request service online</Link>. We serve all 77 Oklahoma counties.</p>

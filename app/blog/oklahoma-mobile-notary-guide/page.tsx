@@ -351,8 +351,8 @@ export default function BlogPost() {
             </li>
           </ul>
           <p className="mb-4">
-            At Just Legal Solutions, we believe in transparent pricing with no
-            hidden fees. For current rates on all our mobile notary services,
+            At Just Legal Solutions, we believe in transparent pricing with all
+            charges disclosed upfront. For current rates on all our mobile notary services,
             please visit our pricing page.
             We will always provide a clear quote before confirming your
             appointment.
@@ -447,7 +447,7 @@ export default function BlogPost() {
             Regardless of the document type, our experienced team ensures that
             every notarization is performed in strict compliance with Oklahoma
             law. We have served thousands of documents across all 77 Oklahoma
-            counties, earning a <strong>4.9-star rating from over 156 reviews</strong>{' '}
+            counties, earning a <strong>4.9-star rating from over 170 reviews</strong>{' '}
             for our professionalism and reliability.
           </p>
         </section>
@@ -471,9 +471,8 @@ export default function BlogPost() {
           </p>
           <p className="mb-4">
             <strong>Step 2 — Receive a Quote:</strong> We will provide a clear,
-            upfront quote for your mobile notary appointment. There are no
-            hidden fees — you will know exactly what to expect before we
-            confirm your booking.
+            upfront quote for your mobile notary appointment. All charges are disclosed upfront — you will know exactly what to
+            expect before we confirm your booking.
           </p>
           <p className="mb-4">
             <strong>Step 3 — Meet Your Notary:</strong> Your commissioned,
@@ -568,7 +567,7 @@ export default function BlogPost() {
           <p className="mb-4">
             When you need a notary who comes to you, trust the experienced team
             at Just Legal Solutions. With over 50 years of combined experience,
-            a 4.9-star rating from 156+ reviews, and coverage across all 77
+            a 4.9-star rating from 170+ reviews, and coverage across all 77
             Oklahoma counties, we are your go-to source for professional mobile
             notary services. From standard appointments to after-hours emergency
             notarizations, we deliver convenient, reliable service wherever you

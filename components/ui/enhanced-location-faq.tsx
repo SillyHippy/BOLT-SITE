@@ -26,7 +26,7 @@ export default function EnhancedLocationFAQ({ city, county, isNewLocation = fals
     },
     {
       question: `How much does process serving cost in ${city}, Oklahoma?`,
-      answer: `Process serving rates start at $60 for standard service in ${city}. Visit our pricing page for detailed rates on rush service, same-day delivery, and emergency options.`
+      answer: `Process serving rates start at $40 in ${city}, with standard service at $90. Visit our pricing page for detailed rates on rush service, same-day delivery, and emergency options.`
     },
     {
       question: `Do you handle court filing services in ${city}?`,

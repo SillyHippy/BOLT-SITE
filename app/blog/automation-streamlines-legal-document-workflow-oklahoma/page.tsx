@@ -72,7 +72,7 @@ const faqs: { question: string; answer: string }[] = [
   },
   {
     question: 'Can automation help with process serving and legal support services?',
-    answer: 'Absolutely. Process servers use automated affidavit generation, GPS-stamped proof of service, and real-time status updates. Legal support providers leverage automation for document intake, deadline tracking, client communication, and digital documentation. At Just Legal Solutions, automation enables affidavit generation in under 15 minutes and provides 95% first-attempt success rates through AI-powered routing. Notaries benefit from electronic acknowledgment generation and automated journal entries, while couriers use digital chain-of-custody tracking.',
+    answer: 'Absolutely. Process servers use automated affidavit generation, GPS-stamped proof of service, and real-time status updates. Legal support providers leverage automation for document intake, deadline tracking, client communication, and digital documentation. At Just Legal Solutions, automation enables affidavit generation in under 15 minutes and AI-powered routing of service attempts. Notaries benefit from electronic acknowledgment generation and automated journal entries, while couriers use digital chain-of-custody tracking.',
   },
   {
     question: 'How do I format documents for Oklahoma e-filing?',
@@ -338,7 +338,7 @@ export default function BlogPost() {
             Consider the process server who serves dozens of documents per week. Before automation, each affidavit of service required manual data entry: defendant name, service address, date and time, manner of service, and descriptive notes. With automation, the server scans a QR code at the service location, and the system pre-populates the affidavit with GPS coordinates, timestamps, and case information pulled from the order. What used to take 20 minutes now takes 3. Multiply that across a hundred services per month, and the time savings become transformative. The server completes more jobs per day, clients get faster updates, and the risk of data entry errors drops to near zero.
           </p>
           <p>
-            At Just Legal Solutions, we have invested heavily in automation for our own operations. Our affidavit generation system produces complete, court-ready documents in under 15 minutes. Our AI-powered routing system achieves 95% first-attempt success rates by analyzing address data, historical delivery patterns, and real-time traffic conditions. Electronic proof of service and digital signatures are now standard across our operations, and our clients receive automated status updates at every milestone. If you are a legal support provider wondering whether automation is worth the investment, the answer is a definitive yes.
+            At Just Legal Solutions, we have invested heavily in automation for our own operations. Our affidavit generation system produces complete, court-ready documents in under 15 minutes. Our AI-powered routing system plans service attempts by analyzing address data, historical delivery patterns, and real-time traffic conditions. Electronic proof of service and digital signatures are now standard across our operations, and our clients receive automated status updates at every milestone. If you are a legal support provider wondering whether automation is worth the investment, the answer is a definitive yes.
           </p>
 
           <h3>Getting Started: A Practical Roadmap for Oklahoma Firms</h3>

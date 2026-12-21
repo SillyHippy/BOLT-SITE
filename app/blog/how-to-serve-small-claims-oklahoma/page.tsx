@@ -124,7 +124,7 @@ export default function HowToServeSmallClaimsOklahoma() {
         pageDescription="Step-by-step guide to serving small claims papers in Oklahoma. Learn about the $10,000 limit, service methods, timelines, return of service requirements, and self-rep tips."
         pageUrl="https://justlegalsolutions.org/blog/how-to-serve-small-claims-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Small Claims Service', 'Legal Document Delivery']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

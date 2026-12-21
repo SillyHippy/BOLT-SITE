@@ -51,7 +51,7 @@ const faqs = [
   },
   {
     question: 'How much does it cost to hire a notary for a real estate closing in Oklahoma?',
-    answer: 'The cost of hiring a notary or loan signing agent for a real estate closing in Oklahoma typically ranges from our rush rate to $250 for a standard residential transaction. This fee usually includes travel to your location (for mobile notaries), notarization of all documents in the loan package, and return document shipping or scanning. Factors that affect pricing include: the location (rural areas may cost more due to travel distance), the complexity of the transaction (refinances, purchases, HELOCs, reverse mortgages, and commercial transactions vary in document count), timing (evening, weekend, or rush appointments may carry premium pricing), and whether the notary was hired directly by you or through a signing service. At Just Legal Solutions, we provide transparent, upfront pricing with no hidden fees. Call us at (539) 367-6832 for a quote specific to your closing.',
+    answer: 'The cost of hiring a notary or loan signing agent for a real estate closing in Oklahoma typically ranges from our rush rate to $250 for a standard residential transaction. This fee usually includes travel to your location (for mobile notaries), notarization of all documents in the loan package, and return document shipping or scanning. Factors that affect pricing include: the location (rural areas may cost more due to travel distance), the complexity of the transaction (refinances, purchases, HELOCs, reverse mortgages, and commercial transactions vary in document count), timing (evening, weekend, or rush appointments may carry premium pricing), and whether the notary was hired directly by you or through a signing service. At Just Legal Solutions, we provide transparent, upfront pricing with all charges disclosed before your appointment. Call us at (539) 367-6832 for a quote specific to your closing.',
   },
   {
     question: 'What documents will I need to sign at my real estate closing?',
@@ -143,7 +143,7 @@ export default function BlogPost() {
 
           <h3 className="text-xl font-semibold mb-3 mt-6">Step 4: Discuss Location, Timing, and Fees</h3>
           <p className="mb-4">
-            Before hiring, confirm the notary's availability for your closing date and time, their willingness to travel to your preferred location, their fee structure (including travel fees, printing fees, and after-hours premiums), their policy for handling errors or corrections, and their document return process and timeline. At Just Legal Solutions, we offer flexible scheduling including evenings and weekends, travel to any location in all 77 Oklahoma counties, transparent flat-rate pricing, same-day document scanning and return, and a satisfaction guarantee on all closing signings.
+            Before hiring, confirm the notary's availability for your closing date and time, their willingness to travel to your preferred location, their fee structure (including travel fees, printing fees, and after-hours premiums), their policy for handling errors or corrections, and their document return process and timeline. At Just Legal Solutions, we offer flexible scheduling including evenings and weekends, travel to any location in all 77 Oklahoma counties, transparent pricing, same-day document scanning and return, and a satisfaction guarantee on all closing signings.
           </p>
         </section>
 

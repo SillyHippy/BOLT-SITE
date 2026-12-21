@@ -111,7 +111,7 @@ export default function BlogPost() {
           mean the difference between a smooth case and a delayed dismissal. At
           Just Legal Solutions, our team brings over 50 years of combined
           experience and has served thousands of documents across all 77
-          Oklahoma counties. Rated 4.9 stars from 156+ reviews and licensed
+          Oklahoma counties. Rated 4.9 stars from 170+ reviews and licensed
           under Oklahoma Title 12 O.S. 158.1, we wrote this guide to compare{' '}
           <Link href="/process-serving" className="text-blue-600 hover:underline">
             process serving

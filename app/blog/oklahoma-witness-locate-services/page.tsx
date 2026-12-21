@@ -355,7 +355,7 @@ export default function BlogPost() {
             Pricing for witness locate services varies based on the complexity
             of the search, the amount of information provided, and the required
             turnaround time. At Just Legal Solutions, we offer transparent
-            pricing with no hidden fees. Our base rate covers a standard locate
+            pricing with all charges disclosed upfront. Our base rate covers a standard locate
             effort using database searches and public records review.
           </p>
           <p className="mb-4">
@@ -422,7 +422,7 @@ export default function BlogPost() {
             Whether your case is in Oklahoma County, Tulsa County, or any of
             the state&apos;s rural counties, we have the resources and experience to
             locate your witnesses and keep your case moving forward. Our 4.9
-            star rating from over 156 client reviews reflects our commitment to
+            star rating from over 170 client reviews reflects our commitment to
             professionalism, accuracy, and results.
           </p>
         </section>

@@ -13,7 +13,7 @@
         "Just Legal",
         "Just Legal Solutions Tulsa"
       ],
-      "description": "Premier process serving company in Tulsa, Oklahoma with 156+ five-star reviews, serving all 77 Oklahoma counties",
+      "description": "Process serving company in Tulsa, Oklahoma with 170+ verified reviews (4.9 stars), serving all 77 Oklahoma counties",
       "url": "https://justlegalsolutions.org",
       "telephone": "(539) 367-6832",
       "priceRange": "$$",
@@ -68,7 +68,7 @@
               "name": "Standard Process Serving",
               "description": "Professional legal document service within 5-7 business days"
             },
-            "price": "60.00",
+            "price": "90.00",
             "priceCurrency": "USD",
             "priceValidUntil": "2026-12-31"
           },
@@ -79,7 +79,7 @@
               "name": "Rush Process Serving",
               "description": "Expedited legal document service within 1-3 business days"
             },
-            "price": "100.00",
+            "price": "130.00",
             "priceCurrency": "USD"
           },
           {
@@ -89,7 +89,7 @@
               "name": "Same-Day Process Serving",
               "description": "Urgent legal document service within 24 hours"
             },
-            "price": "150.00",
+            "price": "180.00",
             "priceCurrency": "USD"
           },
           {
@@ -99,15 +99,15 @@
               "name": "Skip Tracing",
               "description": "Locate difficult-to-find individuals using database searches"
             },
-            "price": "35.00",
+            "price": "50.00",
             "priceCurrency": "USD"
           }
         ]
       },
       "aggregateRating": {
         "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "reviewCount": 156,
+        "ratingValue": "4.9",
+        "reviewCount": 170,
         "bestRating": "5",
         "worstRating": "1"
       },

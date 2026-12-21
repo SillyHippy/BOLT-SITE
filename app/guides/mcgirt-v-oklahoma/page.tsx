@@ -52,7 +52,7 @@ export default async function McGirtGuidePage() {
         pageDescription="How the landmark McGirt v. Oklahoma Supreme Court decision affects process serving on tribal land."
         pageUrl="https://justlegalsolutions.org/guides/mcgirt-v-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Tribal Land Process Serving', 'Process Serving', 'Legal Document Delivery']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

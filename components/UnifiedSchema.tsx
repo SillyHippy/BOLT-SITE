@@ -313,7 +313,7 @@ const UnifiedSchema: React.FC<UnifiedSchemaProps> = (props) => {
       'https://justlegalsolutions.org/images/tulsa-process-server.webp',
       'https://justlegalsolutions.org/image-pack/images/image-002-home-og.webp'
     ],
-    priceRange: '$35-$265',
+    priceRange: '$40-$295',
     paymentAccepted: ['Cash', 'Check', 'Credit Card', 'Venmo', 'PayPal', 'Zelle'],
     currenciesAccepted: 'USD',
     logo: {
@@ -551,7 +551,7 @@ const UnifiedSchema: React.FC<UnifiedSchemaProps> = (props) => {
     // 2025 SEO Dominance Features (Enhanced for AI)
     (organizationSchema as any).foundingDate = '2025-03-01';
     (organizationSchema as any).slogan = 'Oklahoma\'s #1 Process Server - Professional, Fast, Reliable';
-    (organizationSchema as any).description = 'Licensed and bonded Oklahoma process server providing postings ($35+), standard process serving ($60+), rush ($100+), same-day rush ($150+), and after-hours rush ($265+) document delivery across all 77 counties with GPS tracking and digital affidavits.';
+    (organizationSchema as any).description = 'Licensed and bonded Oklahoma process server providing postings ($40+), standard process serving ($90+), rush ($130+), same-day rush ($180+), and after-hours rush ($295+) document delivery across all 77 counties with GPS tracking and digital affidavits.';
     const statewideCoverage = [
       {
         '@type': 'State',
@@ -682,7 +682,7 @@ const UnifiedSchema: React.FC<UnifiedSchemaProps> = (props) => {
     organizationSchema.aggregateRating = {
       '@type': 'AggregateRating',
       'ratingValue': aggregateRating.ratingValue ? aggregateRating.ratingValue : 4.9,
-      'reviewCount': aggregateRating.reviewCount ? aggregateRating.reviewCount : 156,
+      'reviewCount': aggregateRating.reviewCount ? aggregateRating.reviewCount : 170,
       'bestRating': aggregateRating.bestRating ? aggregateRating.bestRating : 5,
       'worstRating': aggregateRating.worstRating ? aggregateRating.worstRating : 1
     };

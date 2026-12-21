@@ -53,7 +53,7 @@ const faqs: { question: string; answer: string }[] = [
   },
   {
     question: 'What does a process server cost in Oklahoma?',
-    answer: 'Pricing depends on speed and difficulty. Single-attempt posting starts at $30, standard service starts at $90, rush service starts at $130, same-day service starts at $180, triple-attempt service for evasive defendants starts at $200, and after-hours rush starts at $295. See /pricing for full details.'
+    answer: 'Pricing depends on speed and difficulty. Single-attempt posting starts at $40, standard service starts at $90, rush service starts at $130, same-day service starts at $180, triple-attempt service for evasive defendants starts at $255, and after-hours rush starts at $295. See /pricing for full details.'
   },
   {
     question: 'What red flags should I watch for when hiring a process server?',
@@ -86,7 +86,7 @@ export default function HowToHireProcessServerOklahoma() {
         pageDescription="Step-by-step 2026 checklist for hiring a licensed Oklahoma process server: license/bond verification, GPS proof, court-ready affidavits, transparent pricing starts at $40."
         pageUrl="https://justlegalsolutions.org/blog/how-to-hire-a-process-server-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Skip Tracing', 'Court Filing']}
         breadcrumbs={[
           { name: 'Home', url: '/' },
@@ -192,7 +192,7 @@ export default function HowToHireProcessServerOklahoma() {
                     ['Standard Service (up to 3 attempts)', '$90', 'Most civil filings'],
                     ['Rush (1–3 business days)', '$130', 'Tight statute deadlines'],
                     ['Same-Day (4–8 hours)', '$180', 'Last-minute filings'],
-                    ['Triple-Attempt Service', '$200', 'Evasive respondents'],
+                    ['Triple-Attempt Service', '$255', 'Evasive respondents'],
                     ['After-Hours Rush (2-hour)', '$295', 'Emergencies, weekends, nights'],
                   ].map(([tier, price, use]) => (
                     <tr key={tier} className="hover:bg-gray-50">
@@ -277,7 +277,7 @@ export default function HowToHireProcessServerOklahoma() {
             </ul>
 
             <h2>Why Hire Just Legal Solutions</h2>
-            <p>We are licensed, bonded, and active across all 77 Oklahoma counties from our Glenpool home office. Every job ships with a court-ready affidavit, GPS evidence, and same-business-day intake. Our <Link href="/process-serving">process serving services</Link> start at $30, and we offer companion <Link href="/notary">mobile notary</Link>, court filing, and skip tracing under one roof — meaning you do not have to coordinate multiple vendors to keep a case moving.</p>
+            <p>We are licensed, bonded, and active across all 77 Oklahoma counties from our Glenpool home office. Every job ships with a court-ready affidavit, GPS evidence, and same-business-day intake. Our <Link href="/process-serving">process serving services</Link> start at $40, and we offer companion <Link href="/notary">mobile notary</Link>, court filing, and skip tracing under one roof — meaning you do not have to coordinate multiple vendors to keep a case moving.</p>
 
             <hr />
             <p className="text-sm text-gray-500"><em>Disclaimer: This guide provides general information about hiring an Oklahoma process server and is current as of April 2026. Laws and fees may change. This is not legal advice. Consult a licensed Oklahoma attorney for guidance on your specific case.</em></p>

@@ -472,7 +472,7 @@ export default function BlogPost() {
           </p>
           <p className="mb-4">
             We have served thousands of legal documents across all 77 Oklahoma
-            counties, maintaining a 4.9-star rating from over 156 client
+            counties, maintaining a 4.9-star rating from over 170 client
             reviews. Our technology investments enable us to offer same-day
             service, rush delivery, and after-hours options that many law firms
             require. GPS verification provides court-admissible proof of every

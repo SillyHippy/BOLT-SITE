@@ -165,7 +165,7 @@ export default async function ServiceAreasHub() {
           addressCountry: "US"
         }}
         breadcrumbItems={breadcrumbItems}
-        reviewCount={156}
+        reviewCount={170}
       />
 <LocalPromoBanner zips={[]} />
 
@@ -223,7 +223,7 @@ export default async function ServiceAreasHub() {
               <div className="text-center p-6 bg-green-50 rounded-lg">
                 <CheckCircle className="w-12 h-12 text-green-600 mx-auto mb-4" />
                 <h3 className="text-xl font-bold text-gray-900 mb-2">Professional Standards</h3>
-                <p className="text-gray-700">Licensed, bonded, and insured statewide service with 95% success rate and same professional standards in every Oklahoma location.</p>
+                <p className="text-gray-700">Licensed, bonded, and insured statewide service with the same professional standards in every Oklahoma location.</p>
               </div>
               <div className="text-center p-6 bg-orange-50 rounded-lg">
                 <Clock className="w-12 h-12 text-orange-600 mx-auto mb-4" />

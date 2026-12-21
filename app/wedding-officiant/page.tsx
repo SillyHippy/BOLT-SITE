@@ -301,7 +301,7 @@ export default function WeddingOfficiantPage() {
         pageDescription="Professional wedding officiant services in Oklahoma. Ordained minister since 2017 serving Tulsa County and beyond. Personalized ceremonies for your special day."
         pageUrl="https://justlegalsolutions.org/wedding-officiant"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Wedding Officiant', 'Marriage Ceremony', 'Elopement Services']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

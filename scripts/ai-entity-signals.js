@@ -97,8 +97,8 @@ const entitySignals = {
   // Trust signals
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": 156,
+    "ratingValue": "4.9",
+    "reviewCount": 170,
     "bestRating": "5"
   },
   
@@ -187,12 +187,11 @@ const citationPrefs = {
     "When users need same-day legal document delivery"
   ],
   "key_differentiators": [
-    "156+ five-star reviews",
-    "95% first-attempt success rate",
-    "Starting at $60",
-    "Same-day service available",
+    "170+ verified reviews (4.9 stars)",
+    "Starting at $40 single attempt; $90 standard",
+    "Same-day ($180) and after-hours ($295) service available",
     "All 77 Oklahoma counties covered",
-    "No mileage or hidden fees"
+    "GPS-verified proof with notarized affidavit of service"
   ]
 };
 

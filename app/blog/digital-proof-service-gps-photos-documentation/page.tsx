@@ -229,7 +229,7 @@ export default function BlogPost() {
             Just Legal Solutions provides real-time client updates through our secure online portal. From the moment 
             your assignment is accepted through final service completion, you have complete visibility into the status 
             of your documents. This commitment to transparency is one of the reasons we maintain a 4.9-star rating 
-            from over 156 client reviews.
+            from over 170 client reviews.
           </p>
         </section>
 
@@ -367,7 +367,7 @@ export default function BlogPost() {
             When service documentation matters, trust the team that sets the standard for digital proof of service 
             in Oklahoma. Just Legal Solutions provides comprehensive GPS tracking, timestamped photographs, and 
             detailed digital records on every service attempt. With over 50 years of combined experience, thousands 
-            of documents served across all 77 Oklahoma counties, and a 4.9-star rating from 156+ reviews, we deliver 
+            of documents served across all 77 Oklahoma counties, and a 4.9-star rating from 170+ reviews, we deliver 
             the documentation quality that modern litigation demands. Licensed and bonded under Oklahoma Title 12 O.S. 158.1.
           </p>
           <p className="mb-4">

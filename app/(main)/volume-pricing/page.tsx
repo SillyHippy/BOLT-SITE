@@ -102,7 +102,7 @@ export default function VolumePricingPage() {
         pageDescription="Volume process serving and bulk rates for Oklahoma firms and businesses — consolidated invoicing, priority scheduling, dedicated account management."
         pageUrl="https://justlegalsolutions.org/volume-pricing"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Volume Process Serving', 'Bulk Serve Programs', 'Consolidated Invoicing', 'Lender Programs']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

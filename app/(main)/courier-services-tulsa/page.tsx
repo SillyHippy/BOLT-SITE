@@ -28,8 +28,8 @@ export const metadata: Metadata = {
   },
   other: {
     'ai-content-type': 'service-guide',
-    'ai-summary': 'Just Legal Solutions provides professional legal courier services in Tulsa County — courthouse filings, file-stamped copy retrieval, deliveries to judges chambers, firm-to-firm transfers, and discovery/exhibit transport. Starting at $35 with 24/7 emergency availability. Legal courier service is distinct from formal service of process, which is performed by licensed process servers.',
-    'ai-key-facts': 'Legal courier services starting at $30, same-day courthouse filing, file-stamped copy delivery, secure chain-of-custody transport, 24/7 emergency, Tulsa County and all 77 Oklahoma counties.',
+    'ai-summary': 'Just Legal Solutions provides professional legal courier services in Tulsa County — courthouse filings, file-stamped copy retrieval, deliveries to judges chambers, firm-to-firm transfers, and discovery/exhibit transport. Starting at $40 with 24/7 emergency availability. Legal courier service is distinct from formal service of process, which is performed by licensed process servers.',
+    'ai-key-facts': 'Legal courier services starting at $40, same-day courthouse filing, file-stamped copy delivery, secure chain-of-custody transport, 24/7 emergency, Tulsa County and all 77 Oklahoma counties.',
   },
 };
 
@@ -78,7 +78,7 @@ export default function CourierServicesTulsaPage() {
         priceRange="$40-$295"
         aggregateRating={{
           ratingValue: 4.9,
-          reviewCount: 156
+          reviewCount: 170
         }}
         faqItems={faqs.map(faq => ({
           question: faq.question,
@@ -103,7 +103,7 @@ export default function CourierServicesTulsaPage() {
             </h1>
             <div className="direct-answer">
               <p className="text-lg text-gray-800 leading-relaxed mb-4">
-                <strong>We provide professional legal courier services &mdash; courthouse filings, file-stamped copy retrievals, and deliveries to law offices and agencies.</strong> Service of process is performed by our <Link href="/tulsa-process-server" className="text-green-700 font-bold hover:underline">licensed process servers</Link>; see our process serving pages for details. Legal courier service starts at <strong>$35 per delivery</strong> with <strong>24/7 emergency availability</strong>. Call <a href="tel:5393676832" className="text-green-700 font-bold hover:underline">(539) 367-6832</a> for immediate service.
+                <strong>We provide professional legal courier services &mdash; courthouse filings, file-stamped copy retrievals, and deliveries to law offices and agencies.</strong> Service of process is performed by our <Link href="/tulsa-process-server" className="text-green-700 font-bold hover:underline">licensed process servers</Link>; see our process serving pages for details. Legal courier service starts at <strong>$40 per delivery</strong> with <strong>24/7 emergency availability</strong>. Call <a href="tel:5393676832" className="text-green-700 font-bold hover:underline">(539) 367-6832</a> for immediate service.
               </p>
             </div>
           </div>
@@ -263,7 +263,7 @@ export default function CourierServicesTulsaPage() {
               <div className="bg-white border-2 border-red-300 p-6 rounded-lg text-center shadow-lg">
                 <div className="bg-red-600 text-white text-xs font-bold px-3 py-1 rounded-full inline-block mb-2">EMERGENCY</div>
                 <h3 className="text-lg font-bold text-gray-900 mb-2">2-Hour Emergency</h3>
-                <div className="text-4xl font-bold text-red-600 mb-2">$265</div>
+                <div className="text-4xl font-bold text-red-600 mb-2">$295</div>
                 <div className="text-sm text-gray-500 mb-4">Immediate dispatch</div>
                 <ul className="text-sm text-gray-600 space-y-1 text-left">
                   <li>&#x2713; Immediate courier dispatch</li>

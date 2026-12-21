@@ -86,7 +86,7 @@ export default function ProcessServingOilGasCompaniesOklahoma() {
         pageDescription="Specialized process serving for Oklahoma oil and gas litigation. Lease disputes, mineral rights, royalty cases, and serving operators at drilling sites."
         pageUrl="https://justlegalsolutions.org/blog/process-serving-oil-gas-companies-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Same-Day Service']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

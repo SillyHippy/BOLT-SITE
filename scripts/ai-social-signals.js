@@ -100,7 +100,7 @@ ACTIVE SOCIAL PLATFORMS:
 Google Business Profile (Primary)
 - URL: https://g.page/r/justlegalsolutions  
 - Posting: 3x daily
-- Reviews: 156+ five-star reviews
+- Reviews: 170+ verified reviews
 - Status: Verified Business
 
 Facebook

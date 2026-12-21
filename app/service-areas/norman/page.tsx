@@ -325,7 +325,7 @@ export default function NormanProcessServerPage() {
         title="Process Server Norman, OK | Cleveland County | OU Campus Service"
         description="Licensed process server in Norman, Oklahoma. Cleveland County filings, OU campus, NOAA, Norman Regional Hospital. GPS-tracked service."
         faqItems={normanFAQs.slice(0, 4).map(f => ({ question: f.question, answer: f.answer }))}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Service Areas', item: 'https://justlegalsolutions.org/service-areas' },

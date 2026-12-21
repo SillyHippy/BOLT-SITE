@@ -204,7 +204,7 @@ export default function ProcessServerBusinessStartupGuide() {
             <div className="flex-1">
               <p className="text-lg text-slate-700 leading-relaxed mb-4">
                 Written by <strong>Joseph Iannazzi</strong>, Licensed Oklahoma Process Server (Licensed) 
-                and founder of Just Legal Solutions. With over 156 five-star reviews and a statewide 
+                and founder of Just Legal Solutions. With over 170 five-star reviews and a statewide 
                 network of professional servers, I have helped numerous individuals launch successful 
                 process serving careers across Oklahoma.
               </p>

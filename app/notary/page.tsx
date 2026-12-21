@@ -122,7 +122,7 @@ const notaryServiceSchema = {
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.9",
-    "reviewCount": "156"
+    "reviewCount": "170"
   }
 };
 
@@ -192,7 +192,7 @@ const faqSchema = {
 
 const trustBadges = [
   { icon: Shield, label: 'Licensed & Bonded' },
-  { icon: Star, label: '4.9★ (156+ Reviews)' },
+  { icon: Star, label: '4.9★ (170+ Reviews)' },
   { icon: Clock, label: 'Same-Day Available' },
   { icon: Award, label: '50+ Years Combined Experience' },
   { icon: MapPin, label: 'Serving All 77 Oklahoma Counties' },
@@ -348,7 +348,7 @@ export default function NotaryPage() {
                   </div>
                   <div className="bg-white/10 rounded-lg p-4 text-center">
                     <div className="text-3xl font-bold text-white">4.9★</div>
-                    <div className="text-sm text-blue-200">156+ Reviews</div>
+                    <div className="text-sm text-blue-200">170+ Reviews</div>
                   </div>
                   <div className="bg-white/10 rounded-lg p-4 text-center">
                     <div className="text-3xl font-bold text-white">24/7</div>
@@ -561,7 +561,7 @@ export default function NotaryPage() {
                 { icon: Lock, title: 'Secure & Compliant', desc: 'We follow all Oklahoma notary laws, maintain detailed journals, and handle documents with complete confidentiality.' },
                 { icon: Award, title: 'Experienced Team', desc: 'Trusted by Oklahoma\'s legal community since 2020 with 50+ years\' combined experience in legal document services.' },
                 { icon: DollarSign, title: 'Transparent Pricing', desc: 'Notary fees capped by state law. Travel fees quoted upfront. We confirm total price before you book.' },
-                { icon: Star, title: 'Proven Track Record', desc: '156+ verified reviews across Google and our internal client channels (phone, text, email, and survey) with a 5.0★ Google Business Profile average.' },
+                { icon: Star, title: 'Proven Track Record', desc: '170+ verified reviews across Google and our internal client channels (phone, text, email, and survey) with a 4.9★ Google Business Profile average.' },
                 { icon: Users, title: 'One-Stop Shop', desc: 'Need process serving, courier services, or skip tracing too? One call handles everything.' },
               ].map((item, idx) => {
                 const Icon = item.icon;

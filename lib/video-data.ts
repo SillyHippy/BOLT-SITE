@@ -440,7 +440,7 @@ export const fullVideos: Video[] = [
     videoId: 'NFAhglMUNqc',
     title: 'Best Process Server in Tulsa, Oklahoma',
     description:
-      'Why Just Legal Solutions is Tulsa\'s top-rated process server — 156+ five-star reviews, GPS-tracked service, flat-rate pricing, and 24/7 emergency availability.',
+      'Why Just Legal Solutions is Tulsa\'s top-rated process server — 170+ verified reviews, GPS-tracked service, transparent starting rates, and 24/7 emergency availability.',
     datePublished: '2026-03-15',
     duration: 'PT5M0S',
     relatedPage: '/tulsa-process-server',
@@ -451,7 +451,7 @@ export const fullVideos: Video[] = [
     videoId: 'zTuTJiO71Gk',
     title: 'How Much Does a Process Server Cost in Oklahoma? — Full 2026 Pricing Breakdown',
     description:
-      'Complete 2026 pricing guide for Oklahoma process serving: standard $60, rush $150, same-day $265. No mileage fees, no hidden charges across all 77 counties.',
+      'Complete 2026 pricing guide for Oklahoma process serving: single attempt $40, standard $90, rush $130, same-day $180, triple-attempt $255, after-hours $295, across all 77 counties.',
     datePublished: '2026-03-20',
     duration: 'PT9M0S',
     relatedPage: '/how-much-does-process-server-cost',
@@ -654,7 +654,7 @@ export const shorts: Video[] = [
   {
     videoId: 'wqPJSh_RABc',
     title: 'How Much Does a Process Server Cost in Oklahoma?',
-    description: 'Quick breakdown of process server pricing in Oklahoma — no hidden fees, all 77 counties covered.',
+    description: 'Quick breakdown of process server pricing in Oklahoma — starting rates from $40, all 77 counties covered.',
     datePublished: '2026-03-17',
     duration: 'PT60S',
     relatedPage: '/how-much-does-process-server-cost',

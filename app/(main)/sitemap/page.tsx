@@ -567,7 +567,7 @@ const SitemapPage = () => {
         }}
         aggregateRating={{
           ratingValue: 4.9,
-          reviewCount: 156
+          reviewCount: 170
         }}
       />
     </>

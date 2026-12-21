@@ -37,7 +37,7 @@ export const metadata: Metadata = {
 const faqs = [
   {
     question: 'Can I serve my own small claims papers in Oklahoma?',
-    answer: 'You cannot serve your own papers — under 12 O.S. § 2004, the server must be at least 18 and not a party to the case. Any non-party adult can serve, but courts generally prefer a notarized affidavit from a licensed process server because it is harder to challenge later. We charge as low as $35 for a single-attempt posting, which is in reach for almost every pro se plaintiff.',
+    answer: 'You cannot serve your own papers — under 12 O.S. § 2004, the server must be at least 18 and not a party to the case. Any non-party adult can serve, but courts generally prefer a notarized affidavit from a licensed process server because it is harder to challenge later. We charge as low as $40 for a single-attempt posting, which is in reach for almost every pro se plaintiff.',
   },
   {
     question: 'How much time before the small claims hearing must service be completed?',
@@ -45,7 +45,7 @@ const faqs = [
   },
   {
     question: 'What if the defendant will not answer the door?',
-    answer: 'We come back at different times — early morning, evening, and weekends — across the standard tier (up to three attempts) or the triple-attempt tier starting at $200. Where permitted under 12 O.S. § 2004(C)(1), substitute (abode) service may leave documents with a resident at least 15 years old at the defendant\'s dwelling. Title 12 does not prescribe a fixed number of prior personal attempts before that method. Just Legal Solutions follows the service method each document type requires.',
+    answer: 'We come back at different times — early morning, evening, and weekends — across the standard tier (up to three attempts) or the triple-attempt tier starting at $255. Where permitted under 12 O.S. § 2004(C)(1), substitute (abode) service may leave documents with a resident at least 15 years old at the defendant\'s dwelling. Title 12 does not prescribe a fixed number of prior personal attempts before that method. Just Legal Solutions follows the service method each document type requires.',
   },
   {
     question: 'Where do I file the affidavit of service?',

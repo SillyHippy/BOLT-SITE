@@ -169,7 +169,7 @@ export default function BlogPost() {
             The cost of document retrieval services depends on several factors including the type and number of records requested, the custodial office&apos;s copy fees, whether certification is required, the location of the records, and the urgency of the request. Some custodial offices charge per page, others charge flat fees per document or case file, and some charge search fees for locating records in archived or uncatalogued collections. Certification adds an additional fee set by each custodial office. Remote retrieval through online portals typically costs less than in-person retrieval due to eliminated travel time.
           </p>
           <p className="mb-4">
-            At Just Legal Solutions, we maintain transparent pricing with no hidden fees. Our standard rate covers routine retrieval requests with typical turnaround times. Rush requests that require expedited processing are available at our rush rate. Same-day retrieval for urgent matters is available at our same-day rate. Volume discounts apply to firms with regular ongoing retrieval needs. For the most current pricing information, view our pricing page.
+            At Just Legal Solutions, we maintain transparent pricing with all charges disclosed upfront. Our standard rate covers routine retrieval requests with typical turnaround times. Rush requests that require expedited processing are available at our rush rate. Same-day retrieval for urgent matters is available at our same-day rate. Volume discounts apply to firms with regular ongoing retrieval needs. For the most current pricing information, view our pricing page.
           </p>
         </section>
 

@@ -183,7 +183,7 @@ export default function SulphurProcessServerPage() {
         <section className="bg-white rounded-2xl shadow-lg overflow-hidden">
           <div className="p-6 bg-gradient-to-r from-blue-700 to-blue-800 text-white">
             <h2 className="text-2xl font-bold mb-1 flex items-center gap-2"><DollarSign className="h-6 w-6" /> Pricing for Sulphur</h2>
-            <p className="text-blue-100">Flat rates — no hidden mileage fees in Murray County</p>
+            <p className="text-blue-100">Starting rates — distance charges quoted upfront in Murray County</p>
           </div>
           <div className="p-8">
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
@@ -207,7 +207,7 @@ export default function SulphurProcessServerPage() {
               <Link href="/pricing" className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3 rounded-xl transition-colors shadow">
                 <DollarSign className="h-4 w-4" /> View Current Rates &amp; Full Pricing
               </Link>
-              <p className="text-xs text-gray-500 mt-3">All rates are flat — no hidden mileage fees in Murray County.</p>
+              <p className="text-xs text-gray-500 mt-3">All rates are starting rates — distance charges quoted upfront in Murray County.</p>
             </div>
           </div>
         </section>
@@ -292,7 +292,7 @@ export default function SulphurProcessServerPage() {
         title="Process Server Sulphur, OK | Murray County Seat"
         description="Licensed process server in Sulphur, Oklahoma. Serving Murray County District Court and the Chickasaw National Recreation Area."
         faqItems={pageFAQs.slice(0, 4)}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Service Areas', item: 'https://justlegalsolutions.org/service-areas' },

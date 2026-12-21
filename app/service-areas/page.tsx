@@ -293,7 +293,7 @@ export default async function ServiceAreasHub() {
         serviceName="Oklahoma Process Server Service Areas"
         serviceDescription="Professional process server serving statewide throughout all of Oklahoma including all 77 counties with same-day service available."
         serviceArea="Oklahoma, Statewide"
-        priceRange="$40-$200"
+        priceRange="$40-$295"
         telephone="+1-539-367-6832"
         address={{
           streetAddress: "Statewide Service",
@@ -451,7 +451,7 @@ export default async function ServiceAreasHub() {
               <h2 className="text-3xl font-bold text-gray-900 mb-4">
                 Primary Coverage Areas
               </h2>
-              <p className="text-gray-600">Plus all 77 Oklahoma counties served at competitive flat rates</p>
+              <p className="text-gray-600">Plus all 77 Oklahoma counties served at competitive starting rates</p>
             </div>
             <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
               {counties.map((county, index) => (

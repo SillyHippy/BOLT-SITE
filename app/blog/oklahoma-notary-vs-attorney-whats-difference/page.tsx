@@ -192,7 +192,7 @@ export default function BlogPost() {
             Attorney fees, by contrast, reflect the specialized education, training, and liability involved in practicing law. Attorneys typically bill by the hour, though some offer flat-fee arrangements for specific services like drafting a simple will or reviewing a basic contract. Complex litigation or ongoing representation can represent a significant investment.
           </p>
           <p className="mb-4">
-            At Just Legal Solutions, we believe in transparent pricing. For current pricing on all our notary and support services, view our pricing page. We offer competitive rates with no hidden fees, and our clients appreciate knowing exactly what they will pay before any work begins.
+            At Just Legal Solutions, we believe in transparent pricing. For current pricing on all our notary and support services, view our pricing page. We offer competitive rates with all charges disclosed upfront, and our clients appreciate knowing exactly what they will pay before any work begins.
           </p>
         </section>
 

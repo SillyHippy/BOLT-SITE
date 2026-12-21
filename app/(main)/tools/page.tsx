@@ -391,7 +391,7 @@ const ToolsPage = () => {
           <h2 className="text-2xl font-bold mb-4">Need Professional Process Serving?</h2>
           <p className="text-blue-100 max-w-2xl mx-auto mb-6">
             Just Legal Solutions provides licensed, bonded process serving across all 77 Oklahoma counties. 
-            Same-day service available. Flat-rate pricing with no hidden fees.
+            Same-day service available. Starting-rate pricing with distance charges quoted upfront.
           </p>
           <div className="flex flex-wrap justify-center gap-4">
             <Link href="/contact" className="bg-white text-blue-900 px-6 py-3 rounded-lg font-bold hover:bg-gray-100 transition-colors">
@@ -413,7 +413,7 @@ const ToolsPage = () => {
         description="Free tools and forms for process servers—affidavit generator, field sheet creator, 14+ PDF tools, and more. No subscriptions required."
         aggregateRating={{
           ratingValue: 4.9,
-          reviewCount: 156
+          reviewCount: 170
         }}
       />
     </div>

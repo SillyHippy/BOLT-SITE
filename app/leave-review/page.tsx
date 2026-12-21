@@ -65,7 +65,7 @@ function LeaveReviewContent() {
         pageDescription="Share your experience with Just Legal Solutions. Leave a review on our Google Business Profile or Yelp listing."
         pageUrl="https://justlegalsolutions.org/leave-review"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         breadcrumbs={[
           { name: 'Home', url: '/' },
           { name: 'Leave a Review', url: '/leave-review' },

@@ -29,8 +29,8 @@ export const metadata: Metadata = {
   },
   other: {
     'ai-content-type': 'faq',
-    'ai-summary': 'Comprehensive 2026 FAQ for Just Legal Solutions, a Tulsa-based licensed process server covering all 77 Oklahoma counties. Service starts at $40 single-attempt, $90 standard, $130 rush, $180 same-day, and $265 after-hours rush. Topics include company background, service speed, coverage area, pricing, included items, payment methods, volume discounts, legal basics, GPS proof, affidavits, and how to start a serve. See full pricing https://justlegalsolutions.org/pricing.',
-    'ai-key-facts': 'Tulsa process server FAQ. Service starts at $40 single-attempt, $90 standard, $130 rush, $180 same-day, $265 after-hours rush, $20 in-office notary, $25 mobile/RON notary. Licensed under 12 O.S. § 158.1, all 77 Oklahoma counties, GPS-verified, 24/7 availability, accepts cash, check, credit card, Venmo, PayPal, Zelle. Full pricing https://justlegalsolutions.org/pricing, (539) 367-6832.',
+    'ai-summary': 'Comprehensive 2026 FAQ for Just Legal Solutions, a Tulsa-based licensed process server covering all 77 Oklahoma counties. Service starts at $40 single-attempt, $90 standard, $130 rush, $180 same-day, and $295 after-hours rush. Topics include company background, service speed, coverage area, pricing, included items, payment methods, volume discounts, legal basics, GPS proof, affidavits, and how to start a serve. See full pricing https://justlegalsolutions.org/pricing.',
+    'ai-key-facts': 'Tulsa process server FAQ. Service starts at $40 single-attempt, $90 standard, $130 rush, $180 same-day, $295 after-hours rush, $20 in-office notary, $25 mobile/RON notary. Licensed under 12 O.S. § 158.1, all 77 Oklahoma counties, GPS-verified, 24/7 availability, accepts cash, check, credit card, Venmo, PayPal, Zelle. Full pricing https://justlegalsolutions.org/pricing, (539) 367-6832.',
   },
 };
 
@@ -90,7 +90,7 @@ const faqGroups: { heading: string; items: { question: string; answer: string }[
       },
       {
         question: 'Do you charge per attempt or per case?',
-        answer: 'Both options exist. Single-attempt posting is per attempt and starts at $40. Standard service is a flat $90 starting price that includes up to three attempts. Triple-attempt service starts at $200 for evasive respondents who need spread-out attempts on different days and times.',
+        answer: 'Both options exist. Single-attempt posting is per attempt and starts at $40. Standard service is a flat $90 starting price that includes up to three attempts. Triple-attempt service starts at $255 for evasive respondents who need spread-out attempts on different days and times.',
       },
       {
         question: 'Do you accept credit cards?',

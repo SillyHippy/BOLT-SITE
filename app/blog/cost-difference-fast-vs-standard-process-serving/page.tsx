@@ -13,7 +13,7 @@ const faqs = [
   },
   {
     question: "Are there hidden costs in fast process serving that I should know about?",
-    answer: "At Just Legal Solutions, we do not charge hidden fees — our pricing is fully transparent. However, some process serving companies may add surcharges that clients do not expect: mileage fees beyond a certain radius, multiple attempt fees, rush documentation fees, after-hours premiums, or filing fees. When comparing providers, always ask for the all-in price. Our published prices include the service tier, reasonable mileage within the county, up to the specified number of attempts, GPS documentation, and affidavit preparation. The only additional costs are for extraordinary circumstances like out-of-county travel or interstate coordination."
+    answer: "At Just Legal Solutions, every charge is disclosed upfront — our pricing is fully transparent. However, some process serving companies may add surcharges that clients do not expect: mileage fees beyond a certain radius, multiple attempt fees, rush documentation fees, after-hours premiums, or filing fees. When comparing providers, always ask for the all-in price. Our published prices cover the service tier, up to the specified number of attempts, GPS documentation, and affidavit preparation. Distance charges for remote counties, when they apply, are quoted upfront — as are costs for extraordinary circumstances like interstate coordination."
   },
   {
     question: "Is same-day process serving really worth $180?",
@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     question: "How do triple-attempt packages compare to single-attempt pricing?",
-    answer: "At Just Legal Solutions, our Single-Attempt Service is $30, while our Triple-Attempt Package is $200. The triple-attempt package includes three separate service attempts at different times and days, which dramatically increases the success rate — particularly for hard-to-serve defendants. The value proposition is clear: three attempts spread across mornings, evenings, and weekends catch defendants who are only home at certain times. For evasive defendants, the triple-attempt package often succeeds where a single attempt fails. However, if you have a cooperative defendant who is reliably at a known address during business hours, the single-attempt option may be sufficient."
+    answer: "At Just Legal Solutions, our Single-Attempt Service is $40, while our Triple-Attempt Package is $255. The triple-attempt package includes three separate service attempts at different times and days, which dramatically increases the success rate — particularly for hard-to-serve defendants. The value proposition is clear: three attempts spread across mornings, evenings, and weekends catch defendants who are only home at certain times. For evasive defendants, the triple-attempt package often succeeds where a single attempt fails. However, if you have a cooperative defendant who is reliably at a known address during business hours, the single-attempt option may be sufficient."
   },
   {
     question: "Does faster service guarantee better results?",
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
   other: {
     'ai-content-type': 'article',
     'ai-summary': 'Compare Oklahoma process serving tiers: standard ($90, 5-7 days), rush ($130, 1-3 days), same-day ($180), after-hours ($295). Faster tiers reduce risk of missing the 180-day service deadline under § 2004(I).',
-    'ai-key-facts': 'Standard $90 up to 3 attempts; rush $130; same-day $180; after-hours $295; 180-day deadline under § 2004(I); flat-rate no mileage; (539) 367-6832',
+    'ai-key-facts': 'Standard $90 up to 3 attempts; rush $130; same-day $180; after-hours $295; 180-day deadline under § 2004(I); distance charges quoted upfront; (539) 367-6832',
   
   },
 };
@@ -134,7 +134,7 @@ function LocalPromoBanner() {
   return (
     <div className="bg-blue-900 text-white rounded-xl p-6 md:p-8 my-10 text-center">
       <h3 className="text-xl md:text-2xl font-bold mb-3">Not Sure Which Service Tier You Need?</h3>
-      <p className="text-blue-100 mb-6 max-w-2xl mx-auto">Call Just Legal Solutions and we will help you choose the right service level for your timeline and budget. Transparent pricing, no hidden fees, and honest recommendations based on your specific case.</p>
+      <p className="text-blue-100 mb-6 max-w-2xl mx-auto">Call Just Legal Solutions and we will help you choose the right service level for your timeline and budget. Transparent pricing with all charges disclosed upfront, and honest recommendations based on your specific case.</p>
       <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
         <a href="tel:539-367-6832" className="px-6 py-3 bg-white text-blue-900 font-semibold rounded-lg hover:bg-slate-100 transition-colors">Call (539) 367-6832</a>
         <Link href="/pricing" className="px-6 py-3 border border-white text-white font-semibold rounded-lg hover:bg-white/10 transition-colors">View Full Pricing</Link>
@@ -150,7 +150,7 @@ function UnifiedSchema() {
       {
         "@type": "BlogPosting",
         headline: "What's the Cost Difference Between Fast and Standard Process Serving?",
-        description: "Compare process serving pricing tiers side by side. Understand when to choose standard ($90), rush ($130), same-day ($180), or after-hours ($295) service in Oklahoma. Transparent pricing, no hidden fees.",
+        description: "Compare process serving pricing tiers side by side. Understand when to choose standard ($90), rush ($130), same-day ($180), or after-hours ($295) service in Oklahoma. Transparent pricing with all charges disclosed upfront.",
         url: "https://justlegalsolutions.org/blog/cost-difference-fast-vs-standard-process-serving",
         datePublished: "2024-02-05T08:00:00Z",
         dateModified: "2024-02-05T08:00:00Z",
@@ -242,7 +242,7 @@ export default function BlogPost() {
                 <tr><td className="px-4 py-3 text-sm font-medium">Standard</td><td className="px-4 py-3 text-sm font-bold text-blue-700">$90</td><td className="px-4 py-3 text-sm text-slate-600">1-2</td><td className="px-4 py-3 text-sm text-slate-600">2-4 business days</td><td className="px-4 py-3 text-sm text-slate-600">Routine serves, flexible deadlines</td></tr>
                 <tr><td className="px-4 py-3 text-sm font-medium">Rush</td><td className="px-4 py-3 text-sm font-bold text-blue-700">$130</td><td className="px-4 py-3 text-sm text-slate-600">1-2</td><td className="px-4 py-3 text-sm text-slate-600">24-48 hours</td><td className="px-4 py-3 text-sm text-slate-600">Tight deadlines, priority handling</td></tr>
                 <tr><td className="px-4 py-3 text-sm font-medium">Same-Day</td><td className="px-4 py-3 text-sm font-bold text-blue-700">$180</td><td className="px-4 py-3 text-sm text-slate-600">1-2</td><td className="px-4 py-3 text-sm text-slate-600">Same day (within hours)</td><td className="px-4 py-3 text-sm text-slate-600">Emergencies, immediate court needs</td></tr>
-                <tr><td className="px-4 py-3 text-sm font-medium">Triple-Attempt</td><td className="px-4 py-3 text-sm font-bold text-blue-700">$200</td><td className="px-4 py-3 text-sm text-slate-600">3</td><td className="px-4 py-3 text-sm text-slate-600">3-7 days</td><td className="px-4 py-3 text-sm text-slate-600">Hard-to-serve, varied timing</td></tr>
+                <tr><td className="px-4 py-3 text-sm font-medium">Triple-Attempt</td><td className="px-4 py-3 text-sm font-bold text-blue-700">$255</td><td className="px-4 py-3 text-sm text-slate-600">3</td><td className="px-4 py-3 text-sm text-slate-600">3-7 days</td><td className="px-4 py-3 text-sm text-slate-600">Hard-to-serve, varied timing</td></tr>
                 <tr><td className="px-4 py-3 text-sm font-medium">After-Hours</td><td className="px-4 py-3 text-sm font-bold text-blue-700">$295</td><td className="px-4 py-3 text-sm text-slate-600">1-2</td><td className="px-4 py-3 text-sm text-slate-600">24-48 hours (evening/weekend)</td><td className="px-4 py-3 text-sm text-slate-600">Dedicated off-hours, evasive targets</td></tr>
               </tbody>
             </table>
@@ -252,7 +252,7 @@ export default function BlogPost() {
 
           <h2 className="text-2xl md:text-3xl font-bold text-slate-900 mt-10 mb-4">Deep Dive: What You Get at Each Price Point</h2>
 
-          <h3 className="text-xl font-bold text-slate-900 mt-8 mb-3">Single-Attempt Service ($35): The Budget Option</h3>
+          <h3 className="text-xl font-bold text-slate-900 mt-8 mb-3">Single-Attempt Service ($40): The Budget Option</h3>
           <p className="leading-relaxed mb-6">Our Single-Attempt Service at $40 is the most affordable option and is designed for situations where you are confident the defendant will be at the address during business hours. You get one service attempt during standard hours (Monday-Friday, 8 AM-5 PM), GPS verification, and a completed affidavit. If the defendant is not home, additional attempts require upgrading to a higher tier.</p>
 
           <p className="leading-relaxed mb-6"><strong>Best use case:</strong> You have confirmed the defendant works from home, is retired and home during the day, or has otherwise indicated they will accept service. We see attorneys use this tier frequently for routine uncontested matters where the defendant's attorney has already agreed to accept.</p>
@@ -264,7 +264,7 @@ export default function BlogPost() {
 
           <p className="leading-relaxed mb-6"><strong>Best use case:</strong> Routine litigation with flexible timelines, cooperative or neutral defendants, cases where the court deadline is at least 10-14 days away. This tier handles approximately 70% of our standard residential serves successfully on the first or second attempt.</p>
 
-          <p className="leading-relaxed mb-6"><strong>Value analysis:</strong> At $60 with a high success rate and comprehensive documentation, Standard Service offers exceptional value. The cost of a failed serve — court delays, additional filing fees, frustrated clients — far exceeds the $60 investment in professional service.</p>
+          <p className="leading-relaxed mb-6"><strong>Value analysis:</strong> At $90 with a high success rate and comprehensive documentation, Standard Service offers exceptional value. The cost of a failed serve — court delays, additional filing fees, frustrated clients — far exceeds the $90 investment in professional service.</p>
 
           <h3 className="text-xl font-bold text-slate-900 mt-8 mb-3">Rush Service ($130): Priority Handling</h3>
           <p className="leading-relaxed mb-6">Rush Service at $130 adds two critical elements to the Standard tier: priority queue placement and extended-hour availability. Your documents go to the front of our dispatch queue, meaning a server is assigned and on the road faster. Additionally, Rush includes attempts during early morning (starting at 7 AM) and early evening (until 7 PM) hours, giving broader coverage than the standard 8-5 window.</p>
@@ -280,12 +280,12 @@ export default function BlogPost() {
 
           <p className="leading-relaxed mb-6"><strong>Value analysis:</strong> The $90 premium over Standard Service is insignificant when the alternative is a missed court date. For attorneys, a single continuance can cost more in billable hours than the $180 Same-Day fee. For individuals, a delayed hearing can mean weeks of additional stress and uncertainty.</p>
 
-          <h3 className="text-xl font-bold text-slate-900 mt-8 mb-3">Triple-Attempt Package ($200): Maximum Coverage</h3>
+          <h3 className="text-xl font-bold text-slate-900 mt-8 mb-3">Triple-Attempt Package ($255): Maximum Coverage</h3>
           <p className="leading-relaxed mb-6">The Triple-Attempt Package is our strategic option for difficult serves. You get three separate attempts at different times: typically one weekday morning/afternoon, one weekday evening, and one weekend attempt. This varied timing dramatically increases the odds of catching the defendant at home.</p>
 
           <p className="leading-relaxed mb-6"><strong>Best use case:</strong> Defendants with unpredictable schedules, working professionals who are never home during standard hours, cases where previous single attempts have failed. The triple-attempt approach is particularly effective when combined with basic skip tracing to confirm the defendant still resides at the address.</p>
 
-          <p className="leading-relaxed mb-6"><strong>Value analysis:</strong> At $200 for three attempts, the per-attempt cost is approximately $67 — only slightly more than Standard Service. If you suspect the defendant will be difficult to reach, the Triple-Attempt Package often saves money compared to purchasing multiple individual attempts.</p>
+          <p className="leading-relaxed mb-6"><strong>Value analysis:</strong> At $255 for three attempts, the per-attempt cost is approximately $85 — comparable to our Standard Service rate. If you suspect the defendant will be difficult to reach, the Triple-Attempt Package often saves money compared to purchasing multiple individual attempts.</p>
 
           <h3 className="text-xl font-bold text-slate-900 mt-8 mb-3">After-Hours Rush Service ($295): The Full-Court Press</h3>
           <p className="leading-relaxed mb-6">After-Hours Rush Service is our premium tier, combining all the benefits of Rush and Same-Day service with dedicated evening and weekend availability. A server is assigned exclusively to your case and attempts service during evening hours (5 PM-9 PM), weekend hours, or both. This tier also includes enhanced skip tracing research to verify the defendant's likely presence before attempts are made.</p>
@@ -307,12 +307,12 @@ export default function BlogPost() {
             <li><strong>Research fees:</strong> Basic address verification may be billed as an add-on service.</li>
           </ul>
 
-          <p className="leading-relaxed mb-6">At Just Legal Solutions, our published prices are all-inclusive for the described service level. We do not charge mileage within the service county, we do not charge extra for the affidavit or GPS documentation, and we do not add surprise rush fees. The price you see is the price you pay. If extraordinary circumstances require additional costs — such as interstate service or travel to extremely remote locations — we disclose those costs upfront before any work begins.</p>
+          <p className="leading-relaxed mb-6">At Just Legal Solutions, our published prices cover the described service level, including the affidavit and GPS documentation, and we never add surprise rush fees. If a job requires additional costs — such as interstate service or travel to remote counties — we quote those distance charges upfront before any work begins.</p>
 
           <h2 className="text-2xl md:text-3xl font-bold text-slate-900 mt-10 mb-4">Cost vs. Value: Making the Right Choice</h2>
           <p className="leading-relaxed mb-6">The question is not simply "how much does process serving cost?" but rather "what is the cost of <em>not</em> getting my documents served on time?" Consider these real-world scenarios:</p>
 
-          <p className="leading-relaxed mb-6"><strong>Scenario 1:</strong> You choose the $35 Single-Attempt option. The defendant is not home. Your court deadline passes. You must file a motion for continuance ($50 filing fee), reschedule your attorney ($200+ in additional billable hours), and delay resolution by 30-60 days. Total cost of the "cheap" option: $280+ plus the stress and uncertainty of delay.</p>
+          <p className="leading-relaxed mb-6"><strong>Scenario 1:</strong> You choose the $40 Single-Attempt option. The defendant is not home. Your court deadline passes. You must file a motion for continuance ($50 filing fee), reschedule your attorney ($200+ in additional billable hours), and delay resolution by 30-60 days. Total cost of the "cheap" option: $285+ plus the stress and uncertainty of delay.</p>
 
           <p className="leading-relaxed mb-6"><strong>Scenario 2:</strong> You choose the $130 Rush Service. The server attempts service the next morning during extended hours, successfully delivers the documents, and you receive proof of service the same day. Your case proceeds on schedule. Total cost: $130. Total stress: minimal.</p>
 
@@ -333,7 +333,7 @@ export default function BlogPost() {
           <h2 className="text-2xl md:text-3xl font-bold text-slate-900 mt-10 mb-4">Conclusion</h2>
           <p className="leading-relaxed mb-6">Understanding the cost differences between fast and standard process serving is about more than comparing numbers — it is about matching the right service level to your case's specific timeline, complexity, and stakes. At Just Legal Solutions, our pricing tiers are designed to give every client an appropriate option, from the $40 Single-Attempt service for simple, confirmed serves to the $295 After-Hours Rush Service for the most challenging, time-sensitive cases.</p>
 
-          <p className="leading-relaxed mb-6">Our transparent, all-inclusive pricing means you never face surprise charges. Our 50+ years of combined experience means we can recommend the right tier for your situation — we will never upsell you to a service level you do not need. And our <strong>4.9-star client rating</strong> across all 77 Oklahoma counties means you can trust that whatever tier you choose, the job will be done right.</p>
+          <p className="leading-relaxed mb-6">Our transparent pricing means any distance charges are quoted upfront — never a surprise. Our 50+ years of combined experience means we can recommend the right tier for your situation — we will never upsell you to a service level you do not need. And our <strong>4.9-star client rating</strong> across all 77 Oklahoma counties means you can trust that whatever tier you choose, the job will be done right.</p>
 
           <p className="leading-relaxed mb-6">Not sure which service level is right for your case? Call us at <strong>(539) 367-6832</strong> for a no-pressure consultation, or <Link href="/pricing" className="text-blue-700 hover:underline">view our full pricing</Link> online. We will ask about your deadline, your defendant, and your case type — then recommend the most cost-effective option to get your documents served on time.</p>
 

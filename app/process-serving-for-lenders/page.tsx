@@ -84,7 +84,7 @@ export default function ProcessServingForLenders() {
           pageDescription="Process serving for bank special assets, credit-union recovery, and lenders — litigation, replevin, and related papers as directed by counsel, with volume rates."
           pageUrl="https://justlegalsolutions.org/process-serving-for-lenders"
           siteName="Just Legal Solutions"
-          reviewCount={156}
+          reviewCount={170}
           services={['Process Serving for Lenders', 'Replevin Service', 'Special Assets Service', 'Credit Union Recovery Service']}
           breadcrumbs={[
             { name: 'Home', url: '/' },

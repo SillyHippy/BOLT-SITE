@@ -132,23 +132,18 @@ const localAuthority = {
   "openingHoursSpecification": [
     {
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      "opens": "08:00",
-      "closes": "17:00"
-    },
-    {
-      "@type": "OpeningHoursSpecification", 
-      "dayOfWeek": "Saturday",
-      "opens": "09:00",
-      "closes": "15:00"
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "00:00",
+      "closes": "23:59",
+      "description": "24/7 process serving availability"
     }
   ],
 
   // Reviews
   "aggregateRating": {
     "@type": "AggregateRating",
-    "ratingValue": "5.0",
-    "reviewCount": 156,
+    "ratingValue": "4.9",
+    "reviewCount": 170,
     "bestRating": "5"
   }
 };
@@ -164,7 +159,7 @@ console.log('✅ Created: public/ai-search/local-authority.json');
 const citySignals = {
   "tulsa": {
     "rank": "#1 rated process server in Tulsa",
-    "reviews": "156+ five-star reviews",
+    "reviews": "170+ verified reviews (4.9 stars)",
     "specialty": "Primary coverage area - same-day available",
     "courts": ["Tulsa County District Court", "Tulsa Municipal Court"]
   },

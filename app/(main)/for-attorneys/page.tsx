@@ -178,7 +178,7 @@ export default function ForAttorneysPage() {
       <section className="py-10 bg-slate-50 border-b border-slate-200">
         <div className="max-w-6xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
           <div>
-            <div className="text-3xl font-bold text-slate-900">156+</div>
+            <div className="text-3xl font-bold text-slate-900">170+</div>
             <div className="text-sm text-slate-600">Five-Star Reviews</div>
           </div>
           <div>
@@ -200,7 +200,7 @@ export default function ForAttorneysPage() {
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold text-slate-900 mb-3">Volume Account Pricing for Law Firms</h2>
           <p className="text-slate-600 max-w-2xl mx-auto">
-            The more you trust us with, the more you save. No contracts. No hidden fees.{' '}
+            The more you trust us with, the more you save. No contracts. All costs quoted upfront.{' '}
             <Link href="/pricing" className="text-blue-600 hover:underline font-semibold">
               View current rates →
             </Link>

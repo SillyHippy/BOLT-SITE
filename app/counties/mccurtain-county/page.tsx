@@ -275,7 +275,7 @@ export default function MccurtainCountyCountyPage() {
         title="Process Server McCurtain County, OK | Idabel"
         description="Licensed process server in McCurtain County, Oklahoma. Serving Idabel, Broken Bow, and all surrounding communities."
         faqItems={pageFAQs.slice(0, 6)}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Counties', item: 'https://justlegalsolutions.org/counties' },

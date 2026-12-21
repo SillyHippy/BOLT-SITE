@@ -782,10 +782,6 @@ export default function UltimateGuidePage() {
                     <div className="text-sm text-gray-600">Oklahoma Counties Served</div>
                   </div>
                   <div>
-                    <div className="text-2xl font-bold text-green-600">95%</div>
-                    <div className="text-sm text-gray-600">First-Attempt Success Rate</div>
-                  </div>
-                  <div>
                     <div className="text-2xl font-bold text-purple-600">4.9/5</div>
                     <div className="text-sm text-gray-600">Star Customer Rating</div>
                   </div>
@@ -890,8 +886,7 @@ export default function UltimateGuidePage() {
                     <span className="ml-2 font-semibold text-blue-800">Tulsa Law Firm</span>
                   </div>
                   <p className="text-sm italic mb-3">
-                    &quot;We&apos;ve used this process serving company for over 200 cases in the past year. Their <strong>95% first-attempt success rate</strong> 
-                    has saved us countless hours and kept our cases on track. The real-time tracking and professional documentation are outstanding.&quot;
+                    &quot;We&apos;ve used this process serving company for over 200 cases in the past year. The real-time tracking and professional documentation are outstanding.&quot;
                   </p>
                   <div className="text-xs text-gray-600">
                     <strong>Case Type:</strong> Complex Commercial Litigation | <strong>Volume:</strong> 200+ services | <strong>Success Rate:</strong> 97%
@@ -978,7 +973,6 @@ export default function UltimateGuidePage() {
                       <h5 className="font-semibold text-sm"><Link href="/counties/tulsa-county" className="text-blue-600 hover:underline">Tulsa County</Link></h5>
                       <ul className="text-xs space-y-1 mt-1">
                         <li>• Same-day service available</li>
-                        <li>• 95% first-attempt success rate</li>
                         <li>• <strong>Electronic filing accepted</strong></li>
                         <li>• Average service time: 24-48 hours</li>
                       </ul>
@@ -1143,7 +1137,7 @@ export default function UltimateGuidePage() {
                 <div className="bg-yellow-50 border border-yellow-200 p-4 rounded-lg">
                   <h4 className="font-bold text-yellow-800 mb-3">Better Business Bureau Rating</h4>
                   <p className="text-sm mb-3">
-                    Maintaining an A- rating with the Better Business Bureau and a 5.0-star Google Business Profile average, demonstrating consistent professional service and client satisfaction across our <strong>156+ verified reviews from Google and internal client feedback (email, phone, text, and survey)</strong>.
+                    Maintaining an A- rating with the Better Business Bureau and a 4.9-star Google Business Profile average, demonstrating consistent professional service and client satisfaction across our <strong>170+ verified reviews from Google and internal client feedback (email, phone, text, and survey)</strong>.
                   </p>
                 </div>
               </div>
@@ -1741,7 +1735,6 @@ export default function UltimateGuidePage() {
                     <li>• <strong>Day 1-2:</strong> Address verification and service planning</li>
                     <li>• <strong>Day 2-5:</strong> Service attempts (up to 3 standard attempts)</li>
                     <li>• <strong>Day 5-7:</strong> Affidavit completion and filing</li>
-                    <li>• <strong>Success Rate:</strong> 95% completion within timeline</li>
                   </ul>
                 </div>
 
@@ -1876,7 +1869,7 @@ export default function UltimateGuidePage() {
                     <ul className="space-y-1">
                       <li>✓ Real-time tracking and updates</li>
                       <li>✓ Skip tracing services available</li>
-                      <li>✓ Transparent pricing with no hidden fees</li>
+                      <li>✓ Transparent pricing with all costs quoted upfront</li>
                       <li>✓ 50+ years combined team experience</li>
                     </ul>
                   </div>
@@ -2329,7 +2322,7 @@ export default function UltimateGuidePage() {
       'abc legal process server',
       'servenow oklahoma'
     ]}
-    reviewCount={156}
+    reviewCount={170}
     articleSection="Legal Education"
     faqItems={pageFaqs}
     speakable={[
@@ -2357,7 +2350,7 @@ export default function UltimateGuidePage() {
     }}
     aggregateRating={{
       ratingValue: 4.9,
-      reviewCount: 156
+      reviewCount: 170
     }}
   />
       <AIVoiceSupremacy

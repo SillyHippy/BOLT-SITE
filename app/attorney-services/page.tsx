@@ -106,8 +106,8 @@ const localBusinessSchema = {
   },
   aggregateRating: {
     '@type': 'AggregateRating',
-    ratingValue: '5.0',
-    reviewCount: '156',
+    ratingValue: '4.9',
+    reviewCount: '170',
   },
   founder: {
     '@type': 'Person',
@@ -229,7 +229,7 @@ const faqSchema = {
       name: 'How quickly can you serve legal documents for attorneys?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'We offer three service levels to meet attorney deadlines: Standard service completes within 3-5 business days, Rush service provides 24-48 hour delivery for urgent matters, and Same-Day service handles emergency situations with immediate dispatch. For critical court deadlines, we recommend Rush or Same-Day service to ensure adequate time for filing proof of service. Our success rate exceeds 95% on first attempts for routine service.',
+        text: 'We offer three service levels to meet attorney deadlines: Standard service completes within 3-5 business days, Rush service provides 24-48 hour delivery for urgent matters, and Same-Day service handles emergency situations with immediate dispatch. For critical court deadlines, we recommend Rush or Same-Day service to ensure adequate time for filing proof of service.',
       },
     },
     {
@@ -352,7 +352,7 @@ export default function AttorneyServicesPage() {
                 </p>
                 <div className="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg">
                   <p className="text-gray-800 font-medium">
-                    Licensed Process Server | 156+ Five-Star Reviews | Statewide Coverage | 
+                    Licensed Process Server | 170+ Five-Star Reviews | Statewide Coverage | 
                     Monthly Billing Available
                   </p>
                 </div>
@@ -464,8 +464,8 @@ export default function AttorneyServicesPage() {
                 </div>
                 <h3 className="text-xl font-bold text-gray-900 mb-4">Fast Turnaround Times</h3>
                 <p className="text-gray-700 mb-4">
-                  Standard, rush, and same-day service options to meet any court deadline. 95%+ 
-                  first-attempt success rate keeps your cases moving.
+                  Standard, rush, and same-day service options to meet any court deadline
+                  and keep your cases moving.
                 </p>
                 <ul className="text-sm text-gray-600 space-y-2">
                   <li>• 3-5 day standard service</li>
@@ -520,11 +520,6 @@ export default function AttorneyServicesPage() {
                     <td className="px-6 py-4 text-center text-gray-600">7-14 days</td>
                   </tr>
                   <tr className="hover:bg-gray-50">
-                    <td className="px-6 py-4 font-medium text-gray-900">First Attempt Success Rate</td>
-                    <td className="px-6 py-4 text-center text-green-600 font-semibold">95%+</td>
-                    <td className="px-6 py-4 text-center text-gray-600">60-70%</td>
-                  </tr>
-                  <tr className="hover:bg-gray-50">
                     <td className="px-6 py-4 font-medium text-gray-900">Service Attempt Hours</td>
                     <td className="px-6 py-4 text-center text-green-600 font-semibold">Flexible (evenings/weekends)</td>
                     <td className="px-6 py-4 text-center text-gray-600">Business hours only</td>
@@ -556,7 +551,7 @@ export default function AttorneyServicesPage() {
                   </tr>
                   <tr className="hover:bg-gray-50">
                     <td className="px-6 py-4 font-medium text-gray-900">Typical Cost (Tulsa County)</td>
-                    <td className="px-6 py-4 text-center text-green-600 font-semibold">$90 flat rate</td>
+                    <td className="px-6 py-4 text-center text-green-600 font-semibold">$90 starting rate</td>
                     <td className="px-6 py-4 text-center text-gray-600">$50-75 + mileage</td>
                   </tr>
                 </tbody>
@@ -731,7 +726,7 @@ export default function AttorneyServicesPage() {
               Attorney Pricing & Volume Discounts
             </h2>
             <p className="text-lg text-gray-600 text-center mb-12 max-w-3xl mx-auto">
-              Transparent, flat-rate pricing with volume discounts for law firms. All packages 
+              Transparent, upfront pricing with volume discounts for law firms. All packages 
               include up to three attempts, GPS verification, and electronic proof of service.
             </p>
             
@@ -992,7 +987,7 @@ export default function AttorneyServicesPage() {
               </a>
             </div>
             <p className="mt-6 text-blue-200">
-              Licensed Process Server | 156+ Five-Star Reviews | Statewide Coverage
+              Licensed Process Server | 170+ Five-Star Reviews | Statewide Coverage
             </p>
           </div>
         </section>

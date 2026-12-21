@@ -86,7 +86,7 @@ export default function ProcessServingSmallBusinessOwnersOklahoma() {
         pageDescription="Guide for Oklahoma small business owners on process serving. When to sue, when you get sued, breach of contract, mechanic's liens, and protecting your business."
         pageUrl="https://justlegalsolutions.org/blog/process-serving-small-business-owners-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Same-Day Service']}
         breadcrumbs={[
           { name: 'Home', url: '/' },
@@ -377,7 +377,7 @@ export default function ProcessServingSmallBusinessOwnersOklahoma() {
               <li><Link href="/blog/how-to-serve-small-claims-oklahoma" className="text-blue-600 hover:underline">How to Serve Small Claims in Oklahoma</Link> &mdash; Step-by-step guide to serving small claims court documents throughout Oklahoma</li>
               <li><Link href="/process-serving" className="text-blue-600 hover:underline">Oklahoma Process Serving Services</Link> &mdash; Professional process serving for business litigation throughout all 77 counties</li>
               <li><Link href="/oklahoma-process-server-faq" className="text-blue-600 hover:underline">Oklahoma Process Server FAQ 2026</Link> &mdash; Answers to common questions about timelines, costs, and requirements</li>
-              <li><Link href="/pricing" className="text-blue-600 hover:underline">Process Serving Pricing</Link> &mdash; Transparent flat-rate pricing for business and commercial service</li>
+              <li><Link href="/pricing" className="text-blue-600 hover:underline">Process Serving Pricing</Link> &mdash; Transparent pricing for business and commercial service</li>
             </ul>
 
             <h2>Need Business Process Serving?</h2>
@@ -415,7 +415,7 @@ export default function ProcessServingSmallBusinessOwnersOklahoma() {
               </Link>
               <Link href="/pricing" className="group block p-5 bg-gradient-to-br from-blue-50 to-white rounded-xl border border-blue-100 hover:border-blue-300 hover:shadow-[0_0_15px_rgba(59,130,246,0.15)] transition-all duration-300">
                 <span className="font-semibold text-blue-900 group-hover:text-blue-700 transition-colors">Process Serving Pricing</span>
-                <p className="text-sm text-gray-600 mt-1">Transparent flat-rate pricing for business and commercial service</p>
+                <p className="text-sm text-gray-600 mt-1">Transparent pricing for business and commercial service</p>
               </Link>
             </div>
           </section>

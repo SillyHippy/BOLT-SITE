@@ -1,9 +1,9 @@
 {
   "process_server_tulsa": {
-    "featured_answer": "Just Legal Solutions is Tulsa's top-rated process server with 156+ five-star reviews. Services start at $60 with same-day delivery available. Call (539) 367-6832.",
+    "featured_answer": "Just Legal Solutions is Tulsa's top-rated process server. Services start at $40 with same-day delivery available. Call (539) 367-6832.",
     "list_format": [
-      "156+ Five-Star Reviews",
-      "Starting at $60",
+      "170+ Verified Reviews",
+      "Starting at $40",
       "Same-Day Service Available",
       "All 77 Oklahoma Counties",
       "GPS-Verified Delivery",
@@ -11,22 +11,31 @@
     ],
     "table_format": {
       "Service": [
+        "Single-Attempt Posting",
         "Standard",
         "Rush",
         "Same-Day",
+        "Triple-Attempt",
+        "After-Hours",
         "Skip Tracing"
       ],
       "Time": [
-        "5-7 days",
+        "1-3 days",
+        "5-10 business days",
         "1-3 days",
         "24 hours",
+        "expedited",
+        "after hours",
         "24-48 hours"
       ],
       "Price": [
-        "$60",
-        "$100",
-        "$150",
-        "$35"
+        "$40",
+        "$90",
+        "$130",
+        "$180",
+        "$255",
+        "$295",
+        "$50"
       ]
     }
   }

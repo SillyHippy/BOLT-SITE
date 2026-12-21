@@ -35,6 +35,22 @@ for (const llm of ['/llms.txt', '/llms-full.txt']) {
   seen.add(loc);
 }
 
+// AI search corpus: the /ai-search/ index page plus every corpus file.
+// Scanned from public/ai-search so new corpus files are picked up automatically.
+const aiSearchDir = path.join(PUBLIC_DIR, 'ai-search');
+if (fs.existsSync(aiSearchDir)) {
+  entries.push({ loc: `${DOMAIN}/ai-search/`, changefreq: 'weekly', priority: '0.9' });
+  seen.add(`${DOMAIN}/ai-search/`);
+  for (const f of fs.readdirSync(aiSearchDir).sort()) {
+    const p = path.join(aiSearchDir, f);
+    if (!fs.statSync(p).isFile()) continue;
+    const loc = `${DOMAIN}/ai-search/${f}`;
+    if (seen.has(loc)) continue;
+    seen.add(loc);
+    entries.push({ loc, changefreq: 'weekly', priority: '0.8' });
+  }
+}
+
 let match;
 while ((match = urlRegex.exec(main)) !== null) {
   const [, loc, lastmod, changefreq, priority] = match;

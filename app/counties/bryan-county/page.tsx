@@ -276,7 +276,7 @@ export default function BryanCountyCountyPage() {
         title="Process Server Bryan County, OK | Durant"
         description="Licensed process server in Bryan County, Oklahoma. Serving Durant, Calera, and all surrounding communities."
         faqItems={pageFAQs.slice(0, 6)}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Counties', item: 'https://justlegalsolutions.org/counties' },

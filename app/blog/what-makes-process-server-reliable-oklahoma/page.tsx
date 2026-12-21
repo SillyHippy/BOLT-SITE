@@ -427,7 +427,7 @@ export default function BlogPost() {
               </li>
             </ul>
             <p>
-              No hidden fees. No surprises. Just professional service at a
+              All charges disclosed upfront — no surprises. Just professional service at a
               fair price.
             </p>
 

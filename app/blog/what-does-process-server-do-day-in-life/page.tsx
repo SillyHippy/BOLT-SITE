@@ -219,7 +219,7 @@ export default function BlogPost() {
             description provided. Left business card with case number on door.
             Photographed property.&quot; This level of detail protects our
             clients and demonstrates the professionalism that has earned us our
-            4.9-star rating from over 156 reviews.
+            4.9-star rating from over 170 reviews.
           </p>
         </section>
 

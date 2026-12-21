@@ -312,7 +312,7 @@ export default function BlogPost() {
             We serve all 77 Oklahoma counties and offer flexible service options including same-day
             and rush service for time-sensitive cases. Every successful service is backed by
             GPS-verified proof of service, providing court-admissible documentation that protects
-            your case. Our 4.9-star rating from over 156 reviews reflects our commitment to
+            your case. Our 4.9-star rating from over 170 reviews reflects our commitment to
             transparency, reliability, and results.
           </p>
           <p className="mb-4">

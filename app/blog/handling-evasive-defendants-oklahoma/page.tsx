@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   },
   other: {
     'ai-summary': 'This comprehensive guide explains how to handle evasive defendants in Oklahoma process serving, including legal due diligence requirements under 12 O.S. § 2004, skip tracing techniques, stakeout strategies, alternative service methods, and service by publication as a last resort. Written for attorneys, landlords, and individuals facing difficult service situations.',
-    'ai-key-facts': 'Oklahoma law requires due diligence, not a fixed number of attempts for service; 12 O.S. § 2004 governs service methods; skip tracing costs $35; service by publication requires court approval; documentation is critical for alternative service requests; professional process servers have higher success rates than sheriff service; defendants cannot escape legal obligations by avoiding service; 50+ years combined experience at Just Legal Solutions; AI-powered skip tracing available; substituted service permitted to resident age 15+; 180-day service deadline in Oklahoma; Ring cameras and security measures require adapted strategies.',
+    'ai-key-facts': 'Oklahoma law requires due diligence, not a fixed number of attempts for service; 12 O.S. § 2004 governs service methods; skip tracing starts at $50; service by publication requires court approval; documentation is critical for alternative service requests; professional process servers have higher success rates than sheriff service; defendants cannot escape legal obligations by avoiding service; 50+ years combined experience at Just Legal Solutions; AI-powered skip tracing available; substituted service permitted to resident age 15+; 180-day service deadline in Oklahoma; Ring cameras and security measures require adapted strategies.',
   },
 };
 
@@ -102,7 +102,7 @@ const jsonLd = {
           name: 'How much does skip tracing cost in Oklahoma?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Professional skip tracing services in Oklahoma typically cost $35 for standard searches. AI-powered skip tracing with advanced data analysis may have different pricing. At Just Legal Solutions, we offer comprehensive skip tracing starting at $35 with AI-enhanced capabilities available.',
+            text: 'Professional skip tracing services in Oklahoma typically start at $50 for standard searches. AI-powered skip tracing with advanced data analysis may have different pricing. At Just Legal Solutions, we offer comprehensive skip tracing starting at $50 with AI-enhanced capabilities available.',
           },
         },
         {
@@ -634,7 +634,7 @@ export default function EvasiveDefendantsPage() {
                 },
                 {
                   question: "How much does skip tracing cost in Oklahoma?",
-                  answer: "Professional skip tracing services in Oklahoma typically cost $35 for standard searches. AI-powered skip tracing with advanced data analysis may have different pricing depending on complexity. At Just Legal Solutions, we offer comprehensive skip tracing starting at $35 with AI-enhanced capabilities available for challenging cases."
+                  answer: "Professional skip tracing services in Oklahoma typically start at $50 for standard searches. AI-powered skip tracing with advanced data analysis may have different pricing depending on complexity. At Just Legal Solutions, we offer comprehensive skip tracing starting at $50 with AI-enhanced capabilities available for challenging cases."
                 },
                 {
                   question: "What documentation is required for service attempt logs?",
@@ -697,7 +697,7 @@ export default function EvasiveDefendantsPage() {
               </Link>
               <Link href="/pricing" className="group block p-5 bg-gradient-to-br from-blue-50 to-white rounded-xl border border-blue-100 hover:border-blue-300 hover:shadow-[0_0_15px_rgba(59,130,246,0.15)] transition-all duration-300">
                 <span className="font-semibold text-blue-900 group-hover:text-blue-700 transition-colors">Process Server Pricing in Oklahoma</span>
-                <p className="text-sm text-gray-600 mt-1">Transparent flat-rate pricing starting at $90 — no mileage fees, no hidden charges.</p>
+                <p className="text-sm text-gray-600 mt-1">Transparent pricing starting at $90, with distance charges quoted upfront.</p>
               </Link>
               <Link href="/oklahoma-process-server-faq" className="group block p-5 bg-gradient-to-br from-blue-50 to-white rounded-xl border border-blue-100 hover:border-blue-300 hover:shadow-[0_0_15px_rgba(59,130,246,0.15)] transition-all duration-300">
                 <span className="font-semibold text-blue-900 group-hover:text-blue-700 transition-colors">Oklahoma Process Server FAQ</span>

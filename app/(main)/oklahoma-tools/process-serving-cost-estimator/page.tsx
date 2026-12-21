@@ -579,7 +579,7 @@ export default function ProcessServingCostEstimator() {
               </p>
             </div>
             <div>
-              <p className="text-sm font-medium text-navy">Stakeout / Surveillance ($100/hr)</p>
+              <p className="text-sm font-medium text-navy">Stakeout / Surveillance ($90/hr)</p>
               <p className="text-text-dark text-sm">
                 Sometimes a defendant is deliberately evading service. A stakeout
                 involves waiting at a known location (home, work, etc.) for the

@@ -289,7 +289,7 @@ export default function PDFToolsPage() {
         pageDescription="Free online PDF tools: compress, merge, split, convert, protect, and edit PDF documents. Provided by Just Legal Solutions."
         pageUrl="https://justlegalsolutions.org/pdf-tools"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         breadcrumbs={[
           { name: 'Home', url: '/' },
           { name: 'PDF Tools', url: '/pdf-tools' },

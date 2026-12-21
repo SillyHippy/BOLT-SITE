@@ -136,11 +136,11 @@ export default function SearchEngineUniversalOptimization({
             {
               "@type": "Offer",
               "url": "https://justlegalsolutions.org/services",
-              "price": "60.00",
+              "price": "90.00",
               "priceCurrency": "USD",
               "priceSpecification": {
                 "@type": "PriceSpecification",
-                "price": "60.00",
+                "price": "90.00",
                 "priceCurrency": "USD",
                 "valueAddedTaxIncluded": false,
                 "description": "Standard process serving rate"
@@ -148,18 +148,18 @@ export default function SearchEngineUniversalOptimization({
               "itemOffered": {
                 "@type": "Service",
                 "name": `Standard ${primaryService}`,
-                "description": "Professional legal document delivery within 3-5 business days - flat rate for all 77 Oklahoma counties",
+                "description": "Professional legal document delivery within 3-5 business days - starting rates with distance charges quoted upfront",
                 "url": "https://justlegalsolutions.org/services"
               }
             },
             ...(emergencyAvailable ? [{
               "@type": "Offer",
               "url": "https://justlegalsolutions.org/services",
-              "price": "105.00",
+              "price": "295.00",
               "priceCurrency": "USD",
               "priceSpecification": {
                 "@type": "PriceSpecification",
-                "price": "105.00",
+                "price": "295.00",
                 "priceCurrency": "USD",
                 "valueAddedTaxIncluded": false,
                 "description": "Same-day emergency service rate"

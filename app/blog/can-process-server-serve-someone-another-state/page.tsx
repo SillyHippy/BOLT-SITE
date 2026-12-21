@@ -25,7 +25,7 @@ const faqs = [
   },
   {
     question: "How much does it cost to serve someone in another state from Oklahoma?",
-    answer: "Interstate service typically costs more than in-state service due to the need to coordinate with an out-of-state server. Costs generally range from our rush rate to our base rate0 or more depending on the target state, the location within that state (urban vs. rural), and how quickly service is needed. At Just Legal Solutions, our interstate service pricing is transparent — we quote the full cost upfront, including coordination fees and the out-of-state server's charges, with no hidden fees. Rush interstate service is also available for time-sensitive matters."
+    answer: "Interstate service typically costs more than in-state service due to the need to coordinate with an out-of-state server. Costs generally range from our rush rate to our base rate0 or more depending on the target state, the location within that state (urban vs. rural), and how quickly service is needed. At Just Legal Solutions, our interstate service pricing is transparent — we quote the full cost upfront, including coordination fees, the out-of-state server's charges, and any distance fees. Rush interstate service is also available for time-sensitive matters."
   },
 ];
 
@@ -300,7 +300,7 @@ export default function BlogPost() {
           <p className="leading-relaxed mb-6">Colorado requires process server licensure through its Department of Regulatory Affairs. We work with licensed Colorado servers for defendants who have relocated to Denver, Colorado Springs, or elsewhere in the state. We also coordinate service to California, Arizona, New Mexico, and all other western states.</p>
 
           <h2 className="text-2xl md:text-3xl font-bold text-slate-900 mt-10 mb-4">Interstate Service Costs: What to Expect</h2>
-          <p className="leading-relaxed mb-6">Interstate service costs more than in-state service due to coordination complexity and the out-of-state server's fees. At Just Legal Solutions, our interstate service pricing is transparent and all-inclusive. Here is what typically drives cost:</p>
+          <p className="leading-relaxed mb-6">Interstate service costs more than in-state service due to coordination complexity and the out-of-state server's fees. At Just Legal Solutions, our interstate service pricing is transparent, with the full cost quoted upfront. Here is what typically drives cost:</p>
 
           <ul className="list-disc pl-6 space-y-2 mb-6">
             <li><strong>Out-of-state server fee:</strong> Varies by state and location, typically $75-our triple-attempt rate</li>

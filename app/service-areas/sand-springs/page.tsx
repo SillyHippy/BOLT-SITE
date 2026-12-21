@@ -250,7 +250,7 @@ export default function SandSpringsServiceAreaPage() {
               </div>
               <h2 className="text-3xl font-extrabold text-gray-900 mb-4">Transparent Pricing for Sand Springs</h2>
               <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                No hidden mileage charges. No surprise fees. You receive flat-rate billing based exactly on how quickly you need your documents delivered in Sand Springs.
+                Distance charges are quoted upfront. Your rate is based on how quickly you need your documents delivered in Sand Springs.
               </p>
             </div>
             
@@ -420,7 +420,7 @@ export default function SandSpringsServiceAreaPage() {
         title="Process Server Sand Springs, OK | Tulsa & Osage Counties"
         description="Licensed professional process server for Sand Springs, Oklahoma. Specialized in same-day legal document delivery, summons, and subpoenas, crossing the Arkansas River and Highway 412 corridor."
         faqItems={pageFAQs.slice(0, 4)}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Service Areas', item: 'https://justlegalsolutions.org/service-areas' },

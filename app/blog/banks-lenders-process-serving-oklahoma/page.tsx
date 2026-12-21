@@ -86,7 +86,7 @@ export default function BanksLendersProcessServingOklahoma() {
         pageDescription="How Oklahoma banks and lenders use process servers for foreclosure, deficiency judgments, replevin, and commercial litigation. Service requirements and timelines."
         pageUrl="https://justlegalsolutions.org/blog/banks-lenders-process-serving-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Same-Day Service']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

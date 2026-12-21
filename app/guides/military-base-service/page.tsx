@@ -55,7 +55,7 @@ export default async function MilitaryBaseServiceGuidePage() {
         pageDescription="How to serve legal documents on Oklahoma military installations including Fort Sill, Tinker AFB, and Altus AFB."
         pageUrl="https://justlegalsolutions.org/guides/military-base-service"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Military Base Process Serving', 'Process Serving', 'Legal Document Delivery']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

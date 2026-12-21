@@ -86,7 +86,7 @@ export default function RealEstateAgentsProcessServingOklahoma() {
         pageDescription="Guide for Oklahoma real estate agents on process serving. Contract disputes, escrow issues, HOA enforcement, quiet title actions, and litigation service."
         pageUrl="https://justlegalsolutions.org/blog/real-estate-agents-process-serving-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Same-Day Service']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

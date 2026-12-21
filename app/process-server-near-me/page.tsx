@@ -95,7 +95,7 @@ export default function ProcessServerNearMePage() {
           contactPoint: { telephone: '(539) 367-6832', email: 'info@JustLegalSolutions.org' },
           address: { streetAddress: '564 E 138th PL', addressLocality: 'Glenpool', addressRegion: 'OK', postalCode: '74033', addressCountry: 'US' },
         }}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156, bestRating: 5, worstRating: 1 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170, bestRating: 5, worstRating: 1 }}
         location={{ name: "Just Legal Solutions", geo: { latitude: 36.1540, longitude: -95.9928 } }}
         image="https://justlegalsolutions.org/image-pack/images/image-089-process-server-near-me-hero.webp"
         faqItems={[
@@ -161,7 +161,7 @@ export default function ProcessServerNearMePage() {
               <span>✓ Same-Day Available</span>
               <span>✓ Licensed & Bonded</span>
               <span>✓ GPS-Tracked Service</span>
-              <span>✓ 4.9★ Rating (156 reviews)</span>
+              <span>✓ 4.9★ Rating (170 reviews)</span>
             </div>
           </div>
         </section>
@@ -273,9 +273,9 @@ export default function ProcessServerNearMePage() {
                 { icon: '📍', title: 'GPS-Tracked Every Serve', desc: 'Every service attempt is GPS-stamped and time-logged. Your affidavit of service is court-ready and defensible.' },
                 { icon: '⚡', title: 'Same-Day Dispatch Available', desc: 'Need papers served today? Call before noon and we\'ll typically dispatch within hours across the Tulsa metro.' },
                 { icon: '⚖️', title: 'Licensed & Bonded in Oklahoma', desc: 'Fully licensed under 12 O.S. § 158.1. We carry E&O insurance and are registered with all 77 Oklahoma county courts.' },
-                { icon: '💰', title: 'Flat-Rate Pricing, No Surprises', desc: 'Standard from $90, rush $130, same-day $180. You\'re quoted upfront — no mileage fees, no hidden charges.' },
+                { icon: '💰', title: 'Upfront Pricing, No Surprises', desc: 'Standard from $90, rush $130, same-day $180. You\'re quoted upfront, with distance charges confirmed before dispatch.' },
                 { icon: '🌙', title: '24/7 Including Weekends', desc: 'Process serving doesn\'t stop at 5 PM. We\'re available evenings, weekends, and holidays for urgent matters.' },
-                { icon: '⭐', title: '4.9-Star Rated Across 156 Reviews', desc: 'Trusted by attorneys, law firms, property managers, and individuals across Oklahoma.' },
+                { icon: '⭐', title: '4.9-Star Rated Across 170 Reviews', desc: 'Trusted by attorneys, law firms, property managers, and individuals across Oklahoma.' },
               ].map((item) => (
                 <div key={item.title} className="flex gap-4 p-5 bg-gray-50 rounded-xl border border-gray-200">
                   <div className="text-3xl flex-shrink-0">{item.icon}</div>
@@ -305,7 +305,7 @@ export default function ProcessServerNearMePage() {
                 },
                 {
                   q: 'How much does it cost to hire a process server near me in Tulsa?',
-                  a: 'Standard process serving in Tulsa County starts at $90 for up to 3 attempts. Rush service (within 72 hours) is $130. Same-day emergency service is $180. All pricing is flat-rate with no hidden fees.',
+                  a: 'Standard process serving in Tulsa County starts at $90 for up to 3 attempts. Rush service (within 72 hours) is $130. Same-day emergency service is $180. All pricing is quoted upfront, with distance charges confirmed before dispatch.',
                 },
                 {
                   q: 'Can a process server serve papers on a Sunday in Oklahoma?',

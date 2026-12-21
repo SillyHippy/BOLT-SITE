@@ -66,8 +66,8 @@ const localBusinessSchema = {
   openingHours: 'Mo-Fr 08:00-18:00',
   aggregateRating: {
     '@type': 'AggregateRating',
-    ratingValue: '5.0',
-    reviewCount: '156',
+    ratingValue: '4.9',
+    reviewCount: '170',
   },
 };
 
@@ -273,7 +273,7 @@ export default function LoanSigningAgentTulsa() {
                 </p>
                 <p className="text-lg text-gray-700 mb-6 leading-relaxed">
                   With over <strong>50 years of combined legal experience</strong> and more than 
-                  <strong>156 five-star reviews</strong>, our team of National Notary Association (NNA) certified 
+                  <strong>170 five-star reviews</strong>, our team of National Notary Association (NNA) certified 
                   signing agents has the expertise to handle even the most complex loan document packages. 
                   We work with title companies, mortgage lenders, escrow officers, and individual borrowers 
                   throughout the Tulsa metropolitan area.
@@ -338,7 +338,7 @@ export default function LoanSigningAgentTulsa() {
                     <svg className="w-6 h-6 text-green-500 mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
                       <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                     </svg>
-                    <span className="text-gray-700">156+ five-star client reviews</span>
+                    <span className="text-gray-700">170+ five-star client reviews</span>
                   </li>
                   <li className="flex items-start">
                     <svg className="w-6 h-6 text-green-500 mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">

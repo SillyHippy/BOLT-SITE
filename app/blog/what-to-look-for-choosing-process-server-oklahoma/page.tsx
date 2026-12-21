@@ -21,7 +21,7 @@ const faqs = [
   {
     question: "How much should a process server cost in Oklahoma?",
     answer:
-      "Process serving costs in Oklahoma typically range from our base rate to our after-hours rate depending on the service level. Basic single-attempt service starts around our base rate. Standard service with multiple attempts ranges from our standard rate-our rush rate. Rush and same-day service ranges from our rush rate-our same-day rate. After-hours or specialized service can cost our triple-attempt rate+. Be wary of prices significantly below market rate \u2014 they often indicate inexperience or hidden fees. At Just Legal Solutions, our pricing is fully transparent with no surprises.",
+      "Process serving costs in Oklahoma typically range from our base rate to our after-hours rate depending on the service level. Basic single-attempt service starts around our base rate. Standard service with multiple attempts ranges from our standard rate-our rush rate. Rush and same-day service ranges from our rush rate-our same-day rate. After-hours or specialized service can cost our triple-attempt rate+. Be wary of prices significantly below market rate \u2014 they often indicate inexperience or hidden fees. At Just Legal Solutions, our pricing is fully transparent, with all charges disclosed upfront.",
   },
   {
     question: "How important are online reviews when choosing a process server?",

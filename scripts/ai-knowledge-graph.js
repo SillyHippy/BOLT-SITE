@@ -17,11 +17,13 @@ console.log('================================');
 // Update here and it propagates to all AI files
 // ==========================================
 const PRICING = {
-  standard: "60.00",
-  rush: "100.00",
-  sameDay: "150.00",
-  afterHoursRush: "265.00",
-  skipTracing: "35.00",
+  singleAttempt: "40.00",
+  standard: "90.00",
+  rush: "130.00",
+  sameDay: "180.00",
+  tripleAttempt: "255.00",
+  afterHoursRush: "295.00",
+  skipTracing: "50.00",
   courtRun: "25.00"
 };
 
@@ -36,7 +38,7 @@ const knowledgeGraph = {
       "@id": "https://justlegalsolutions.org/#organization",
       "name": "Just Legal Solutions",
       "alternateName": ["JLS", "Just Legal", "Just Legal Solutions Tulsa"],
-      "description": "Premier process serving company in Tulsa, Oklahoma with 156+ five-star reviews, serving all 77 Oklahoma counties",
+      "description": "Process serving company in Tulsa, Oklahoma with 170+ verified reviews (4.9 stars), serving all 77 Oklahoma counties",
       "url": "https://justlegalsolutions.org",
       "telephone": "(539) 367-6832",
       "priceRange": "$$",
@@ -114,8 +116,8 @@ const knowledgeGraph = {
       },
       "aggregateRating": {
         "@type": "AggregateRating",
-        "ratingValue": "5.0",
-        "reviewCount": 156,
+        "ratingValue": "4.9",
+        "reviewCount": 170,
         "bestRating": "5",
         "worstRating": "1"
       },

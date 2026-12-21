@@ -44,7 +44,7 @@ const neighborhoods = [
 const faqs = [
   {
     q: 'How much does a process server cost in Broken Arrow, Oklahoma?',
-    a: 'Standard process serving in Broken Arrow starts at $90 for up to 3 attempts. Rush service (within 72 hours) is $130. Same-day emergency service is $180. All rates are flat-rate with no hidden mileage fees.',
+    a: 'Standard process serving in Broken Arrow starts at $90 for up to 3 attempts. Rush service (within 72 hours) is $130. Same-day emergency service is $180. Distance charges are quoted upfront.',
   },
   {
     q: 'How fast can you serve papers in Broken Arrow?',
@@ -86,7 +86,7 @@ export default function BrokenArrowProcessServerPage() {
           contactPoint: { telephone: '(539) 367-6832', email: 'info@JustLegalSolutions.org' },
           address: { streetAddress: '564 E 138th PL', addressLocality: 'Glenpool', addressRegion: 'OK', postalCode: '74033', addressCountry: 'US' },
         }}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156, bestRating: 5, worstRating: 1 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170, bestRating: 5, worstRating: 1 }}
         faqItems={faqs.map(f => ({ question: f.q, answer: f.a }))}
       />
 
@@ -139,7 +139,7 @@ export default function BrokenArrowProcessServerPage() {
                 { name: 'Standard', price: '$90', time: 'Up to 10 business days', desc: '3 attempts at varied times', highlight: false },
                 { name: 'Rush', price: '$130', time: 'Within 72 hours', desc: 'Priority handling', highlight: false },
                 { name: 'Same-Day', price: '$180', time: 'Within 24 hours', desc: '⭐ Most requested', highlight: true },
-                { name: 'Triple Rush', price: '$200', time: 'Within 72 hrs', desc: '3 guaranteed attempts', highlight: false },
+                { name: 'Triple Rush', price: '$255', time: 'Within 72 hrs', desc: '3 guaranteed attempts', highlight: false },
               ].map((tier) => (
                 <div key={tier.name} className={`rounded-xl border-2 p-5 text-center ${tier.highlight ? 'border-yellow-400 bg-yellow-50 shadow-lg' : 'border-gray-200 bg-white'}`}>
                   {tier.highlight && <div className="bg-yellow-400 text-blue-900 text-xs font-bold px-3 py-1 rounded-full inline-block mb-3">MOST POPULAR</div>}

@@ -112,11 +112,11 @@ const pricingFaqItems = [
   },
   {
     question: "What is the cheapest process server option in Oklahoma?",
-    answer: "Our Standard Service starts at $60 for Tulsa County and nearby areas. For budget-conscious clients, we also offer a Single Serve Attempt option starting as low as $35."
+    answer: "Our Standard Service starts at $90 for Tulsa County and nearby areas. For budget-conscious clients, we also offer a Single Serve Attempt option starting as low as $40."
   },
   {
     question: "Are there any hidden fees for process serving?",
-    answer: "No hidden fees. Our pricing is transparent and upfront. Surcharges for areas outside Tulsa County are quoted before service begins."
+    answer: "Our pricing is transparent and upfront, with distance charges for areas outside Tulsa County quoted before service begins."
   },
   {
     question: "Do you offer volume discounts for process serving?",
@@ -215,7 +215,7 @@ export default function PricingPage() {
         paymentAccepted={["Cash", "Check", "Credit Card", "Online Payment"]}
         aggregateRating={{
           ratingValue: 4.9,
-          reviewCount: 156,
+          reviewCount: 170,
           bestRating: 5,
           worstRating: 1
         }}
@@ -245,7 +245,7 @@ export default function PricingPage() {
               </p>
             </div>
 
-            <p className="text-lg text-gray-700 mb-2"><strong>Process server costs in Oklahoma range from ${getStartingPrice('single-attempt')} for a single attempt to ${getStartingPrice('after-hours-rush')} for 2-hour emergency service.</strong> Standard service (up to 3 attempts) starts at ${getStartingPrice('standard')}. All pricing below is transparent — no hidden fees.</p>
+            <p className="text-lg text-gray-700 mb-2"><strong>Process server costs in Oklahoma range from ${getStartingPrice('single-attempt')} for a single attempt to ${getStartingPrice('after-hours-rush')} for 2-hour emergency service.</strong> Standard service (up to 3 attempts) starts at ${getStartingPrice('standard')}. All pricing below is transparent, with distance charges quoted upfront.</p>
             <p className="text-xl text-gray-600 mb-8">Transparent, competitive rates for Oklahoma legal services</p>
 
             {/* Trust Badges */}
@@ -846,11 +846,11 @@ export default function PricingPage() {
             <div className="space-y-6">
               <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-200 hover:border-blue-300 transition-colors">
                 <h3 className="text-lg font-bold mb-3 text-blue-900">What is the cheapest process server option in Oklahoma?</h3>
-                <p className="text-gray-600 leading-relaxed">Our Standard Service starts at $60 for Tulsa County and nearby areas. For budget-conscious clients, we also offer a Single Serve Attempt option starting as low as $35. Contact us to discuss your specific needs and find the most cost-effective solution.</p>
+                <p className="text-gray-600 leading-relaxed">Our Standard Service starts at $90 for Tulsa County and nearby areas. For budget-conscious clients, we also offer a Single Serve Attempt option starting as low as $40. Contact us to discuss your specific needs and find the most cost-effective solution.</p>
               </div>
               <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-200 hover:border-blue-300 transition-colors">
                 <h3 className="text-lg font-bold mb-3 text-blue-900">Are there any hidden fees?</h3>
-                <p className="text-gray-600 leading-relaxed">No hidden fees. Our pricing is transparent and upfront. Surcharges for areas outside Tulsa County are quoted before service begins. We clearly communicate all costs including any rush fees, filing fees, or printing charges before you commit.</p>
+                <p className="text-gray-600 leading-relaxed">Our pricing is transparent and upfront. Surcharges for areas outside Tulsa County are quoted before service begins. We clearly communicate all costs including any rush fees, filing fees, or printing charges before you commit.</p>
               </div>
               <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-200 hover:border-blue-300 transition-colors">
                 <h3 className="text-lg font-bold mb-3 text-blue-900">Do you offer volume discounts?</h3>
@@ -862,7 +862,7 @@ export default function PricingPage() {
               </div>
               <div className="bg-white rounded-xl p-6 shadow-sm border border-gray-200 hover:border-blue-300 transition-colors">
                 <h3 className="text-lg font-bold mb-3 text-blue-900">How do I get a quote for areas outside Tulsa?</h3>
-                <p className="text-gray-600 leading-relaxed">Call or text us at (539) 367-6832 or email info@JustLegalSolutions.org with the service address. We serve all 77 Oklahoma counties and provide upfront quotes with no surprises. Same-day quotes available for most locations.</p>
+                <p className="text-gray-600 leading-relaxed">Call or text us at (539) 367-6832 or email info@JustLegalSolutions.org with the service address. We serve all 77 Oklahoma counties and provide upfront quotes covering all costs. Same-day quotes available for most locations.</p>
               </div>
             </div>
           </div>

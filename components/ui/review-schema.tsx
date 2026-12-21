@@ -15,7 +15,7 @@ interface ReviewSchemaProps {
 export default function ReviewSchema({ 
   businessName = "Just Legal Solutions",
   aggregateRating = 4.9,
-  reviewCount = 156,
+  reviewCount = 170,
   reviews = []
 }: ReviewSchemaProps) {
   const reviewSchema = {

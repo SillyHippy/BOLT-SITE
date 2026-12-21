@@ -61,7 +61,7 @@ const faqs = [
   {
     question: "How much does it cost to hire a loan signing agent in Oklahoma?",
     answer:
-      "The cost to hire a loan signing agent in Oklahoma typically ranges from $125 to $250 for a standard residential loan package. This fee is usually all-inclusive, covering the notarization of all required signatures, travel to the borrower's location, and return document handling. Pricing varies based on several factors: the type of loan (purchase, refinance, HELOC, reverse mortgage, or commercial), the location (metropolitan areas like Tulsa and Oklahoma City versus rural areas), the timing (standard business hours versus evening, weekend, or rush appointments), and the distance the signing agent must travel. Refinance signings are typically at the lower end of the range ($125-$175), while purchase transactions, reverse mortgages, and commercial loans command higher fees ($175-$250+) due to increased complexity and document volume. At Just Legal Solutions, we provide transparent, upfront quotes with no hidden fees for every loan signing.",
+      "The cost to hire a loan signing agent in Oklahoma typically ranges from $125 to $250 for a standard residential loan package. This fee is usually all-inclusive, covering the notarization of all required signatures, travel to the borrower's location, and return document handling. Pricing varies based on several factors: the type of loan (purchase, refinance, HELOC, reverse mortgage, or commercial), the location (metropolitan areas like Tulsa and Oklahoma City versus rural areas), the timing (standard business hours versus evening, weekend, or rush appointments), and the distance the signing agent must travel. Refinance signings are typically at the lower end of the range ($125-$175), while purchase transactions, reverse mortgages, and commercial loans command higher fees ($175-$250+) due to increased complexity and document volume. At Just Legal Solutions, we provide transparent, upfront quotes for every loan signing.",
   },
   {
     question: "What should I expect during a loan signing appointment?",
@@ -632,7 +632,7 @@ export default function HireLoanSigningNotaryPage() {
         </section>
         <section className="bg-gray-100 rounded-lg p-6 mb-8">
           <h2 className="text-xl font-semibold mb-3">Transparent Pricing</h2>
-          <p className="text-gray-700">View our complete pricing on our <Link href="/pricing" className="text-blue-600 font-semibold">pricing page</Link>. No hidden fees.</p>
+          <p className="text-gray-700">View our complete pricing on our <Link href="/pricing" className="text-blue-600 font-semibold">pricing page</Link>. All charges are disclosed upfront.</p>
         </section>
       </main>
 

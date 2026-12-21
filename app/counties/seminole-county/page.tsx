@@ -278,7 +278,7 @@ export default function SeminoleCountyCountyPage() {
         title="Process Server Seminole County, OK | Wewoka"
         description="Licensed process server in Seminole County, Oklahoma. Serving Wewoka, Seminole, and all surrounding communities."
         faqItems={pageFAQs.slice(0, 6)}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Counties', item: 'https://justlegalsolutions.org/counties' },

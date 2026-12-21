@@ -288,7 +288,7 @@ export default function BlogPost() {
         <section className="bg-blue-50 rounded-lg p-6 mb-8">
           <h2 className="text-2xl font-semibold mb-4">Need Help Filing or Serving Documents in Tulsa County?</h2>
           <p className="mb-4">
-            Navigating the Tulsa County court system does not have to be a solo journey. With over 50 years of combined experience and thousands of successful filings and services across all 77 Oklahoma counties, Just Legal Solutions is your trusted partner for court filing, process serving, and legal support services in Tulsa and beyond. We offer same-day and rush filing assistance, GPS-verified proof of service, and transparent pricing with no hidden fees.
+            Navigating the Tulsa County court system does not have to be a solo journey. With over 50 years of combined experience and thousands of successful filings and services across all 77 Oklahoma counties, Just Legal Solutions is your trusted partner for court filing, process serving, and legal support services in Tulsa and beyond. We offer same-day and rush filing assistance, GPS-verified proof of service, and transparent pricing with all charges disclosed upfront.
           </p>
           <p className="mb-4">
             For current pricing on all our services, view our pricing page.

@@ -23,7 +23,7 @@ export default function AeoProcessServingHubLinks() {
         </li>
         <li>
           <Link href="/pricing" className="text-blue-700 font-medium hover:underline">
-            Transparent pricing (starts at $35)
+            Transparent pricing (starts at $40)
           </Link>
         </li>
         <li>

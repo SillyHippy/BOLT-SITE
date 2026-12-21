@@ -56,7 +56,7 @@ const faqs = [
   },
   {
     question: 'How much does rush and same-day process serving cost?',
-    answer: 'Process serving costs vary based on location, number of attempts required, and the urgency of service. Rush and same-day services are priced at a premium compared to standard service due to the priority handling and dedicated resources involved. For current pricing on all service tiers, we recommend visiting our pricing page for transparent, up-to-date rates with no hidden fees.',
+    answer: 'Process serving costs vary based on location, number of attempts required, and the urgency of service. Rush and same-day services are priced at a premium compared to standard service due to the priority handling and dedicated resources involved. For current pricing on all service tiers, we recommend visiting our pricing page for transparent, up-to-date rates with all charges disclosed upfront.',
   },
   {
     question: 'Can I request rush service for any type of legal document?',
@@ -87,7 +87,7 @@ export default function BlogPost() {
             <strong>Standard service</strong> is the most economical option and is appropriate for cases with flexible timelines. Service is typically attempted within three to five business days, with multiple attempts made as needed. <strong>Rush service</strong> accelerates the timeline, with service attempted within 24 to 48 hours of document receipt. This tier is ideal for cases where a deadline is approaching but same-day execution is not required. <strong>Same-day service</strong> assigns your documents to a dedicated server who attempts service on the day of receipt, often within just a few hours. <strong>After-hours service</strong> extends availability into evenings and weekends for cases that require service outside normal business hours.
           </p>
           <p className="mb-4">
-            <Link href="/pricing" className="text-blue-600 font-semibold">View our pricing page</Link> for transparent information about our base rate, rush rate, same-day rate, and after-hours rate. We believe in upfront pricing with no hidden fees, so you can budget confidently for every assignment.
+            <Link href="/pricing" className="text-blue-600 font-semibold">View our pricing page</Link> for transparent information about our base rate, rush rate, same-day rate, and after-hours rate. We believe in upfront pricing with all charges disclosed upfront, so you can budget confidently for every assignment.
           </p>
         </section>
 
@@ -126,7 +126,7 @@ export default function BlogPost() {
             For attorneys, a missed service deadline can mean additional hours of billable work, rescheduled court appearances, disappointed clients, and potential malpractice exposure. For individuals representing themselves, a delay can mean prolonged legal uncertainty and additional filing fees. In virtually every case, the investment in rush service is modest compared to the consequences of delay.
           </p>
           <p className="mb-4">
-            At Just Legal Solutions, we believe in transparent pricing with no hidden fees or surprise charges. Visit our pricing page to see our standard rate, rush rate, same-day rate, and after-hours rate. We encourage all clients to plan ahead when possible, but we understand that emergencies happen and we are always ready to respond when time is critical.
+            At Just Legal Solutions, we believe in transparent pricing with all charges disclosed upfront. Visit our pricing page to see our standard rate, rush rate, same-day rate, and after-hours rate. We encourage all clients to plan ahead when possible, but we understand that emergencies happen and we are always ready to respond when time is critical.
           </p>
         </section>
 

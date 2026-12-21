@@ -86,7 +86,7 @@ export default function SkipTracingOklahomaGuide() {
         pageDescription="Oklahoma skip tracing guide 2026: legal sources, ethical limits, success rates, and pricing that starts at $50."
         pageUrl="https://justlegalsolutions.org/blog/skip-tracing-oklahoma-guide"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Skip Tracing', 'Process Serving', 'Address Verification']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

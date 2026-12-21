@@ -238,7 +238,7 @@ export default function BlogPost() {
             in real-time, receive immediate notification of completed service,
             and access digital affidavits directly through our client portal.
             We have served thousands of documents across all 77 Oklahoma
-            counties, earning a 4.9-star rating from over 156 client reviews.
+            counties, earning a 4.9-star rating from over 170 client reviews.
           </p>
         </section>
 

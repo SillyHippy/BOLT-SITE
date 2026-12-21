@@ -124,7 +124,7 @@ export default function HowToServeDivorcePapersOklahoma() {
         pageDescription="Complete guide to serving divorce papers in Oklahoma. Learn service methods under 12 O.S. § 2004, deadlines, proof of service requirements, and common mistakes to avoid."
         pageUrl="https://justlegalsolutions.org/blog/how-to-serve-divorce-papers-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Divorce Paper Service', 'Legal Document Delivery']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

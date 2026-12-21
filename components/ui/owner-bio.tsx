@@ -161,7 +161,7 @@ export default function OwnerBio() {
                 <div className="text-xs text-gray-600">Availability</div>
               </div>
               <div className="bg-white rounded-lg p-3 text-center shadow-md">
-                <div className="text-xl font-bold text-yellow-700">5.0★</div>
+                <div className="text-xl font-bold text-yellow-700">4.9★</div>
                 <div className="text-xs text-gray-600">Google Rating</div>
               </div>
               <div className="bg-white rounded-lg p-3 text-center shadow-md">

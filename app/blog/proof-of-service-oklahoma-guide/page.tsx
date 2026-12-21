@@ -108,7 +108,7 @@ export default function ProofOfServiceGuidePage() {
         pageDescription="Complete guide to proof of service requirements, legal standards, and documentation in Oklahoma courts."
         pageUrl="https://justlegalsolutions.org/blog/proof-of-service-oklahoma-guide"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Affidavit of Service', 'GPS-Tracked Service', 'Legal Document Delivery']}
         breadcrumbs={[
           { name: 'Home', url: '/' },
@@ -585,7 +585,7 @@ export default function ProofOfServiceGuidePage() {
               </Link>
               <Link href="/pricing" className="group block p-5 bg-gradient-to-br from-blue-50 to-white rounded-xl border border-blue-100 hover:border-blue-300 hover:shadow-[0_0_15px_rgba(59,130,246,0.15)] transition-all duration-300">
                 <span className="font-semibold text-blue-900 group-hover:text-blue-700 transition-colors">Process Server Pricing in Oklahoma</span>
-                <p className="text-sm text-gray-600 mt-1">Transparent flat-rate pricing starting at $90 — no mileage fees, no hidden charges.</p>
+                <p className="text-sm text-gray-600 mt-1">Transparent pricing starting at $90, with distance charges quoted upfront.</p>
               </Link>
               <Link href="/oklahoma-process-server-faq" className="group block p-5 bg-gradient-to-br from-blue-50 to-white rounded-xl border border-blue-100 hover:border-blue-300 hover:shadow-[0_0_15px_rgba(59,130,246,0.15)] transition-all duration-300">
                 <span className="font-semibold text-blue-900 group-hover:text-blue-700 transition-colors">Oklahoma Process Server FAQ</span>

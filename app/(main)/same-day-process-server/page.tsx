@@ -5,7 +5,7 @@ import UnifiedSchema from '@/components/UnifiedSchema';
 
 export const metadata: Metadata = {
     title: 'Same-Day Process Server Oklahoma | Rush Legal Document Delivery',
-    description: 'Same-day process serving in Oklahoma. Have legal papers served today for $150. Licensed process servers dispatched within hours. GPS-verified proof of service. Available across all 77 counties.',
+    description: 'Same-day process serving in Oklahoma. Have legal papers served today for $180. Licensed process servers dispatched within hours. GPS-verified proof of service. Available across all 77 counties.',
     keywords: ['same day process server', 'rush process serving oklahoma', 'same day legal document delivery', 'fast process server tulsa', 'urgent paper serving'],
     authors: [{ name: 'Just Legal Solutions' }],
     creator: 'Just Legal Solutions',
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     robots: 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1',
     openGraph: {
         title: 'Same-Day Process Server | Rush Legal Document Delivery in Oklahoma',
-        description: 'Papers served TODAY for $150. Licensed Oklahoma process servers dispatched within hours. GPS-verified, court-ready affidavits.',
+        description: 'Papers served TODAY for $180. Licensed Oklahoma process servers dispatched within hours. GPS-verified, court-ready affidavits.',
         type: 'website', locale: 'en_US', url: 'https://justlegalsolutions.org/same-day-process-server', siteName: 'Just Legal Solutions',
         images: [{
             url: 'https://justlegalsolutions.org/image-pack/images/image-091-same-day-process-server-og.webp',
@@ -25,19 +25,19 @@ export const metadata: Metadata = {
     twitter: {
         card: 'summary_large_image',
         title: 'Same-Day Process Server | Rush Legal Document Delivery in Oklahoma',
-        description: 'Papers served TODAY for $150. Licensed Oklahoma process servers dispatched within hours. GPS-verified, court-ready affidavits.',
+        description: 'Papers served TODAY for $180. Licensed Oklahoma process servers dispatched within hours. GPS-verified, court-ready affidavits.',
         images: ['https://justlegalsolutions.org/image-pack/images/image-091-same-day-process-server-og.webp'],
     },
     alternates: { canonical: 'https://justlegalsolutions.org/same-day-process-server' },
     other: {
         'ai-content-type': 'service-page',
         'ai-summary': 'Same-day process serving for $180 across Oklahoma. Papers served within 4-8 hours. Also offers 2-hour emergency for $295, standard for $90, and single attempts from $40. Licensed under 12 O.S. § 158.1.',
-        'ai-key-facts': 'Same-day service $150, 4-8 hour delivery, GPS-verified, all 77 Oklahoma counties, licensed process servers, (539) 367-6832.',
+        'ai-key-facts': 'Same-day service $180, 4-8 hour delivery, GPS-verified, all 77 Oklahoma counties, licensed process servers, (539) 367-6832.',
     },
 };
 
 const faqs = [
-    { question: "Can you really serve papers the same day?", answer: "Yes. When you contact us before noon, we can dispatch a licensed process server to attempt service the same day in the Tulsa metro area and most neighboring counties. Same-day rush service costs $150 and includes one priority attempt within 4-8 hours, GPS-verified documentation, an expedited notarized affidavit, and live phone updates throughout the process." },
+    { question: "Can you really serve papers the same day?", answer: "Yes. When you contact us before noon, we can dispatch a licensed process server to attempt service the same day in the Tulsa metro area and most neighboring counties. Same-day rush service costs $180 and includes one priority attempt within 4-8 hours, GPS-verified documentation, an expedited notarized affidavit, and live phone updates throughout the process." },
     { question: "What's the difference between same-day and emergency service?", answer: "Same-day rush ($180) means a service attempt within 4-8 hours, ideal when you have a deadline later this week. 2-hour emergency ($295) means immediate dispatch with a service attempt within 2 hours, necessary when a hearing is tomorrow or a deadline is within 24 hours. Both are legally identical — the only difference is speed of dispatch." },
     { question: "What documents can be served same-day?", answer: "Any legal document that requires service of process: summons, complaints, subpoenas, divorce petitions, eviction notices, restraining orders (permanent, not emergency), custody papers, and more. The document type doesn't affect same-day availability." },
     { question: "What if the person isn't home?", answer: "If the defendant is not present at the service address, we document the attempt with GPS coordinates and timestamps, then coordinate with you on next steps. Options include: a second same-day attempt at a different time or location, scheduling a standard follow-up attempt, or initiating skip tracing if the address appears incorrect." },
@@ -96,7 +96,7 @@ export default function SameDayProcessServerPage() {
                     <div className="bg-orange-50 border-l-4 border-orange-500 p-6 rounded-r-lg mb-10">
                         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Same-Day Process Server in Oklahoma</h1>
                         <p className="text-lg text-gray-800 leading-relaxed">
-                            <strong>Need papers served today?</strong> Just Legal Solutions dispatches licensed process servers for same-day rush delivery at <strong>$150</strong>. Your documents are served within <strong>4&ndash;8 hours</strong> with GPS-verified proof and a court-ready affidavit. For even faster delivery, our <Link href="/urgent-process-server" className="text-orange-700 font-bold hover:underline">2-hour emergency service</Link> is available at $265. Call <a href="tel:5393676832" className="text-orange-700 font-bold hover:underline">(539) 367-6832</a> now.
+                            <strong>Need papers served today?</strong> Just Legal Solutions dispatches licensed process servers for same-day rush delivery at <strong>$180</strong>. Your documents are served within <strong>4&ndash;8 hours</strong> with GPS-verified proof and a court-ready affidavit. For even faster delivery, our <Link href="/urgent-process-server" className="text-orange-700 font-bold hover:underline">2-hour emergency service</Link> is available at $295. Call <a href="tel:5393676832" className="text-orange-700 font-bold hover:underline">(539) 367-6832</a> now.
                         </p>
                     </div>
 
@@ -184,7 +184,7 @@ export default function SameDayProcessServerPage() {
                     </div>
                 </div>
             </div>
-            <UnifiedSchema pageType="service" title="Same-Day Process Server Oklahoma" description="Same-day rush process serving for $180. Served within 4-8 hours. GPS-verified." url="https://justlegalsolutions.org/same-day-process-server" image="https://justlegalsolutions.org/image-pack/images/image-091-same-day-process-server-og.webp" keywords={['same day process server', 'rush process serving', 'fast paper serving']} reviewCount={156} services={['Same-Day Rush Service', 'Standard Process Serving', '2-Hour Emergency Service']} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Process Serving', url: '/process-serving' }, { name: 'Same-Day Process Server', url: '/same-day-process-server' }]} faqItems={faqs} howToSteps={howToSteps} />
+            <UnifiedSchema pageType="service" title="Same-Day Process Server Oklahoma" description="Same-day rush process serving for $180. Served within 4-8 hours. GPS-verified." url="https://justlegalsolutions.org/same-day-process-server" image="https://justlegalsolutions.org/image-pack/images/image-091-same-day-process-server-og.webp" keywords={['same day process server', 'rush process serving', 'fast paper serving']} reviewCount={170} services={['Same-Day Rush Service', 'Standard Process Serving', '2-Hour Emergency Service']} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Process Serving', url: '/process-serving' }, { name: 'Same-Day Process Server', url: '/same-day-process-server' }]} faqItems={faqs} howToSteps={howToSteps} />
         </>
     );
 }

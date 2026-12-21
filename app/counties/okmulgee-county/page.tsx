@@ -279,7 +279,7 @@ export default function OkmulgeeCountyCountyPage() {
         title="Process Server Okmulgee County, OK | Okmulgee"
         description="Licensed process server in Okmulgee County, Oklahoma. Serving Okmulgee, Henryetta, and all surrounding communities."
         faqItems={pageFAQs.slice(0, 6)}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Counties', item: 'https://justlegalsolutions.org/counties' },

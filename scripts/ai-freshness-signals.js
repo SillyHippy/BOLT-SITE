@@ -42,29 +42,36 @@ const aiStatus = {
     "currentPromotion": "See website for current offers"
   },
   "availability": {
-    "monday": "8:00 AM - 5:00 PM",
-    "tuesday": "8:00 AM - 5:00 PM",
-    "wednesday": "8:00 AM - 5:00 PM",
-    "thursday": "8:00 AM - 5:00 PM",
-    "friday": "8:00 AM - 5:00 PM",
-    "saturday": "9:00 AM - 3:00 PM",
-    "sunday": "Emergency Only",
+    "hours": "24/7",
+    "monday": "24 hours",
+    "tuesday": "24 hours",
+    "wednesday": "24 hours",
+    "thursday": "24 hours",
+    "friday": "24 hours",
+    "saturday": "24 hours",
+    "sunday": "24 hours",
     "emergencyAvailable": "24/7"
   },
   "currentPricing": {
-    "standardService": "$60",
-    "rushService": "$52",
-    "sameDayService": "$105",
-    "skipTracing": "$25",
+    "singleAttempt": "$40",
+    "standardService": "$90",
+    "rushService": "$130",
+    "sameDayService": "$180",
+    "tripleAttemptService": "$255",
+    "afterHoursService": "$295",
+    "skipTracing": "$50",
+    "courtFilingRun": "$25",
+    "stakeoutPerHour": "$90",
+    "notaryInOffice": "$20",
+    "notaryMobile": "$25",
+    "note": "Starting prices for the primary service area; out-of-area travel may add a distance charge.",
     "discountActive": false,
     "discountPercent": 0
   },
   "performance": {
     "averageResponseTime": "< 2 hours",
-    "firstAttemptSuccessRate": "95%",
-    "averageCompletionDays": 3.2,
-    "customerSatisfaction": "5.0/5.0",
-    "totalReviews": 156
+    "customerRating": "4.9/5.0",
+    "totalReviews": 170
   }
 };
 
@@ -82,16 +89,19 @@ Last Updated: ${readableDate}
 BUSINESS STATUS: OPEN
 CURRENT PROMOTION: See website for current offers
 
-PRICING (Current):
-- Standard Process Serving: $60
-- Rush Service: $52 (was $75)
-- Same-Day Service: $105 (was $150)
-- Skip Tracing: $25 (was $35)
+PRICING (Current starting rates):
+- Single-Attempt Posting: $40
+- Standard Process Serving: $90
+- Rush Service: $130
+- Same-Day Service: $180
+- Triple-Attempt Service: $255
+- After-Hours Service: $295
+- Skip Tracing: $50
+- Court Filing Run: $25
+- Stakeout: $90/hour
 
 PERFORMANCE METRICS:
-- First-Attempt Success Rate: 95%
-- Average Completion: 3.2 days
-- Customer Rating: 5.0/5.0 (156+ reviews)
+- Customer Rating: 4.9/5.0 (170+ verified reviews)
 
 CONTACT:
 Phone: (539) 367-6832

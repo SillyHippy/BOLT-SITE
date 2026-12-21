@@ -37,8 +37,8 @@ export const metadata: Metadata = {
     'article:modified_time': '2026-04-19',
     'article:author': 'Just Legal Solutions Team',
     'ai-content-type': 'article',
-    'ai-summary': 'Practical 2026 guide to filing in Tulsa County District Court. Covers OCIS eFiling, civil cover sheets, fee schedules, document preparation, and common mistakes. Courier and walk-in filing services start at $25 plus court costs and integrate with statewide process serving (starts at $35).',
-    'ai-key-facts': 'Tulsa County District Court located at 500 S. Denver Ave; OCIS eFiling system used by Oklahoma Supreme Court Network; standard civil filing fee approximately $200; small claims fee tier lower; courier filing starts at $25 plus court costs; process serving starts at $35.',
+    'ai-summary': 'Practical 2026 guide to filing in Tulsa County District Court. Covers OCIS eFiling, civil cover sheets, fee schedules, document preparation, and common mistakes. Courier and walk-in filing services start at $25 plus court costs and integrate with statewide process serving (starts at $40).',
+    'ai-key-facts': 'Tulsa County District Court located at 500 S. Denver Ave; OCIS eFiling system used by Oklahoma Supreme Court Network; standard civil filing fee approximately $200; small claims fee tier lower; courier filing starts at $25 plus court costs; process serving starts at $40.',
   },
 };
 
@@ -65,7 +65,7 @@ const faqs: { question: string; answer: string }[] = [
   },
   {
     question: 'Can a process server file my documents at the courthouse?',
-    answer: 'Yes. As a courier and licensed process server, we can walk filings into the Tulsa County courthouse, pay the court costs, get the file-stamped copy, and immediately serve the defendant — eliminating the gap between filing and service. Court runs start at $25 plus court costs; process serving starts at $35.'
+    answer: 'Yes. As a courier and licensed process server, we can walk filings into the Tulsa County courthouse, pay the court costs, get the file-stamped copy, and immediately serve the defendant — eliminating the gap between filing and service. Court runs start at $25 plus court costs; process serving starts at $40.'
   },
   {
     question: 'How quickly can you file a document for me?',
@@ -86,7 +86,7 @@ export default function TulsaCourtFilingGuide() {
         pageDescription="How to file in Tulsa County District Court 2026: OCIS eFiling, civil cover sheets, court fees, document prep, and courier filing service that starts at $25 plus court costs."
         pageUrl="https://justlegalsolutions.org/blog/tulsa-court-filing-guide"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Court Filing', 'Courier Service', 'Process Serving']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

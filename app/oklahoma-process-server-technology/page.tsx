@@ -404,7 +404,6 @@ export default function OklahomaProcessServerTechnology() {
             <p className="mb-4">Our technology integration provides significant advantages for legal professionals and their clients.</p>
             <ul className="list-disc ml-6 mb-4">
               <li><strong>Increased Efficiency:</strong> 40% faster case completion times</li>
-              <li><strong>Enhanced Accuracy:</strong> 95% first-attempt success rate</li>
               <li><strong>Better Communication:</strong> Real-time updates and notifications</li>
               <li><strong>Cost Savings:</strong> Reduced manual processing and errors</li>
               <li><strong>Legal Compliance:</strong> Automated compliance checking and reporting</li>

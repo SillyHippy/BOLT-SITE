@@ -274,7 +274,7 @@ export default function NowataCountyCountyPage() {
         title="Process Server Nowata County, OK | Nowata"
         description="Licensed process server in Nowata County, Oklahoma. Serving Nowata, South Coffeyville, and all surrounding communities."
         faqItems={pageFAQs.slice(0, 6)}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Counties', item: 'https://justlegalsolutions.org/counties' },

@@ -85,7 +85,7 @@ const faqs: { question: string; answer: string }[] = [
   },
   {
     question: 'How much does it cost to hire a process server for a nonprofit organization in Oklahoma?',
-    answer: 'Process serving rates in Oklahoma vary based on location, urgency, and complexity. Standard service in metro areas like Tulsa and Oklahoma City typically starts at an affordable base rate, with rush and complex service (statewide coverage, skip tracing) costing more. Many process servers offer volume discounts for organizations with ongoing litigation needs. At Just Legal Solutions, we offer nonprofit-friendly pricing with transparent, flat-rate fees across all 77 Oklahoma counties — visit our pricing page for details.',
+    answer: 'Process serving rates in Oklahoma vary based on location, urgency, and complexity. Standard service in metro areas like Tulsa and Oklahoma City typically starts at an affordable base rate, with rush and complex service (statewide coverage, skip tracing) costing more. Many process servers offer volume discounts for organizations with ongoing litigation needs. At Just Legal Solutions, we offer nonprofit-friendly pricing with transparent fees across all 77 Oklahoma counties — visit our pricing page for details.',
   },
 ];
 

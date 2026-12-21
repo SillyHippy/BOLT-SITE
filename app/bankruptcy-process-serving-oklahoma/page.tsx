@@ -96,8 +96,8 @@ const localBusinessSchema = {
   },
   aggregateRating: {
     '@type': 'AggregateRating',
-    ratingValue: '5.0',
-    reviewCount: '156',
+    ratingValue: '4.9',
+    reviewCount: '170',
   },
   founder: {
     '@type': 'Person',
@@ -316,7 +316,7 @@ export default function BankruptcyProcessServingPage() {
                 </p>
                 <div className="bg-blue-50 border-l-4 border-blue-600 p-6 rounded-r-lg">
                   <p className="text-gray-800 font-medium">
-                    Licensed Process Server: Licensed | 156+ Five-Star Reviews | Statewide Coverage
+                    Licensed Process Server: Licensed | 170+ Five-Star Reviews | Statewide Coverage
                   </p>
                 </div>
               </div>
@@ -747,7 +747,7 @@ export default function BankruptcyProcessServingPage() {
                 },
                 {
                   title: 'Experienced Team',
-                  description: '156+ five-star reviews from attorneys, trustees, and legal professionals.',
+                  description: '170+ five-star reviews from attorneys, trustees, and legal professionals.',
                   icon: '⭐',
                 },
                 {
@@ -900,7 +900,7 @@ export default function BankruptcyProcessServingPage() {
               </a>
             </div>
             <p className="mt-6 text-blue-200">
-              Licensed Process Server Licensed | 156+ Five-Star Reviews
+              Licensed Process Server Licensed | 170+ Five-Star Reviews
             </p>
           </div>
         </section>

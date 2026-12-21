@@ -86,7 +86,7 @@ export default function OklahomaDefaultJudgmentGuide() {
         pageDescription="What happens if you ignore a lawsuit in Oklahoma? Learn about default judgments, timelines, consequences, and how to set aside a default under Oklahoma law."
         pageUrl="https://justlegalsolutions.org/blog/oklahoma-default-judgment-guide"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Same-Day Service']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

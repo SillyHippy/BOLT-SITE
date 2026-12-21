@@ -246,7 +246,7 @@ export default function ProcessServerVsCertifiedMail() {
               <tbody>
                 <tr className="bg-white">
                   <td className="border border-gray-300 px-4 py-3 font-medium">First attempt succeeds</td>
-                  <td className="border border-gray-300 px-4 py-3">$35 – $125</td>
+                  <td className="border border-gray-300 px-4 py-3">$40 – $125</td>
                   <td className="border border-gray-300 px-4 py-3">$7 – $15</td>
                 </tr>
                 <tr className="bg-gray-50">
@@ -257,7 +257,7 @@ export default function ProcessServerVsCertifiedMail() {
                 <tr className="bg-white">
                   <td className="border border-gray-300 px-4 py-3 font-medium">Mail refused, must hire server anyway</td>
                   <td className="border border-gray-300 px-4 py-3">$40 – $125</td>
-                  <td className="border border-gray-300 px-4 py-3">$7 – $15 (wasted) + $40 – $125 (server) = $42 – $140</td>
+                  <td className="border border-gray-300 px-4 py-3">$7 – $15 (wasted) + $40 – $125 (server) = $47 – $140</td>
                 </tr>
                 <tr className="bg-gray-50">
                   <td className="border border-gray-300 px-4 py-3 font-medium">Service contested in court</td>

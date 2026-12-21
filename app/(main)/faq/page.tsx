@@ -60,7 +60,7 @@ export const metadata: Metadata = {
     },
   },
   other: {
-    'ai-summary': 'Complete FAQ hub for Just Legal Solutions Oklahoma process serving and notary services. Process serving starts at $40 single-attempt, $90 standard, $130 rush, $180 same-day, $200 triple-attempt, $265 after-hours rush. Notary starts at $20 in-office, $25 mobile/RON. Licensed under 12 O.S. § 158.1, all 77 Oklahoma counties, GPS-verified proof, 24/7 availability, 50+ years combined experience.',
+    'ai-summary': 'Complete FAQ hub for Just Legal Solutions Oklahoma process serving and notary services. Process serving starts at $40 single-attempt, $90 standard, $130 rush, $180 same-day, $255 triple-attempt, $295 after-hours rush. Notary starts at $20 in-office, $25 mobile/RON. Licensed under 12 O.S. § 158.1, all 77 Oklahoma counties, GPS-verified proof, 24/7 availability, 50+ years combined experience.',
     'ai-key-facts': 'Process serving $40-$295; Notary $20-$25; All 77 OK counties; Licensed bonded insured; GPS proof included; 24/7 availability; (539) 367-6832',
   },
 };

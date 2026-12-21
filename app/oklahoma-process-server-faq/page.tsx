@@ -69,7 +69,7 @@ const faqSchema = {
       "name": "How much does process serving cost in Oklahoma in 2026?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oklahoma process serving costs in 2026 range from $85-$125 for standard service, $150-$200 for rush service, and $75/hour for stakeout services. These are business estimates; statutory fees for sheriffs differ."
+        "text": "Oklahoma process serving costs in 2026 start at $90 for standard service and $180 for rush service, with stakeout services at $75/hour. These are business estimates; statutory fees for sheriffs differ."
       }
     },
     {
@@ -213,8 +213,8 @@ const faqCategories = [
         table: {
           headers: ["Service Type", "Price Range", "Timeframe"],
           rows: [
-            ["Standard Service", "$85 - $125", "5-7 business days"],
-            ["Rush Service", "$180 - $200", "Same/next day"],
+            ["Standard Service", "starting at $90", "5-7 business days"],
+            ["Rush Service", "starting at $180", "Same/next day"],
             ["Stakeout Service", "$75/hour", "Extended monitoring"],
             ["Skip Tracing", "$50 - $180", "1-5 business days"],
             ["Additional Attempts", "$25 each", "As needed"]
@@ -440,7 +440,7 @@ export default function OklahomaProcessServerFAQ2026() {
               <div className="bg-white/10 backdrop-blur-md p-5 rounded-xl border border-white/20 mb-8 max-w-2xl text-left">
                 <h2 className="text-lg font-bold text-white mb-2 flex items-center"><span className="mr-2">⚡</span> Quick Answer summary</h2>
                 <p className="text-blue-50 text-base">
-                  <strong>Process serving in Oklahoma in 2026 costs $35 to $265</strong> depending on urgency. Standard service takes 5-7 business days, while rush options take 2-8 hours. All process servers must be licensed and bonded.
+                  <strong>Process serving in Oklahoma in 2026 costs $40 to $295</strong> depending on urgency. Standard service takes 5-7 business days, while rush options take 2-8 hours. All process servers must be licensed and bonded.
                 </p>
               </div>
               
@@ -475,10 +475,6 @@ export default function OklahomaProcessServerFAQ2026() {
                   <div className="bg-white/10 rounded-lg p-4 text-center">
                     <div className="text-3xl font-bold text-white">50+</div>
                     <div className="text-sm text-blue-200">Years Experience</div>
-                  </div>
-                  <div className="bg-white/10 rounded-lg p-4 text-center">
-                    <div className="text-3xl font-bold text-white">95%</div>
-                    <div className="text-sm text-blue-200">Success Rate</div>
                   </div>
                   <div className="bg-white/10 rounded-lg p-4 text-center">
                     <div className="text-3xl font-bold text-white">24/7</div>

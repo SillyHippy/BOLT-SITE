@@ -58,7 +58,7 @@ const breadcrumbItems = [
 const okcFAQs = [
   {
     question: "How much does a process server cost in Oklahoma City?",
-    answer: "Our professional process serving offers competitive rates with transparent pricing. Standard service starts at competitive flat rates with no hidden fees. We provide detailed quotes based on your specific needs. Contact us at (539) 367-6832 for current rates and service options, or visit our pricing page for complete information."
+    answer: "Our professional process serving offers competitive rates with transparent pricing. Standard service starts at competitive rates, with distance charges quoted upfront. We provide detailed quotes based on your specific needs. Contact us at (539) 367-6832 for current rates and service options, or visit our pricing page for complete information."
   },
   {
     question: "How long does it take to serve papers in Oklahoma City?",

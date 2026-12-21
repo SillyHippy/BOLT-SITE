@@ -250,7 +250,7 @@ export default function CollinsvilleServiceAreaPage() {
               </div>
               <h2 className="text-3xl font-extrabold text-gray-900 mb-4">Transparent Pricing for Collinsville</h2>
               <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-                No hidden mileage charges. No surprise fees. You receive flat-rate billing based exactly on how quickly you need your documents delivered in Collinsville.
+                Distance charges are quoted upfront. Your rate is based on how quickly you need your documents delivered in Collinsville.
               </p>
             </div>
             
@@ -419,7 +419,7 @@ export default function CollinsvilleServiceAreaPage() {
         title="Process Server Collinsville, OK | North Tulsa County"
         description="Licensed professional process server for Collinsville, Oklahoma. Specialized in same-day legal document delivery, summons, and subpoenas across 74021 and North Tulsa County."
         faqItems={pageFAQs.slice(0, 4)}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Service Areas', item: 'https://justlegalsolutions.org/service-areas' },

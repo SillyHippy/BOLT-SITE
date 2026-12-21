@@ -41,7 +41,7 @@ const faqs = [
   },
   {
     question: 'How fast must Final Protective Orders be served?',
-    answer: 'There is no single statutory deadline for Final PO service, but most petitioners and attorneys want the respondent served within 24-72 hours of entry so the order is enforceable as quickly as possible. Our same-day tier starts at $150 and our after-hours rush at $265 — both are common choices for Final PO service.',
+    answer: 'There is no single statutory deadline for Final PO service, but most petitioners and attorneys want the respondent served within 24-72 hours of entry so the order is enforceable as quickly as possible. Our same-day tier starts at $180 and our after-hours rush at $295 — both are common choices for Final PO service.',
   },
   {
     question: 'Can the petitioner be present when the respondent is served?',

@@ -517,7 +517,7 @@ export default function BlogPost() {
             <strong>Just Legal Solutions</strong> delivers reliable,
             GPS-verified process serving throughout all 77 Oklahoma counties.
             Our licensed and bonded team offers same-day, rush, and after-hours
-            service options with transparent pricing. Rated 4.9 stars from 156+
+            service options with transparent pricing. Rated 4.9 stars from 170+
             reviews, we are the trusted choice for attorneys, businesses, and
             individuals across Oklahoma.
           </p>

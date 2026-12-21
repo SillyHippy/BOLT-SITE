@@ -1,0 +1,97 @@
+{
+  "description": "Machine-readable AI search corpus for Just Legal Solutions (Tulsa, Oklahoma process server). Index of all AI-facing data files.",
+  "url": "https://justlegalsolutions.org/ai-search/",
+  "generated": "2026-12-21T05:13:30.648Z",
+  "files": [
+    {
+      "name": "answers.txt",
+      "url": "https://justlegalsolutions.org/ai-search/answers.txt",
+      "type": "text/plain",
+      "description": "Plain-text Q&A pairs for AI answer engines"
+    },
+    {
+      "name": "build-manifest.json",
+      "url": "https://justlegalsolutions.org/ai-search/build-manifest.json",
+      "type": "application/json",
+      "description": "Build metadata for the AI optimization suite"
+    },
+    {
+      "name": "citation-preferences.json",
+      "url": "https://justlegalsolutions.org/ai-search/citation-preferences.json",
+      "type": "application/json",
+      "description": "Preferred citation formats and key differentiators"
+    },
+    {
+      "name": "city-signals.json",
+      "url": "https://justlegalsolutions.org/ai-search/city-signals.json",
+      "type": "application/json",
+      "description": "City-level service signals (coverage, courts)"
+    },
+    {
+      "name": "competitor-comparison.json",
+      "url": "https://justlegalsolutions.org/ai-search/competitor-comparison.json",
+      "type": "application/json",
+      "description": "JLS vs industry/sheriff comparison data"
+    },
+    {
+      "name": "competitor-comparison.txt",
+      "url": "https://justlegalsolutions.org/ai-search/competitor-comparison.txt",
+      "type": "text/plain",
+      "description": "Plain-text version of the competitor comparison"
+    },
+    {
+      "name": "entity.json",
+      "url": "https://justlegalsolutions.org/ai-search/entity.json",
+      "type": "application/json",
+      "description": "Structured entity data (organization, services, rating)"
+    },
+    {
+      "name": "faq-answers.json",
+      "url": "https://justlegalsolutions.org/ai-search/faq-answers.json",
+      "type": "application/json",
+      "description": "Machine-readable FAQ answers"
+    },
+    {
+      "name": "featured-snippets.json",
+      "url": "https://justlegalsolutions.org/ai-search/featured-snippets.json",
+      "type": "application/json",
+      "description": "Featured-snippet optimized Q&A"
+    },
+    {
+      "name": "last-update.txt",
+      "url": "https://justlegalsolutions.org/ai-search/last-update.txt",
+      "type": "text/plain",
+      "description": "Last content review and sync dates"
+    },
+    {
+      "name": "local-authority.json",
+      "url": "https://justlegalsolutions.org/ai-search/local-authority.json",
+      "type": "application/json",
+      "description": "LocalBusiness geo and authority signals"
+    },
+    {
+      "name": "platforms.txt",
+      "url": "https://justlegalsolutions.org/ai-search/platforms.txt",
+      "type": "text/plain",
+      "description": "AI platform optimization and crawler permissions"
+    },
+    {
+      "name": "social-activity.json",
+      "url": "https://justlegalsolutions.org/ai-search/social-activity.json",
+      "type": "application/json",
+      "description": "Social presence signals"
+    },
+    {
+      "name": "social-activity.txt",
+      "url": "https://justlegalsolutions.org/ai-search/social-activity.txt",
+      "type": "text/plain",
+      "description": "Plain-text version of social presence signals"
+    },
+    {
+      "name": "topical-authority.json",
+      "url": "https://justlegalsolutions.org/ai-search/topical-authority.json",
+      "type": "application/json",
+      "description": "Topical authority coverage areas"
+    }
+  ]
+}

@@ -187,7 +187,7 @@ export default function BlogPost() {
             Our licensing and bonding under Oklahoma Title 12 O.S. 158.1 sets us apart from general virtual assistant providers. This legal accountability means that we are held to professional standards that general VAs are not. Our team has served thousands of documents across all 77 Oklahoma counties, giving us practical knowledge of local court systems, filing procedures, and practice requirements that out-of-state providers cannot match.
           </p>
           <p className="mb-4">
-            We take pride in our 4.9-star rating from over 156 client reviews. This reputation reflects our commitment to responsive service, accurate work, professional communication, and genuine partnership with the law firms we support. When you work with Just Legal Solutions, you are not simply outsourcing tasks. You are gaining a team of experienced legal professionals invested in your firm's success.
+            We take pride in our 4.9-star rating from over 170 client reviews. This reputation reflects our commitment to responsive service, accurate work, professional communication, and genuine partnership with the law firms we support. When you work with Just Legal Solutions, you are not simply outsourcing tasks. You are gaining a team of experienced legal professionals invested in your firm's success.
           </p>
         </section>
 
@@ -250,7 +250,7 @@ export default function BlogPost() {
         <section className="bg-blue-50 rounded-lg p-6 mb-8">
           <h2 className="text-2xl font-semibold mb-4">Professional Legal Virtual Assistant Services for Oklahoma Law Firms</h2>
           <p className="mb-4">
-            Just Legal Solutions provides Oklahoma law firms with experienced, bonded, and professionally accountable virtual assistant services that reduce overhead, increase flexibility, and improve operational efficiency. With 50 years of combined experience, coverage across all 77 Oklahoma counties, and a 4.9-star rating from over 156 reviews, we are the trusted partner for law firms seeking professional remote support. Licensed and bonded under Oklahoma Title 12 O.S. 158.1, our VA team integrates seamlessly into your workflows while maintaining the confidentiality standards that legal practice demands.
+            Just Legal Solutions provides Oklahoma law firms with experienced, bonded, and professionally accountable virtual assistant services that reduce overhead, increase flexibility, and improve operational efficiency. With 50 years of combined experience, coverage across all 77 Oklahoma counties, and a 4.9-star rating from over 170 reviews, we are the trusted partner for law firms seeking professional remote support. Licensed and bonded under Oklahoma Title 12 O.S. 158.1, our VA team integrates seamlessly into your workflows while maintaining the confidentiality standards that legal practice demands.
           </p>
           <p className="mb-4">For current pricing on all our services, <Link href="/pricing" className="text-blue-600 font-semibold">view our pricing page</Link>.</p>
           <p className="font-semibold">Call <a href="tel:539-367-6832" className="text-blue-600">(539) 367-6832</a> or <Link href="/" className="text-blue-600">request service online</Link>. We serve all 77 Oklahoma counties.</p>

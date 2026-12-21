@@ -128,7 +128,7 @@ export default async function CountyPage({ params }: { params: Promise<{ slug: s
         pageDescription={description}
         pageUrl={`https://justlegalsolutions.org/counties/${slug}`}
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Skip Tracing', 'Courthouse Filing']}
         breadcrumbs={breadcrumbItems}
         faqItems={faqs}

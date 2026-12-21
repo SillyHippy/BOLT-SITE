@@ -275,7 +275,7 @@ export default function ComancheCountyCountyPage() {
         title="Process Server Comanche County, OK | Lawton"
         description="Licensed process server in Comanche County, Oklahoma. Serving Lawton, Fort Sill, and all surrounding communities."
         faqItems={pageFAQs.slice(0, 6)}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Counties', item: 'https://justlegalsolutions.org/counties' },

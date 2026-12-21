@@ -465,7 +465,7 @@ export default function BlogPost() {
             Just Legal Solutions is Tulsa&apos;s trusted full-service legal support
             provider, serving law firms across all 77 Oklahoma counties. With
             over 50 years of combined experience and a 4.9-star rating from
-            more than 156 verified reviews, we have built our reputation on
+            more than 170 verified reviews, we have built our reputation on
             reliability, professionalism, and comprehensive service delivery.
           </p>
           <p className="mb-4">

@@ -126,7 +126,7 @@ const ResourcesPage = () => {
     {
       title: "Statewide Service Areas",
       url: "/service-areas",
-      preview: "Find professional process serving in your Oklahoma city or county. We cover all 77 counties with competitive flat-rate pricing."
+      preview: "Find professional process serving in your Oklahoma city or county. We cover all 77 counties with competitive starting-rate pricing."
     },
     {
       title: "Oklahoma Legal Service Areas Map",
@@ -446,7 +446,7 @@ const ResourcesPage = () => {
         description="Oklahoma process serving resources—legal guides, FAQs, and expert advice for court filing and document delivery in Tulsa County and across Oklahoma."
         aggregateRating={{
           ratingValue: 4.9,
-          reviewCount: 156
+          reviewCount: 170
         }}
       />
     </div>

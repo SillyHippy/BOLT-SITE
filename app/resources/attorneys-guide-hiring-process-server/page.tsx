@@ -174,7 +174,7 @@ export default function AttorneysGuidePage() {
                   <Star key={i} className="w-5 h-5 fill-yellow-400 text-yellow-400" />
                 ))}
               </div>
-              <span className="font-semibold text-slate-700">156+ Five-Star Reviews</span>
+              <span className="font-semibold text-slate-700">170+ Five-Star Reviews</span>
             </div>
             <div className="hidden md:block w-px h-8 bg-slate-300" />
             <div className="flex items-center gap-2 text-slate-700">
@@ -601,7 +601,7 @@ export default function AttorneysGuidePage() {
               </div>
               <div className="flex items-center gap-2">
                 <Star className="w-4 h-4" />
-                <span>156+ Five-Star Reviews</span>
+                <span>170+ Five-Star Reviews</span>
               </div>
               <div className="flex items-center gap-2">
                 <Award className="w-4 h-4" />

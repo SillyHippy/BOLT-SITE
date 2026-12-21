@@ -238,9 +238,9 @@ export async function generateMetadata({
   const locationName = slugToLocationName(slug);
   const rawTitle = extractTitle(content);
   // CTR-optimized title — pricing in metadata, not in FAQs
-  const fullTitle = `Process Server ${locationName}, OK | Starts at $30 | Same-Day Available`;
+  const fullTitle = `Process Server ${locationName}, OK | Starts at $40 | Same-Day Available`;
   const title = fullTitle.length > 60
-    ? `${locationName} Process Server OK | Starts at $30`
+    ? `${locationName} Process Server OK | Starts at $40`
     : fullTitle;
   const description =
     `Licensed process server in ${locationName}, OK. Service starts at $40 single-attempt and $90 standard; rush & same-day options available. GPS-tracked, court-ready affidavits. Call (539) 367-6832.`;
@@ -306,7 +306,7 @@ export default async function LocationPage({
         pageDescription={description}
         pageUrl={`https://justlegalsolutions.org/service-areas/${slug}`}
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={[
           'Process Serving',
           'Legal Document Delivery',
@@ -580,7 +580,7 @@ export default async function LocationPage({
               <h2 className="text-3xl font-bold text-slate-900 mb-4">
                 Process Serving Rates for {locationName}
               </h2>
-              <p className="text-gray-600">Flat-rate pricing. No hidden fees, no mileage charges.</p>
+              <p className="text-gray-600">Starting rates. Distance charges quoted upfront.</p>
             </div>
 
             <div className="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
@@ -616,7 +616,7 @@ export default async function LocationPage({
               <Link href="/pricing" className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold px-6 py-3 rounded-xl transition-colors shadow">
                 <DollarSign className="w-4 h-4" /> View Current Rates &amp; Full Pricing
               </Link>
-              <p className="text-xs text-gray-500 mt-3">All rates are flat — no hidden mileage fees.</p>
+              <p className="text-xs text-gray-500 mt-3">All rates are starting rates — distance charges quoted upfront.</p>
             </div>
           </div>
         </section>

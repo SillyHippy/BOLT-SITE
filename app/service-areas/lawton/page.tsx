@@ -75,7 +75,7 @@ export default function LawtonProcessServerPage() {
             Just Legal Solutions provides licensed, GPS-verified process serving throughout Lawton, Oklahoma. We serve subpoenas, summonses, divorce papers, eviction notices, protective orders, and civil litigation documents throughout the area. Our servers verify addresses through county assessor records and USPS data, and deliver notarized, court-ready affidavits after every serve.
           </p>
           <p className="text-gray-700 leading-relaxed">
-            We are licensed by the State of Oklahoma (Licensed), bonded, and have completed over 156 verified five-star serves across northeastern, central, and western Oklahoma.
+            We are licensed by the State of Oklahoma (Licensed), bonded, and have completed over 170 verified five-star serves across northeastern, central, and western Oklahoma.
           </p>
         </section>
 
@@ -156,7 +156,7 @@ export default function LawtonProcessServerPage() {
 
         <section className="bg-blue-900 text-white rounded-xl p-8 text-center">
           <h2 className="text-2xl font-bold mb-3">Need a Process Server in </h2>
-          <p className="text-blue-100 mb-6 max-w-2xl mx-auto">Licensed, bonded, and GPS-verified. Flat-rate pricing that covers every address in Lawton, Oklahoma.</p>
+          <p className="text-blue-100 mb-6 max-w-2xl mx-auto">Licensed, bonded, and GPS-verified. Upfront pricing that covers every address in Lawton, Oklahoma.</p>
           <div className="flex flex-col sm:flex-row justify-center gap-4">
             <a href="tel:5393676832" className="bg-yellow-500 hover:bg-yellow-400 text-blue-900 font-bold py-4 px-8 rounded-lg transition-colors text-lg">Call (539) 367-6832</a>
             <Link href="/contact" className="bg-blue-700 hover:bg-blue-600 text-white font-semibold py-4 px-8 rounded-lg transition-colors">Get a Free Quote Online</Link>
@@ -169,7 +169,7 @@ export default function LawtonProcessServerPage() {
         url="https://justlegalsolutions.org/service-areas/lawton"
         title="Process Server Lawton, OK | Fort Sill & Comanche County"
         description="Licensed process server in Lawton, Oklahoma. Experienced with Fort Sill military service, Cameron University, and Comanche County District Court filings. Same-day service available."
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
       />
     </div>
   );

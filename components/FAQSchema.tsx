@@ -21,7 +21,7 @@ export default function FAQSchema() {
         "answerCount": 1,
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Process serving in Tulsa typically costs $35-$200 depending on urgency and complexity. Rates start at $35 for bulk orders and single attempts, with standard service from $60, rush service $100, and same-day service $150.",
+          "text": "Process serving in Tulsa typically costs $40-$295 depending on urgency and complexity. Rates start at $40 for single attempts, with standard service from $90, rush service $130, and same-day service $180.",
           "url": "https://justlegalsolutions.org/pricing"
         }
       },
@@ -51,7 +51,7 @@ export default function FAQSchema() {
         "answerCount": 1,
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes, we offer same-day process serving for $150 throughout Tulsa County. Rush service is available for $100 within 1-2 business days for urgent legal document delivery.",
+          "text": "Yes, we offer same-day process serving for $180 throughout Tulsa County. Rush service is available for $130 within 1-2 business days for urgent legal document delivery.",
           "url": "https://justlegalsolutions.org/pricing"
         }
       },

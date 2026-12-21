@@ -388,9 +388,9 @@ export default function JosephIannazziPage() {
                   <div className="flex items-center gap-1.5">
                     <Star className="w-4 h-4 text-yellow-500 fill-yellow-500" aria-hidden="true" />
                     <span>
-                      5.0 Google rating ·{' '}
+                      4.9 Google rating ·{' '}
                       <Link href="/reviews" className="text-blue-700 underline">
-                        156+ verified reviews
+                        170+ verified reviews
                       </Link>
                     </span>
                   </div>
@@ -470,7 +470,7 @@ export default function JosephIannazziPage() {
                 >
                   BBB profile (A- rating, not accredited)
                 </a>{' '}
-                and a 5.0-star Google Business Profile average.
+                and a 4.9-star Google Business Profile average.
               </p>
             </div>
           </div>
@@ -546,7 +546,7 @@ export default function JosephIannazziPage() {
               {
                 n: '01',
                 title: 'Founded Just Legal Solutions',
-                body: 'Built a disability-owned process serving and mobile notary firm from personal adversity — after a five-year workers&apos; compensation battle — into a 5.0-star-rated business serving all 77 Oklahoma counties with 156+ verified reviews across Google and internal client channels.',
+                body: 'Built a disability-owned process serving and mobile notary firm from personal adversity — after a five-year workers&apos; compensation battle — into a 4.9-star-rated business serving all 77 Oklahoma counties with 170+ verified reviews across Google and internal client channels.',
               },
               {
                 n: '02',
@@ -709,7 +709,7 @@ export default function JosephIannazziPage() {
               {
                 href: '/reviews',
                 title: 'Verified Reviews',
-                body: '5.0 Google rating plus 156+ verified reviews across Google and internal client channels.',
+                body: '4.9 Google rating plus 170+ verified reviews across Google and internal client channels.',
                 icon: Users,
               },
             ].map((card) => {

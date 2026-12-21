@@ -111,7 +111,7 @@ export default function ProcessServingForInsuranceCompanies() {
           pageDescription="Dedicated process serving for Oklahoma insurance companies — claims litigation, SIU support, subrogation, workers' comp service, and high-volume statewide coverage."
           pageUrl="https://justlegalsolutions.org/process-serving-for-insurance-companies"
           siteName="Just Legal Solutions"
-          reviewCount={156}
+          reviewCount={170}
           services={['Process Serving for Insurance Companies', 'Insurance Litigation Service', 'SIU Process Serving', 'Subrogation Service']}
           breadcrumbs={[
             { name: 'Home', url: '/' },

@@ -5,7 +5,7 @@ import UnifiedSchema from '@/components/UnifiedSchema';
 
 export const metadata: Metadata = {
     title: 'Eviction Notice Service Oklahoma | 5-Day, 15-Day & 30-Day Notices',
-    description: 'Professional eviction notice delivery in Oklahoma. 5-day, 15-day, and 30-day notice to quit served by licensed process servers. GPS-verified proof. Starting at $35. Same-day available.',
+    description: 'Professional eviction notice delivery in Oklahoma. 5-day, 15-day, and 30-day notice to quit served by licensed process servers. GPS-verified proof. Starting at $40. Same-day available.',
     keywords: ['eviction notice service oklahoma', 'serve eviction notice tulsa', '5 day notice to quit oklahoma', 'eviction process server', 'landlord eviction notice delivery'],
     authors: [{ name: 'Just Legal Solutions' }],
     creator: 'Just Legal Solutions',
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     other: {
         'ai-content-type': 'service-page',
         'ai-summary': 'Eviction notice delivery service across Oklahoma. Covers 5-day notice for nonpayment (41 O.S. § 131), 15-day notice for lease violations, and 30-day notice for month-to-month termination (41 O.S. § 111). GPS-verified, from $40.',
-        'ai-key-facts': 'Eviction notice service from $30, 5/15/30-day notices, 41 O.S. § 131-132, GPS-verified, same-day available, (539) 367-6832.',
+        'ai-key-facts': 'Eviction notice service from $40, 5/15/30-day notices, 41 O.S. § 131-132, GPS-verified, same-day available, (539) 367-6832.',
     },
 };
 
@@ -223,7 +223,7 @@ export default function EvictionNoticeServicePage() {
                     </div>
                 </div>
             </div>
-            <UnifiedSchema pageType="service" title="Eviction Notice Service Oklahoma" description="5-day, 15-day, and 30-day eviction notices served by licensed process servers. GPS-verified, from $35." url="https://justlegalsolutions.org/eviction-notice-service" image="https://justlegalsolutions.org/image-pack/images/image-040-eviction-notice-service-og.webp" keywords={['eviction notice service', 'serve eviction notice oklahoma', '5 day notice']} reviewCount={156} services={['5-Day Notice Service', '15-Day Notice Service', '30-Day Notice Service', '24-Hour Emergency Notice']} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Process Serving', url: '/process-serving' }, { name: 'Eviction Notice Service', url: '/eviction-notice-service' }]} faqItems={faqs} howToSteps={howToSteps} />
+            <UnifiedSchema pageType="service" title="Eviction Notice Service Oklahoma" description="5-day, 15-day, and 30-day eviction notices served by licensed process servers. GPS-verified, from $40." url="https://justlegalsolutions.org/eviction-notice-service" image="https://justlegalsolutions.org/image-pack/images/image-040-eviction-notice-service-og.webp" keywords={['eviction notice service', 'serve eviction notice oklahoma', '5 day notice']} reviewCount={170} services={['5-Day Notice Service', '15-Day Notice Service', '30-Day Notice Service', '24-Hour Emergency Notice']} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Process Serving', url: '/process-serving' }, { name: 'Eviction Notice Service', url: '/eviction-notice-service' }]} faqItems={faqs} howToSteps={howToSteps} />
         </>
     );
 }

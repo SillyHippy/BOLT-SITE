@@ -614,7 +614,7 @@ export default function BlogPost() {
             seriously. We are{' '}
             <strong>licensed and bonded under Oklahoma Title 12 O.S. 158.1</strong>,
             and we have served thousands of documents across all 77 Oklahoma
-            counties with a 4.9-star rating from 156+ client reviews. When you
+            counties with a 4.9-star rating from 170+ client reviews. When you
             work with our team, you can trust that every service attempt is
             conducted with professionalism, accuracy, and full legal
             compliance.
@@ -706,7 +706,7 @@ export default function BlogPost() {
             GPS-verified process serving throughout all 77 Oklahoma counties.
             Our licensed and bonded team offers same-day, rush, and after-hours
             service options with transparent pricing. With over 50 years of
-            combined experience and a 4.9-star rating from 156+ reviews, we are
+            combined experience and a 4.9-star rating from 170+ reviews, we are
             the trusted choice for process serving in Oklahoma.
           </p>
           <p className="mb-4">

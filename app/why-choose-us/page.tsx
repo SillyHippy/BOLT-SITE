@@ -23,8 +23,8 @@ export const metadata = {
   },
   other: {
     'ai-content-type': 'comparison',
-    'ai-summary': 'Why choose Just Legal Solutions as your Oklahoma process server? Licensed, bonded, and insured with 50+ years combined experience. Faster than sheriff service with GPS tracking, same-day availability, and 24/7 emergency service across all 77 Oklahoma counties. Technology-driven with real-time updates. Transparent pricing starting at $35 per serve.',
-    'ai-key-facts': 'Licensed bonded insured Oklahoma process server, 50+ years combined experience, faster than sheriff service, GPS tracking, 24/7 emergency available, serves all 77 counties, service starts at $35 (single-attempt) and $60 (standard), full pricing https://justlegalsolutions.org/pricing, (539) 367-6832',
+    'ai-summary': 'Why choose Just Legal Solutions as your Oklahoma process server? Licensed, bonded, and insured with 50+ years combined experience. Faster than sheriff service with GPS tracking, same-day availability, and 24/7 emergency service across all 77 Oklahoma counties. Technology-driven with real-time updates. Transparent pricing starting at $40 per serve.',
+    'ai-key-facts': 'Licensed bonded insured Oklahoma process server, 50+ years combined experience, faster than sheriff service, GPS tracking, 24/7 emergency available, serves all 77 counties, service starts at $40 (single-attempt) and $90 (standard), full pricing https://justlegalsolutions.org/pricing, (539) 367-6832',
   },
 };
 
@@ -65,7 +65,7 @@ const promises = [
   'Every serve handled with care, urgency, and legal precision',
   'AI-enhanced route optimization for faster delivery',
   'Real-time status updates and proof of service',
-  'Transparent pricing with no hidden fees',
+  'Transparent pricing with distance charges quoted upfront',
   'Multiple attempts until successful service',
 ];
 
@@ -79,7 +79,7 @@ const clientTypes = [
 const faqs = [
   {
     question: 'What makes Just Legal Solutions different from other Oklahoma process servers?',
-    answer: 'We combine 50+ years of combined experience with advanced technology including GPS tracking, real-time updates, and AI-enhanced route optimization. We offer 24/7 availability, transparent pricing with no hidden fees, and serve all 77 Oklahoma counties with a 98% first-attempt success rate.'
+    answer: 'We combine 50+ years of combined experience with advanced technology including GPS tracking, real-time updates, and AI-enhanced route optimization. We offer 24/7 availability, transparent pricing with distance charges quoted upfront, and serve all 77 Oklahoma counties with a 98% first-attempt success rate.'
   },
   {
     question: 'Are you licensed and insured in Oklahoma?',
@@ -91,7 +91,7 @@ const faqs = [
   },
   {
     question: 'Do you serve all areas of Oklahoma?',
-    answer: 'Yes, we provide statewide coverage across all 77 Oklahoma counties. Whether you need service in downtown Tulsa, rural areas, or anywhere in between, we have you covered with no surprise mileage fees.'
+    answer: 'Yes, we provide statewide coverage across all 77 Oklahoma counties. Whether you need service in downtown Tulsa, rural areas, or anywhere in between, we have you covered, with distance charges quoted upfront for distant counties.'
   },
   {
     question: 'Why should I choose you over the sheriff for process serving?',
@@ -138,7 +138,7 @@ export default function WhyChooseUs() {
                 aggregateRating: {
                   '@type': 'AggregateRating',
                   ratingValue: '4.9',
-                  reviewCount: '156',
+                  reviewCount: '170',
                   bestRating: '5'
                 }
               },

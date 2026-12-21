@@ -110,7 +110,7 @@ export default function RushVsStandardVsSameDayService() {
           pageDescription="Compare process serving tiers"
           pageUrl="https://justlegalsolutions.org/rush-vs-standard-vs-same-day-service"
           siteName="Just Legal Solutions"
-          reviewCount={156}
+          reviewCount={170}
           services={['Standard Process Serving', 'Rush Process Serving', 'Same-Day Process Serving']}
           breadcrumbs={[
             { name: 'Home', url: '/' },

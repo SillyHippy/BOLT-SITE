@@ -257,7 +257,7 @@ export default function BlogPost() {
             Mobile notary pricing in Oklahoma includes two components: the notarization fee and the travel fee. The notarization fee is capped by state law at $5 per notarial act for traditional notarizations. The travel fee is not regulated by statute and varies based on distance from the notary's location, time of day (after-hours and weekend rates may be higher), urgency (same-day or emergency service), number of documents and signers, and the complexity of the situation (hospital, hospice, etc.).
           </p>
           <p className="mb-4">
-            At Just Legal Solutions, we provide transparent, upfront quotes with no hidden fees. We believe homebound individuals and families in crisis deserve honest pricing and compassionate service. Call us at (539) 367-6832 for a quote specific to your situation and location.
+            At Just Legal Solutions, we provide transparent, upfront quotes with all charges disclosed upfront. We believe homebound individuals and families in crisis deserve honest pricing and compassionate service. Call us at (539) 367-6832 for a quote specific to your situation and location.
           </p>
         </section>
 

@@ -275,7 +275,7 @@ export default function StephensCountyCountyPage() {
         title="Process Server Stephens County, OK | Duncan"
         description="Licensed process server in Stephens County, Oklahoma. Serving Duncan, Marlow, and all surrounding communities."
         faqItems={pageFAQs.slice(0, 6)}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Counties', item: 'https://justlegalsolutions.org/counties' },

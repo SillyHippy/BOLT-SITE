@@ -274,7 +274,7 @@ export default function CimarronCountyCountyPage() {
         title="Process Server Cimarron County, OK | Boise City"
         description="Licensed process server in Cimarron County, Oklahoma. Serving Boise City, Keyes, and all surrounding communities."
         faqItems={pageFAQs.slice(0, 6)}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Counties', item: 'https://justlegalsolutions.org/counties' },

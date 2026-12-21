@@ -16,8 +16,8 @@ const processServingFreshness = getPageFreshness('/process-serving')!;
 const ReviewWidget = dynamic(() => import('@/components/ui/review-widget'));
 
 export const metadata: Metadata = {
-    title: 'Process Serving Oklahoma | Licensed Servers, Starts at $35',
-    description: 'Oklahoma process serving: starts at $40 single-attempt, $90 standard, $130 rush, $180 same-day, $265 after-hours. Personal, substitute, and publication service. Licensed under 12 O.S. § 158.1. All 77 counties. See full pricing online.',
+    title: 'Process Serving Oklahoma | Licensed Servers, Starts at $40',
+    description: 'Oklahoma process serving: starts at $40 single-attempt, $90 standard, $130 rush, $180 same-day, $295 after-hours. Personal, substitute, and publication service. Licensed under 12 O.S. § 158.1. All 77 counties. See full pricing online.',
     keywords: ['process serving oklahoma', 'process server services', 'serve legal papers oklahoma', 'personal service of process', 'substitute service oklahoma', 'service by publication', 'licensed process server', 'professional process serving', 'process server vs sheriff oklahoma', 'evasive defendant service', 'skip tracing oklahoma', 'GPS process serving'],
     authors: [{ name: 'Just Legal Solutions' }],
     creator: 'Just Legal Solutions',
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
     },
     other: {
         'ai-content-type': 'service-page',
-        'ai-summary': 'Just Legal Solutions provides professional process serving across all 77 Oklahoma counties under 12 O.S. § 2004. Personal delivery where required; residential substituted service under § 2004(C)(1) where permitted (not for subpoenas or entity/government service). Pricing from $35 single-attempt to $265 after-hours rush. Licensed under 12 O.S. § 158.1 with $5,000 surety bonds.',
+        'ai-summary': 'Just Legal Solutions provides professional process serving across all 77 Oklahoma counties under 12 O.S. § 2004. Personal delivery where required; residential substituted service under § 2004(C)(1) where permitted (not for subpoenas or entity/government service). Pricing from $40 single-attempt to $295 after-hours rush. Licensed under 12 O.S. § 158.1 with $5,000 surety bonds.',
         'ai-key-facts': '$40-$295 tiered pricing; § 2004(C)(1) residential sub-service where permitted; subpoenas and entity/government require personal delivery; licensed § 158.1; GPS-verified; all 77 counties; https://justlegalsolutions.org/pricing; (539) 367-6832',
         ...buildFreshnessMetadata({
             datePublished: processServingFreshness.datePublished,
@@ -77,7 +77,7 @@ const serviceFaqs = [
     },
     {
         question: "How much does process serving cost in Oklahoma?",
-        answer: "Process serving costs in Oklahoma vary by speed and complexity. Just Legal Solutions charges: Single attempts starting at $30, Standard service at $90 (5-7 business days, up to 3 attempts), Rush service at $130, Same-day rush service at $180 (4-8 hours), and 2-hour emergency service at $295. Mileage is included within Tulsa County; additional travel fees may apply for addresses outside the county. Skip tracing is available starting at $50 if the defendant's address is unknown."
+        answer: "Process serving costs in Oklahoma vary by speed and complexity. Just Legal Solutions charges: Single attempts starting at $40, Standard service at $90 (5-7 business days, up to 3 attempts), Rush service at $130, Same-day rush service at $180 (4-8 hours), and 2-hour emergency service at $295. Mileage is included within Tulsa County; additional travel fees may apply for addresses outside the county. Skip tracing is available starting at $50 if the defendant's address is unknown."
     },
     {
         question: "Do I need a licensed process server in Oklahoma?",
@@ -162,7 +162,7 @@ export default function ProcessServingPage() {
                             <strong>A process server is a licensed individual authorized under Oklahoma law (12 O.S. § 158.1) to deliver legal documents — such as summons, subpoenas, and eviction notices — to parties in a lawsuit, ensuring constitutional due process is satisfied.</strong>
                         </p>
                         <p className="text-lg text-gray-800 leading-relaxed mb-6">
-                            Just Legal Solutions provides licensed, bonded process serving across all 77 Oklahoma counties. Whether you need personal service, substitute service, or assistance with service by publication, our team delivers court-ready results starting at <strong>$35 for a single attempt</strong> and <strong>$60 for standard service</strong>. Every service attempt is GPS-verified with timestamped proof. Available 24/7 with same-day and 2-hour emergency options. Call <a href="tel:5393676832" className="text-blue-700 font-bold hover:underline">(539) 367-6832</a> to get started.
+                            Just Legal Solutions provides licensed, bonded process serving across all 77 Oklahoma counties. Whether you need personal service, substitute service, or assistance with service by publication, our team delivers court-ready results starting at <strong>$40 for a single attempt</strong> and <strong>$90 for standard service</strong>. Every service attempt is GPS-verified with timestamped proof. Available 24/7 with same-day and 2-hour emergency options. Call <a href="tel:5393676832" className="text-blue-700 font-bold hover:underline">(539) 367-6832</a> to get started.
                         </p>
                         {/* Quick-Action Buttons */}
                         <div className="flex flex-col sm:flex-row gap-3">
@@ -439,7 +439,7 @@ export default function ProcessServingPage() {
                                 <p className="text-gray-700 mb-3">Filing your own case? We make it easy. Whether it&apos;s a divorce, small claims suit, or protective order, we guide you through exactly what documents to bring and handle the service so you can focus on your case.</p>
                                 <ul className="text-sm text-gray-600 space-y-1">
                                     <li>&#x2713; Simple process — call, drop off papers, we serve</li>
-                                    <li>&#x2713; Clear pricing with no hidden fees</li>
+                                    <li>&#x2713; Clear pricing with all costs quoted upfront</li>
                                     <li>&#x2713; Court-ready affidavit provided</li>
                                     <li>&#x2713; <Link href="/contact" className="text-blue-600 hover:underline">Request service now →</Link></li>
                                 </ul>
@@ -518,14 +518,14 @@ export default function ProcessServingPage() {
                             </div>
                         </div>
                         <p className="text-sm text-gray-500 text-center">
-                            <Link href="/pricing" className="text-blue-600 hover:underline font-medium">View complete pricing details →</Link> &bull; All prices are starting rates &bull; Same-day and emergency dispatch depend on location and server availability &bull; No mileage fees within Tulsa County
+                            <Link href="/pricing" className="text-blue-600 hover:underline font-medium">View complete pricing details →</Link> &bull; All prices are starting rates &bull; Same-day and emergency dispatch depend on location and server availability &bull; Distance charges for distant counties quoted upfront
                         </p>
                     </section>
 
                     {/* Mid-Page CTA */}
                     <section className="mb-12 bg-gradient-to-r from-blue-600 to-blue-800 p-8 rounded-xl text-white text-center shadow-xl">
                         <h2 className="text-2xl md:text-3xl font-bold mb-3">Get a Quote in 15 Minutes</h2>
-                        <p className="text-blue-100 mb-6 max-w-2xl mx-auto">Tell us who needs to be served, the document type, and your deadline. We&apos;ll provide a guaranteed quote — no surprises, no hidden fees.</p>
+                        <p className="text-blue-100 mb-6 max-w-2xl mx-auto">Tell us who needs to be served, the document type, and your deadline. We&apos;ll provide a guaranteed quote — no surprises, all costs quoted upfront.</p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center">
                             <a href="tel:5393676832" className="bg-white text-blue-700 font-bold py-3 px-8 rounded-lg text-lg transition-colors hover:bg-blue-50 shadow-md">
                                 📞 Call (539) 367-6832
@@ -863,14 +863,14 @@ export default function ProcessServingPage() {
             </div>
             <UnifiedSchema
                 pageType="service"
-                title="Process Serving Services Oklahoma | Licensed Servers, Starts at $35"
-                description="Professional process serving throughout Oklahoma. Personal service, substitute service, and service by publication. Starts at $35 for single attempt, $60 for standard service. Licensed, bonded, 24/7."
+                title="Process Serving Services Oklahoma | Licensed Servers, Starts at $40"
+                description="Professional process serving throughout Oklahoma. Personal service, substitute service, and service by publication. Starts at $40 for single attempt, $90 for standard service. Licensed, bonded, 24/7."
                 url="https://justlegalsolutions.org/process-serving"
                 datePublished={processServingFreshness.datePublished}
                 dateModified={processServingFreshness.dateModified}
                 image="https://justlegalsolutions.org/image-pack/images/image-010-process-serving-og.webp"
                 keywords={['process serving', 'process server oklahoma', 'serve legal papers', 'personal service', 'substitute service', 'process server vs sheriff', 'evasive defendant service']}
-                reviewCount={156}
+                reviewCount={170}
                 services={[
                     'Personal Service of Process',
                     'Substitute Service',

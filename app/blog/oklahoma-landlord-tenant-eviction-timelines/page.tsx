@@ -86,7 +86,7 @@ export default function OklahomaLandlordTenantEvictionTimelines() {
         pageDescription="Complete guide to Oklahoma eviction timelines and notice requirements. Learn notice periods, FED procedures, court timelines, and common landlord mistakes."
         pageUrl="https://justlegalsolutions.org/blog/oklahoma-landlord-tenant-eviction-timelines"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Same-Day Service']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

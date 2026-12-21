@@ -5,7 +5,7 @@ import UnifiedSchema from '@/components/UnifiedSchema';
 
 export const metadata: Metadata = {
     title: 'Skip Tracing Services Oklahoma | Locate Hard-to-Find People',
-    description: 'Professional skip tracing in Oklahoma to locate defendants, witnesses, and missing persons. Database searches, social media investigation, field work. 95%+ success rate starting at $50.',
+    description: 'Professional skip tracing in Oklahoma to locate defendants, witnesses, and missing persons. Database searches, social media investigation, field work. Starting at $50.',
     keywords: ['skip tracing oklahoma', 'locate defendant', 'find person for process serving', 'skip trace service tulsa', 'people search legal'],
     authors: [{ name: 'Just Legal Solutions' }],
     creator: 'Just Legal Solutions',
@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     robots: 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1',
     openGraph: {
         title: 'Skip Tracing Services | Locate People for Legal Proceedings in Oklahoma',
-        description: 'Locate hard-to-find defendants and witnesses. Database searches, social media investigation, field surveillance. 95%+ success rate.',
+        description: 'Locate hard-to-find defendants and witnesses. Database searches, social media investigation, field surveillance.',
         type: 'website', locale: 'en_US', url: 'https://justlegalsolutions.org/skip-tracing', siteName: 'Just Legal Solutions',
         images: [{
             url: 'https://justlegalsolutions.org/image-pack/images/image-018-skip-tracing-og.webp',
@@ -31,8 +31,8 @@ export const metadata: Metadata = {
     alternates: { canonical: 'https://justlegalsolutions.org/skip-tracing' },
     other: {
         'ai-content-type': 'service-page',
-        'ai-summary': 'Professional skip tracing to locate defendants and witnesses for legal proceedings in Oklahoma. Database, social media, and field investigation. Starting at $50. 95%+ success rate.',
-        'ai-key-facts': 'Skip tracing from $50, 95%+ success rate, database + social media + field work, licensed Oklahoma servers, (539) 367-6832.',
+        'ai-summary': 'Professional skip tracing to locate defendants and witnesses for legal proceedings in Oklahoma. Database, social media, and field investigation. Starting at $50.',
+        'ai-key-facts': 'Skip tracing from $50, database + social media + field work, licensed Oklahoma servers, (539) 367-6832.',
     },
 };
 
@@ -102,7 +102,7 @@ export default function SkipTracingPage() {
                     <div className="bg-purple-50 border-l-4 border-purple-600 p-6 rounded-r-lg mb-10">
                         <h1 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">Skip Tracing Services in Oklahoma</h1>
                         <p className="text-lg text-gray-800 leading-relaxed">
-                            <strong>Can&apos;t find the person you need to serve?</strong> Just Legal Solutions provides professional skip tracing to locate defendants, witnesses, and other individuals. We use database searches, public records analysis, social media investigation, and field work. <strong>95%+ success rate</strong> starting at <strong>$50</strong>. Call <a href="tel:5393676832" className="text-purple-700 font-bold hover:underline">(539) 367-6832</a>.
+                            <strong>Can&apos;t find the person you need to serve?</strong> Just Legal Solutions provides professional skip tracing to locate defendants, witnesses, and other individuals. We use database searches, public records analysis, social media investigation, and field work, starting at <strong>$50</strong>. Call <a href="tel:5393676832" className="text-purple-700 font-bold hover:underline">(539) 367-6832</a>.
                         </p>
                     </div>
 
@@ -186,7 +186,7 @@ export default function SkipTracingPage() {
 
                     <section className="mb-12 bg-gradient-to-r from-purple-50 to-blue-50 border-2 border-purple-200 p-8 rounded-lg text-center">
                         <h2 className="text-3xl font-bold text-gray-900 mb-4">Need to Locate Someone?</h2>
-                        <p className="text-lg text-gray-700 mb-6">95%+ success rate. Get started with a basic search for just $50.</p>
+                        <p className="text-lg text-gray-700 mb-6">Get started with a basic search for just $50.</p>
                         <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-4">
                             <a href="tel:5393676832" className="bg-purple-600 hover:bg-purple-700 text-white font-bold py-4 px-8 rounded-lg text-xl transition-colors shadow-lg">&#x1F4DE; Call (539) 367-6832</a>
                             <Link href="/contact" className="bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-8 rounded-lg text-xl transition-colors">&#x1F4DD; Request Skip Trace</Link>
@@ -199,7 +199,7 @@ export default function SkipTracingPage() {
                     </div>
                 </div>
             </div>
-            <UnifiedSchema pageType="service" title="Skip Tracing Services Oklahoma" description="Professional skip tracing to locate defendants and witnesses. 95%+ success rate from $50." url="https://justlegalsolutions.org/skip-tracing" image="https://justlegalsolutions.org/image-pack/images/image-018-skip-tracing-og.webp" keywords={['skip tracing oklahoma', 'locate defendant', 'find person']} reviewCount={156} services={['Skip Tracing', 'Database Search', 'Social Media Investigation', 'Field Verification']} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Process Serving', url: '/process-serving' }, { name: 'Skip Tracing', url: '/skip-tracing' }]} faqItems={faqs} howToSteps={howToSteps} />
+            <UnifiedSchema pageType="service" title="Skip Tracing Services Oklahoma" description="Professional skip tracing to locate defendants and witnesses. From $50." url="https://justlegalsolutions.org/skip-tracing" image="https://justlegalsolutions.org/image-pack/images/image-018-skip-tracing-og.webp" keywords={['skip tracing oklahoma', 'locate defendant', 'find person']} reviewCount={170} services={['Skip Tracing', 'Database Search', 'Social Media Investigation', 'Field Verification']} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Process Serving', url: '/process-serving' }, { name: 'Skip Tracing', url: '/skip-tracing' }]} faqItems={faqs} howToSteps={howToSteps} />
         </>
     );
 }

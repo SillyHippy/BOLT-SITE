@@ -57,7 +57,7 @@ const faqs: { question: string; answer: string }[] = [
   },
   {
     question: "How much does it cost to hire a process server in Oklahoma?",
-    answer: "Professional process serving in Oklahoma starts at approximately $60 for standard service in metropolitan areas like Tulsa and Oklahoma City. Rural areas may cost $100–$125 due to travel time. Rush service, same-day service, and difficult cases with evasive defendants cost more. Sheriff service typically runs $50–$75 per defendant."
+    answer: "Professional process serving in Oklahoma starts at approximately $90 for standard service in metropolitan areas like Tulsa and Oklahoma City. Rural areas may cost $100–$125 due to travel time. Rush service, same-day service, and difficult cases with evasive defendants cost more. Sheriff service typically runs $50–$75 per defendant."
   },
   {
     question: "What if I can't afford a process server?",
@@ -86,7 +86,7 @@ export default function DiyVsProfessionalServiceOklahoma() {
         pageDescription="Can you serve papers yourself in Oklahoma? Learn when DIY service is allowed, who qualifies, risks of improper service, and why professionals matter."
         pageUrl="https://justlegalsolutions.org/blog/diy-vs-professional-service-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Same-Day Service']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

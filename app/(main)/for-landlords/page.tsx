@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     'ai-summary':
       'Just Legal Solutions serves eviction notices and landlord-tenant court documents across Oklahoma. Licensed process servers under 12 O.S. § 158.1. Proper notice service for 5-day, 10-day, and 30-day evictions with GPS-verified affidavits. Same-day and weekend service available.',
     'ai-key-facts':
-      'Landlord eviction notice service, 5/10/30-day notices, licensed bonded servers, GPS proof, all 77 counties, starts at $35 single-attempt, (539) 367-6832',
+      'Landlord eviction notice service, 5/10/30-day notices, licensed bonded servers, GPS proof, all 77 counties, starts at $40 single-attempt, (539) 367-6832',
     ...buildFreshnessMetadata({
       datePublished: freshness.datePublished,
       dateModified: freshness.dateModified,
@@ -138,7 +138,7 @@ export default function ForLandlordsPage() {
             How much does it cost to serve an eviction notice in Oklahoma?
           </h2>
           <p className="text-lg text-gray-800">
-            <strong>Eviction notice service in Oklahoma typically starts at $35 for a single-attempt posting and $60 for standard service (up to three attempts).</strong> Same-day service starts at $150 when you are up against a filing deadline. Licensed servers provide GPS-verified affidavits — critical if a tenant claims they were never notified.{' '}
+            <strong>Eviction notice service in Oklahoma typically starts at $40 for a single-attempt posting and $90 for standard service (up to three attempts).</strong> Same-day service starts at $180 when you are up against a filing deadline. Licensed servers provide GPS-verified affidavits — critical if a tenant claims they were never notified.{' '}
             <Link href="/pricing" className="text-amber-800 font-semibold underline">
               View full pricing →
             </Link>

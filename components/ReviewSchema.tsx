@@ -13,7 +13,7 @@ interface ReviewSchemaProps {
 export default function ReviewSchema({
   businessName = "Just Legal Solutions",
   averageRating = 4.9,
-  reviewCount = 156,
+  reviewCount = 170,
   bestRating = 5,
   worstRating = 1,
   phone = "(539) 367-6832",
@@ -448,7 +448,7 @@ export default function ReviewSchema({
         "itemReviewed": {
           "@type": "Service",
           "name": "Statewide Process Serving",
-          "description": "Oklahoma statewide flat-rate process serving"
+          "description": "Oklahoma statewide process serving"
         },
         "author": {
           "@type": "Person",
@@ -492,7 +492,7 @@ export default function ReviewSchema({
         "description": "Call for immediate process serving assistance - Available 24/7 for emergencies"
       },
       "telephone": phone,
-      "priceRange": "$60-$265",
+      "priceRange": "$40-$295",
       "currenciesAccepted": "USD",
       "paymentAccepted": ["Cash", "Credit Card", "Check", "Venmo", "CashApp"]
     } : {})

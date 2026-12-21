@@ -86,7 +86,7 @@ const faqSchema = {
       "name": "What is a civil process server?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A civil process server is a licensed professional who delivers legal documents—such as lawsuits, subpoenas, divorce papers, and eviction notices—in civil (non-criminal) cases. In Oklahoma, civil process servers must be at least 18 years old, appointed by the county court clerk, and carry a $5,000 surety bond. They ensure defendants receive proper legal notice as required by the U.S. Constitution and Oklahoma Title 12. Just Legal Solutions provides civil process service starting at $35 per serve across all 77 Oklahoma counties."
+        "text": "A civil process server is a licensed professional who delivers legal documents—such as lawsuits, subpoenas, divorce papers, and eviction notices—in civil (non-criminal) cases. In Oklahoma, civil process servers must be at least 18 years old, appointed by the county court clerk, and carry a $5,000 surety bond. They ensure defendants receive proper legal notice as required by the U.S. Constitution and Oklahoma Title 12. Just Legal Solutions provides civil process service starting at $40 per serve across all 77 Oklahoma counties."
       }
     },
     {
@@ -414,7 +414,7 @@ const localBusinessSchema = {
   "aggregateRating": {
     "@type": "AggregateRating",
     "ratingValue": "4.9",
-    "reviewCount": "156",
+    "reviewCount": "170",
     "bestRating": "5",
     "worstRating": "1"
   },
@@ -733,7 +733,7 @@ export default function WhatIsAProcessServerPage() {
               A <strong>civil process server</strong> is a licensed professional who personally delivers legal documents—such as lawsuits, subpoenas, divorce papers, eviction notices, and restraining orders—in civil (non-criminal) court cases. Under the U.S. Constitution&apos;s 5th and 14th Amendments, every person named in a civil action has the right to <em>notice</em> before a court can rule against them. The civil process server fulfills that requirement.
             </p>
             <p className="text-lg text-gray-800 leading-relaxed mb-3">
-              In Oklahoma, civil process servers must be at least 18 years old, appointed by the district court clerk in each county they serve, and bonded for $5,000 under Title 12 § 158.1. Just Legal Solutions provides licensed civil process service <strong>starting at $35 per serve</strong>, with 24/7 emergency availability across all 77 Oklahoma counties. Call <a href="tel:5393676832" className="text-green-700 font-bold hover:underline">(539) 367-6832</a> for same-day service.
+              In Oklahoma, civil process servers must be at least 18 years old, appointed by the district court clerk in each county they serve, and bonded for $5,000 under Title 12 § 158.1. Just Legal Solutions provides licensed civil process service <strong>starting at $40 per serve</strong>, with 24/7 emergency availability across all 77 Oklahoma counties. Call <a href="tel:5393676832" className="text-green-700 font-bold hover:underline">(539) 367-6832</a> for same-day service.
             </p>
           </div>
 
@@ -2633,7 +2633,7 @@ export default function WhatIsAProcessServerPage() {
                   <div className="space-y-4">
                     <div className="flex items-center justify-between p-3 bg-white rounded border">
                       <span className="font-medium">Same-Day Service</span>
-                      <span className="bg-red-500 text-white px-3 py-1 rounded-full text-sm">$180-$200</span>
+                      <span className="bg-red-500 text-white px-3 py-1 rounded-full text-sm">Starting at $180</span>
                     </div>
                     <div className="flex items-center justify-between p-3 bg-white rounded border">
                       <span className="font-medium">2-4 Hour Emergency</span>

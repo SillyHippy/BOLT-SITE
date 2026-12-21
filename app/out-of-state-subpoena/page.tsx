@@ -38,7 +38,7 @@ const pageFAQs: { question: string; answer: string }[] = [
   { question: 'What is the UIDDA?', answer: 'The Uniform Interstate Depositions and Discovery Act (UIDDA) provides a standardized, simple process for issuing discovery subpoenas in foreign jurisdictions. Oklahoma adopted the UIDDA under 12 O.S. § 3253.' },
   { question: 'How do I domesticate an out-of-state subpoena in Oklahoma?', answer: 'Under the UIDDA, you can simply forward a foreign subpoena to an Oklahoma court clerk in the county where discovery is sought. The clerk will then issue a matching Oklahoma subpoena for service. Alternatively, an Oklahoma-licensed attorney can issue the subpoena directly.' },
   { question: 'Can Just Legal Solutions domesticate my subpoena for me?', answer: 'Yes! We offer full court filing services to domesticate your foreign subpoena at the local Oklahoma courthouse before executing service. This saves your firm significant time and prevents out-of-state travel.' },
-  { question: 'How much does it cost to serve an out-of-state subpoena?', answer: 'Standard service starts at $60, plus any applicable court filing fees required to domesticate the document. Rush and same-day services are available for urgent discovery deadlines.' },
+  { question: 'How much does it cost to serve an out-of-state subpoena?', answer: 'Standard service starts at $90, plus any applicable court filing fees required to domesticate the document. Rush and same-day services are available for urgent discovery deadlines.' },
   { question: 'Do you offer skip tracing if the witness has moved?', answer: 'Yes. If your key witness or defendant has moved within or out of Oklahoma, our expert skip tracers can locate them utilizing proprietary legal databases.' },
   { question: 'How long does out-of-state subpoena domestication usually take in Oklahoma?', answer: 'Most straightforward UIDDA domestications can be filed with the county clerk quickly once your foreign subpoena packet is complete. Timing depends on county clerk processing, but we prioritize same-day filing whenever possible and can typically move to service immediately after the Oklahoma subpoena is issued.' },
   { question: 'Do I need to hire an Oklahoma attorney for every UIDDA subpoena?', answer: 'Not always. Under UIDDA, many foreign subpoenas can be domesticated through clerk issuance without full local counsel engagement. For contested discovery disputes or motions to quash, you may still need Oklahoma counsel. We can coordinate with your litigation team and local counsel when required.' },
@@ -247,7 +247,7 @@ export default function OutOfStateSubpoenaPage() {
                 </div>
                 <div>
                   <h3 className="font-bold text-lg text-white mb-2">No Hidden Fees</h3>
-                  <p className="text-slate-300 text-sm">Transparent, flat-rate pricing for process serving. Court filing fees for domestication are passed through honestly via receipt.</p>
+                  <p className="text-slate-300 text-sm">Transparent, upfront pricing for process serving. Court filing fees for domestication are passed through honestly via receipt.</p>
                 </div>
               </div>
             </div>
@@ -352,7 +352,7 @@ export default function OutOfStateSubpoenaPage() {
         title="Out-of-State Subpoena Service in Oklahoma | UIDDA Process Server"
         description="Domesticate and serve out-of-state subpoenas in Oklahoma. Expert process servers familiar with the Uniform Interstate Depositions and Discovery Act (UIDDA)."
         faqItems={pageFAQs}
-        aggregateRating={{ ratingValue: 4.9, reviewCount: 156 }}
+        aggregateRating={{ ratingValue: 4.9, reviewCount: 170 }}
         breadcrumbItems={[
           { name: 'Home', item: 'https://justlegalsolutions.org' },
           { name: 'Services', item: 'https://justlegalsolutions.org/services' },

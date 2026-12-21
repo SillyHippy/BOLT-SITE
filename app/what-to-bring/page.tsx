@@ -42,7 +42,7 @@ export default function WhatToBringPage() {
         pageDescription="Complete checklist of what to bring for a successful notary appointment. Valid ID requirements, document prep, and special situation guides."
         pageUrl="https://justlegalsolutions.org/what-to-bring"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Mobile Notary', 'Notary Services', 'Document Notarization']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

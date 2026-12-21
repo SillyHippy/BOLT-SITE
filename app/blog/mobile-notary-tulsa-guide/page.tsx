@@ -86,7 +86,7 @@ export default function MobileNotaryTulsaGuide() {
         pageDescription="Mobile notary Tulsa 2026 guide: hospital, jail, nursing home, business, and after-hours visits. Pricing starts at $25 per act + travel."
         pageUrl="https://justlegalsolutions.org/blog/mobile-notary-tulsa-guide"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Mobile Notary', 'Remote Online Notarization', 'Hospital Notary']}
         breadcrumbs={[
           { name: 'Home', url: '/' },
@@ -251,7 +251,7 @@ export default function MobileNotaryTulsaGuide() {
             <h2>How Scheduling Works</h2>
             <ol>
               <li><strong>Call or text</strong> (539) 367-6832 with the document type, location, signer count, and preferred window.</li>
-              <li><strong>We confirm availability</strong> and send a written quote — flat rate for the act plus disclosed travel.</li>
+              <li><strong>We confirm availability</strong> and send a written quote — the act fee plus disclosed travel.</li>
               <li><strong>You receive a calendar confirmation</strong> with arrival window.</li>
               <li><strong>Notary arrives</strong>, verifies ID, performs the notarization, and provides receipts.</li>
               <li><strong>You leave</strong> with documents ready to file, record, or submit.</li>

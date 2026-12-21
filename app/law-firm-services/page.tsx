@@ -4,11 +4,11 @@ import Link from 'next/link';
 
 export const metadata: Metadata = {
   title: 'Law Firm Process Serving | Volume Discounts',
-  description: 'Oklahoma law firm process serving with flat-rate pricing, volume discounts, priority scheduling, and court-ready affidavits. Call (539) 367-6832.',
+  description: 'Oklahoma law firm process serving with transparent, upfront pricing, volume discounts, priority scheduling, and court-ready affidavits. Call (539) 367-6832.',
   keywords: 'law firm process server Oklahoma, Tulsa law firm process serving, attorney process serving, litigation support for law firms, outsourced process serving for law firms, volume discount process serving, corporate legal services Oklahoma',
   openGraph: {
     title: 'Law Firm Process Serving Partnership',
-    description: 'Exclusive process serving services for Oklahoma law firms with flat-rate pricing, priority scheduling, and volume discounts.',
+    description: 'Exclusive process serving services for Oklahoma law firms with transparent, upfront pricing, priority scheduling, and volume discounts.',
     url: 'https://justlegalsolutions.org/law-firm-services',
     type: 'website',
     images: [{ url: 'https://justlegalsolutions.org/image-pack/images/image-048-law-firm-services-hero.webp', width: 1200, height: 630, alt: 'Just Legal Solutions - Professional Process Serving in Oklahoma' }],
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Law Firm Process Serving | Volume Discounts',
-    description: 'Oklahoma law firm process serving with flat-rate pricing, volume discounts, priority scheduling, and court-ready affidavits. Call (539) 367-6832.',
+    description: 'Oklahoma law firm process serving with transparent, upfront pricing, volume discounts, priority scheduling, and court-ready affidavits. Call (539) 367-6832.',
     images: ['https://justlegalsolutions.org/image-pack/images/image-002-home-og.webp'],
   },
   alternates: {
@@ -28,8 +28,8 @@ export default function LawFirmServicesPage() {
   const lawFirmBenefits = [
     {
       icon: '💰',
-      title: 'Flat-Rate Pricing',
-      description: 'No surprise mileage fees. Service available anywhere in all 77 Oklahoma counties.',
+      title: 'Transparent Pricing',
+      description: 'Distance charges are quoted upfront. Service available anywhere in all 77 Oklahoma counties.',
       highlight: 'Volume discounts for high-frequency firms'
     },
     {
@@ -132,7 +132,7 @@ export default function LawFirmServicesPage() {
       {
         "@type": "ProfessionalService",
         "name": "Just Legal Solutions - Law Firm Services",
-        "description": "Dedicated process serving partnership for Oklahoma law firms with flat-rate pricing, priority scheduling, and volume discounts.",
+        "description": "Dedicated process serving partnership for Oklahoma law firms with transparent, upfront pricing, priority scheduling, and volume discounts.",
         "url": "https://justlegalsolutions.org/law-firm-services",
         "image": "https://justlegalsolutions.org/images/jls-logo.webp",
         "telephone": "+15393676832",
@@ -153,7 +153,7 @@ export default function LawFirmServicesPage() {
         "aggregateRating": {
           "@type": "AggregateRating",
           "ratingValue": "4.9",
-          "reviewCount": "156",
+          "reviewCount": "170",
           "bestRating": "5"
         },
         "hasOfferCatalog": {
@@ -216,7 +216,7 @@ export default function LawFirmServicesPage() {
               Process Serving Built for{' '}<span className="text-yellow-400">Oklahoma Law Firms</span>
             </h1>
             <p className="text-xl md:text-2xl text-blue-100 mb-8 max-w-3xl mx-auto">
-              Flat-rate process serving for Oklahoma law firms with priority scheduling and volume discounts. 
+              Transparent, upfront process serving for Oklahoma law firms with priority scheduling and volume discounts. 
               One call to (539) 367-6832 for all your statewide process serving needs.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -228,7 +228,7 @@ export default function LawFirmServicesPage() {
               </a>
             </div>
             <p className="mt-6 text-blue-200 text-sm">
-              ✅ 156+ Five-Star Reviews | ✅ 50+ Years Combined Experience | ✅ All 77 OK Counties
+              ✅ 170+ Five-Star Reviews | ✅ 50+ Years Combined Experience | ✅ All 77 OK Counties
             </p>
           </div>
         </section>
@@ -343,7 +343,7 @@ export default function LawFirmServicesPage() {
               <div className="border-b pb-6">
                 <h3 className="font-bold text-lg mb-2">Do you cover rural Oklahoma counties?</h3>
                 <p className="text-gray-600">
-                  Yes, standard service in all 77 Oklahoma counties—from Tulsa County to the Panhandle. No mileage fees on standard statewide serves; rare exceptions quoted upfront for extremely remote locations.
+                  Yes, standard service in all 77 Oklahoma counties—from Tulsa County to the Panhandle. Distance charges for remote locations are quoted upfront before we accept the serve.
                 </p>
               </div>
               <div className="border-b pb-6">
@@ -399,7 +399,7 @@ export default function LawFirmServicesPage() {
           <div className="max-w-5xl mx-auto">
             <h2 className="text-3xl font-bold text-center mb-4">Statewide Oklahoma Coverage</h2>
             <p className="text-center text-gray-600 mb-8 max-w-2xl mx-auto">
-              One flat rate covers service anywhere in Oklahoma. No mileage fees on standard serves, no surprise charges.
+              Starting rates cover service anywhere in Oklahoma, with distance charges quoted upfront before we accept the serve.
             </p>
             <div className="grid md:grid-cols-2 gap-8 items-center">
               <div>
@@ -416,7 +416,7 @@ export default function LawFirmServicesPage() {
                 </div>
                 <p className="mt-4 text-blue-700 font-semibold">+ All 77 Oklahoma Counties</p>
                 <p className="mt-2 text-gray-500 text-sm">
-                  From the Panhandle to the Red River, we cover every county at competitive flat rates.
+                  From the Panhandle to the Red River, we cover every county at competitive starting rates.
                 </p>
                 <Link href="/service-areas" className="inline-block mt-4 text-blue-600 font-semibold hover:underline">
                   See full Oklahoma process server service areas →
@@ -424,8 +424,8 @@ export default function LawFirmServicesPage() {
               </div>
               <div className="bg-gradient-to-br from-blue-50 to-blue-100 rounded-xl p-8 text-center">
                 <div className="text-5xl mb-4">🗺️</div>
-                <h4 className="text-xl font-bold text-blue-900 mb-2">Flat-Rate Statewide</h4>
-                <p className="text-gray-600 mb-4">Unlike competitors who charge per-mile, our flat-rate covers standard serves statewide.</p>
+                <h4 className="text-xl font-bold text-blue-900 mb-2">Transparent Statewide Pricing</h4>
+                <p className="text-gray-600 mb-4">Unlike competitors who charge per-mile, we quote your full rate upfront.</p>
                 <p className="text-2xl font-bold text-green-600">Save $50–$200+ per serve</p>
                 <p className="text-sm text-gray-500 mt-2">on rural and distant locations</p>
               </div>
@@ -438,7 +438,7 @@ export default function LawFirmServicesPage() {
           <div className="max-w-5xl mx-auto">
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
               <div>
-                <div className="text-4xl font-bold text-yellow-400 mb-2">156+</div>
+                <div className="text-4xl font-bold text-yellow-400 mb-2">170+</div>
                 <p className="text-blue-200">5-Star Reviews</p>
               </div>
               <div>

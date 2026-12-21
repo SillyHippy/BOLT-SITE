@@ -47,8 +47,8 @@ export default function AdvancedSchemaMarkup({ pageType = 'home', serviceName }:
         <span data-schema-service="Process serving legal document delivery"></span>
         <span data-schema-area="Tulsa County Oklahoma"></span>
         <span data-schema-hours="24/7 Emergency Available"></span>
-        <span data-schema-rating="5.0"></span>
-        <span data-schema-reviews="157"></span>
+        <span data-schema-rating="4.9"></span>
+        <span data-schema-reviews="170"></span>
       </div>
     </div>
   );

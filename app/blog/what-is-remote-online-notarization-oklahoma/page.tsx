@@ -59,7 +59,7 @@ const faqs = [
   },
   {
     question: 'How much does remote online notarization cost in Oklahoma?',
-    answer: 'Remote online notarization costs in Oklahoma typically range from $25 to $50 per notarized document, depending on the RON platform and notary provider. This fee is in addition to the standard Oklahoma notary fee of $5 per notarial act. The total cost may be higher for complex transactions like loan signings, which can range from our rush rate to $250. Some RON platforms charge a platform or technology fee on top of the notary fee. At Just Legal Solutions, we offer competitive RON pricing and can quote you a flat rate for your specific documents. Call us at (539) 367-6832 for current pricing.',
+    answer: 'Remote online notarization costs in Oklahoma typically range from $25 to $50 per notarized document, depending on the RON platform and notary provider. This fee is in addition to the standard Oklahoma notary fee of $5 per notarial act. The total cost may be higher for complex transactions like loan signings, which can range from our rush rate to $250. Some RON platforms charge a platform or technology fee on top of the notary fee. At Just Legal Solutions, we offer competitive RON pricing and can give you a firm quote for your specific documents. Call us at (539) 367-6832 for current pricing.',
   },
   {
     question: 'Can any Oklahoma notary perform remote online notarization?',
@@ -292,7 +292,7 @@ export default function BlogPost() {
             We serve clients across all <strong>77 Oklahoma counties</strong> and can perform RON for signers located anywhere in the world. Our <strong>4.9-star rating</strong> reflects our commitment to professionalism, accuracy, and customer service. Whether you need a single document notarized remotely or are coordinating a complex multi-document transaction, we have the expertise to handle it efficiently.
           </p>
           <p className="mb-4">
-            We offer same-day and next-day appointments, transparent pricing with no hidden fees, and our mobile notary services for those who prefer in-person service anywhere in Oklahoma. When you need documents notarized remotely, trust the licensed and bonded professionals at Just Legal Solutions.
+            We offer same-day and next-day appointments, transparent pricing with all charges disclosed upfront, and our mobile notary services for those who prefer in-person service anywhere in Oklahoma. When you need documents notarized remotely, trust the licensed and bonded professionals at Just Legal Solutions.
           </p>
         </section>
 

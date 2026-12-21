@@ -164,7 +164,7 @@ export default function BlogPost() {
             Law firms across Oklahoma trust Just Legal Solutions with their subpoena service because we understand what is at stake. A single defect in service can delay a case for weeks, exclude critical evidence, or create grounds for appeal. Our team brings over 50 years of combined experience to every assignment, ensuring that your subpoenas are served correctly, documented thoroughly, and filed on time.
           </p>
           <p className="mb-4">
-            We offer flexible service options including same-day, rush, and after-hours service for urgent matters. Our transparent pricing means you always know what to expect, and our GPS-verified proof of service gives you the confidence to proceed knowing your service will withstand any challenge. With a 4.9-star rating from over 156 client reviews, our track record speaks for itself.
+            We offer flexible service options including same-day, rush, and after-hours service for urgent matters. Our transparent pricing means you always know what to expect, and our GPS-verified proof of service gives you the confidence to proceed knowing your service will withstand any challenge. With a 4.9-star rating from over 170 client reviews, our track record speaks for itself.
           </p>
           <p className="mb-4">
             Whether you need a single witness subpoenaed for a Tulsa County hearing or a complex multi-defendant document production across the state, we have the expertise and coverage to get it done right. Learn more about our full range of process serving services.

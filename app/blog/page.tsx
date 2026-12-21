@@ -148,7 +148,7 @@ const categories = [
     color: 'green',
     description: 'Transparent pricing, cost breakdowns, and hidden-fee guidance',
     posts: [
-      { slug: 'process-serving-cost-guide-oklahoma', title: 'How Much Does a Process Server Cost in Oklahoma? 2026 Pricing Guide', description: 'Full cost breakdown by tier (starts at $40 single-attempt, $90 standard, $130 rush, $180 same-day, $200 triple-attempt, $265 after-hours), comparison with sheriff fees, and hidden costs to avoid.', date: '2026-04-19' },
+      { slug: 'process-serving-cost-guide-oklahoma', title: 'How Much Does a Process Server Cost in Oklahoma? 2026 Pricing Guide', description: 'Full cost breakdown by tier (starts at $40 single-attempt, $90 standard, $130 rush, $180 same-day, $255 triple-attempt, $295 after-hours), comparison with sheriff fees, and hidden costs to avoid.', date: '2026-04-19' },
     ],
   },
 ];
@@ -236,7 +236,7 @@ export default async function BlogIndex() {
         pageDescription="Expert Oklahoma legal guides covering process serving, service of process procedures, eviction timelines, court rules, and practical legal information."
         pageUrl="https://justlegalsolutions.org/blog"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Legal Document Delivery', 'Same-Day Service']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

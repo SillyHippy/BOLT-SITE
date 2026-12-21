@@ -52,7 +52,7 @@ export default async function RuralOklahomaGuidePage() {
         pageDescription="Navigate the unique challenges of rural Oklahoma process serving. GPS tracking, tribal lands, weather, and county-by-county strategies."
         pageUrl="https://justlegalsolutions.org/guides/rural-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Rural Process Serving', 'GPS Tracked Service']}
         breadcrumbs={[
           { name: 'Home', url: '/' },

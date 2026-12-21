@@ -414,8 +414,8 @@ export default function BlogPost() {
             records), and shipping or courier fees.
           </p>
           <p className="mb-4">
-            At Just Legal Solutions, we offer transparent, all-inclusive pricing
-            for our apostille services. Our fees are structured based on the
+            At Just Legal Solutions, we offer transparent pricing for our apostille
+            services, with all charges quoted upfront. Our fees are structured based on the
             complexity of your request, the number of documents, and the
             turnaround time you need. Standard apostille service is available at
             our base rate, while expedited and same-day processing options are
@@ -519,7 +519,7 @@ export default function BlogPost() {
           </p>
           <p className="mb-4">
             <strong>Licensed and bonded under Oklahoma Title 12 O.S. 158.1</strong>,
-            we have earned a <strong>4.9-star rating from over 156 reviews</strong>{' '}
+            we have earned a <strong>4.9-star rating from over 170 reviews</strong>{' '}
             for our professionalism, reliability, and attention to detail. We
             have served thousands of documents across all 77 Oklahoma counties,
             and we bring that same level of expertise to every apostille request
@@ -601,7 +601,7 @@ export default function BlogPost() {
             plans. Trust the experienced team at Just Legal Solutions to handle
             your Oklahoma apostille needs with speed, accuracy, and
             professionalism. With over 50 years of combined experience, a 4.9-star
-            rating from 156+ reviews, and service across all 77 Oklahoma counties,
+            rating from 170+ reviews, and service across all 77 Oklahoma counties,
             we are your trusted partner for document authentication. From document
             preparation and notarization to apostille submission and delivery, we
             manage the entire process so you do not have to.

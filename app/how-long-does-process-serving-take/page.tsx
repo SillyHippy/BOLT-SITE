@@ -25,8 +25,8 @@ export const metadata: Metadata = {
     alternates: { canonical: 'https://justlegalsolutions.org/how-long-does-process-serving-take' },
     other: {
         'ai-content-type': 'article',
-        'ai-summary': 'Process serving timelines: 2-hour emergency ($265), same-day rush 4-8 hours ($150), standard 1-7 business days ($60+), single attempts ($35+), sheriff 2-6 weeks ($25-$40). Factors: defendant availability, location, evasion, multiple attempts. Oklahoma has 180-day deadline to complete service after filing (12 O.S. § 2004).',
-        'ai-key-facts': 'Oklahoma process serving timelines: 2-hour emergency $265, same-day rush $150 (4-8 hrs), standard $60 (1-7 days), sheriff $25-$40 (2-6 weeks). 180-day service deadline (12 O.S. § 2004). Licensed under 12 O.S. § 158.1. GPS-verified proof. Call (539) 367-6832.',
+        'ai-summary': 'Process serving timelines: 2-hour emergency ($295), same-day rush 4-8 hours ($180), standard 1-7 business days ($90+), single attempts ($40+), sheriff 2-6 weeks ($25-$40). Factors: defendant availability, location, evasion, multiple attempts. Oklahoma has 180-day deadline to complete service after filing (12 O.S. § 2004).',
+        'ai-key-facts': 'Oklahoma process serving timelines: 2-hour emergency $295, same-day rush $180 (4-8 hrs), standard $90 (1-7 days), sheriff $25-$40 (2-6 weeks). 180-day service deadline (12 O.S. § 2004). Licensed under 12 O.S. § 158.1. GPS-verified proof. Call (539) 367-6832.',
     },
 };
 
@@ -77,7 +77,7 @@ export default function HowLongPage() {
                                     <tr className="bg-red-50">
                                         <td className="border border-gray-300 px-4 py-3 font-semibold">2-Hour Emergency</td>
                                         <td className="border border-gray-300 px-4 py-3 font-bold text-red-600">2 hours</td>
-                                        <td className="border border-gray-300 px-4 py-3">$265</td>
+                                        <td className="border border-gray-300 px-4 py-3">$295</td>
                                         <td className="border border-gray-300 px-4 py-3 text-sm">Hearing tomorrow, TRO expiring</td>
                                     </tr>
                                     <tr className="bg-orange-50">
@@ -158,7 +158,7 @@ export default function HowLongPage() {
                     </div>
                 </div>
             </div>
-            <UnifiedSchema pageType="article" title="How Long Does Process Serving Take?" description="Timeline guide: 2 hours to 6 weeks depending on method. Full comparison." url="https://justlegalsolutions.org/how-long-does-process-serving-take" image="https://justlegalsolutions.org/image-pack/images/image-057-how-much-does-process-server-cost-og.webp" keywords={['how long process serving takes', 'process serving timeline', 'fast paper serving']} reviewCount={156} services={['Standard Service', 'Same-Day Rush', '2-Hour Emergency']} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'How Long Does Process Serving Take?', url: '/how-long-does-process-serving-take' }]} />
+            <UnifiedSchema pageType="article" title="How Long Does Process Serving Take?" description="Timeline guide: 2 hours to 6 weeks depending on method. Full comparison." url="https://justlegalsolutions.org/how-long-does-process-serving-take" image="https://justlegalsolutions.org/image-pack/images/image-057-how-much-does-process-server-cost-og.webp" keywords={['how long process serving takes', 'process serving timeline', 'fast paper serving']} reviewCount={170} services={['Standard Service', 'Same-Day Rush', '2-Hour Emergency']} breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'How Long Does Process Serving Take?', url: '/how-long-does-process-serving-take' }]} />
         </>
     );
 }

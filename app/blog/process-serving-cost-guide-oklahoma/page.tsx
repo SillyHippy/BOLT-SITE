@@ -10,7 +10,7 @@ import AeoProcessServingHubLinks from '@/components/seo/aeo-process-serving-hub-
 
 export const metadata: Metadata = {
   title: 'How Much Does a Process Server Cost in Oklahoma? 2026 Pricing Guide',
-  description: 'Oklahoma process server pricing 2026: single-attempt starts at $30, standard $90, rush $130, same-day $180, triple-attempt $200, after-hours rush $265. Sheriff fee comparison & hidden costs explained.',
+  description: 'Oklahoma process server pricing 2026: single-attempt starts at $40, standard $90, rush $130, same-day $180, triple-attempt $255, after-hours rush $295. Sheriff fee comparison & hidden costs explained.',
   keywords: 'oklahoma process server cost, process server pricing oklahoma, how much process server tulsa, process serving fees 2026, process server vs sheriff cost, rush process server price, same day process server cost',
   authors: [{ name: 'Just Legal Solutions' }],
   creator: 'Just Legal Solutions',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'How Much Does a Process Server Cost in Oklahoma? 2026 Pricing Guide',
-    description: 'Oklahoma process server pricing 2026: single-attempt starts at $30, standard $90, rush $130, same-day $180, triple-attempt $200, after-hours rush $265. Sheriff fee comparison & hidden costs explained.',
+    description: 'Oklahoma process server pricing 2026: single-attempt starts at $40, standard $90, rush $130, same-day $180, triple-attempt $255, after-hours rush $295. Sheriff fee comparison & hidden costs explained.',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },
   alternates: { canonical: 'https://justlegalsolutions.org/blog/process-serving-cost-guide-oklahoma' },
@@ -37,15 +37,15 @@ export const metadata: Metadata = {
     'article:modified_time': '2026-04-19',
     'article:author': 'Just Legal Solutions Team',
     'ai-content-type': 'article',
-    'ai-summary': 'Complete 2026 cost guide for Oklahoma process servers. Pricing starts at $40 single-attempt, $90 standard, $130 rush, $180 same-day, $200 triple-attempt, $265 after-hours rush. Compares sheriff service, breaks down what affects price, and exposes hidden fees to avoid.',
-    'ai-key-facts': 'Oklahoma process server pricing tiers (starts at): $40 single-attempt, $90 standard (3 attempts), $100 rush, $150 same-day, $200 triple-attempt evasive, $265 after-hours rush. Sheriff service typically $50–$75 + mileage but slow. Skip tracing starts at $50; court filing starts at $25 plus court costs.',
+    'ai-summary': 'Complete 2026 cost guide for Oklahoma process servers. Pricing starts at $40 single-attempt, $90 standard, $130 rush, $180 same-day, $255 triple-attempt, $295 after-hours rush. Compares sheriff service, breaks down what affects price, and exposes hidden fees to avoid.',
+    'ai-key-facts': 'Oklahoma process server pricing tiers (starts at): $40 single-attempt, $90 standard (3 attempts), $130 rush, $180 same-day, $255 triple-attempt evasive, $295 after-hours rush. Sheriff service typically $50–$75 + mileage but slow. Skip tracing starts at $50; court filing starts at $25 plus court costs.',
   },
 };
 
 const faqs: { question: string; answer: string }[] = [
   {
     question: 'How much does a process server cost in Oklahoma in 2026?',
-    answer: 'Pricing depends on speed and difficulty. With Just Legal Solutions, single-attempt posting starts at $30, standard service (up to 3 attempts) starts at $90, rush starts at $130, same-day starts at $180, triple-attempt service starts at $200, and after-hours rush starts at $295. Visit /pricing for the full menu.'
+    answer: 'Pricing depends on speed and difficulty. With Just Legal Solutions, single-attempt posting starts at $40, standard service (up to 3 attempts) starts at $90, rush starts at $130, same-day starts at $180, triple-attempt service starts at $255, and after-hours rush starts at $295. Visit /pricing for the full menu.'
   },
   {
     question: 'Is a process server more expensive than the sheriff?',
@@ -57,7 +57,7 @@ const faqs: { question: string; answer: string }[] = [
   },
   {
     question: 'Are there hidden fees with Oklahoma process servers?',
-    answer: 'There can be — which is why we publish flat-rate pricing in writing. Common surprise fees from other vendors include per-mile mileage charges, separate notary fees on the affidavit, "administrative" fees, gate-code or apartment-access surcharges, and re-attempt fees that should have been included. Always insist on a written quote that lists every potential charge.'
+    answer: 'There can be — which is why we publish our rates and any distance charges in writing. Common surprise fees from other vendors include per-mile mileage charges, separate notary fees on the affidavit, "administrative" fees, gate-code or apartment-access surcharges, and re-attempt fees that should have been included. Always insist on a written quote that lists every potential charge.'
   },
   {
     question: 'How much does same-day process service cost?',
@@ -83,10 +83,10 @@ export default function ProcessServingCostGuideOklahoma() {
       <UnifiedSchema
         pageType="article"
         pageTitle="How Much Does a Process Server Cost in Oklahoma? 2026 Pricing Guide"
-        pageDescription="Oklahoma process server pricing 2026: single-attempt starts at $30, standard $90, rush $130, same-day $180, triple-attempt $200, after-hours rush $295."
+        pageDescription="Oklahoma process server pricing 2026: single-attempt starts at $40, standard $90, rush $130, same-day $180, triple-attempt $255, after-hours rush $295."
         pageUrl="https://justlegalsolutions.org/blog/process-serving-cost-guide-oklahoma"
         siteName="Just Legal Solutions"
-        reviewCount={156}
+        reviewCount={170}
         services={['Process Serving', 'Skip Tracing', 'Court Filing']}
         breadcrumbs={[
           { name: 'Home', url: '/' },
@@ -156,14 +156,14 @@ export default function ProcessServingCostGuideOklahoma() {
                 <div className="flex justify-between border-b border-blue-100 pb-2"><span>Standard Service (up to 3 attempts)</span><span className="font-bold">starts at $90</span></div>
                 <div className="flex justify-between border-b border-blue-100 pb-2"><span>Rush (1–3 business days)</span><span className="font-bold">starts at $130</span></div>
                 <div className="flex justify-between border-b border-blue-100 pb-2"><span>Same-Day (4–8 hours)</span><span className="font-bold">starts at $180</span></div>
-                <div className="flex justify-between border-b border-blue-100 pb-2"><span>Triple-Attempt (evasive)</span><span className="font-bold">starts at $200</span></div>
+                <div className="flex justify-between border-b border-blue-100 pb-2"><span>Triple-Attempt (evasive)</span><span className="font-bold">starts at $255</span></div>
                 <div className="flex justify-between"><span>After-Hours Rush (2-hour)</span><span className="font-bold">starts at $295</span></div>
               </div>
               <p className="text-blue-700 text-sm mt-3">Skip tracing starts at $50. Court filing starts at $25 plus court costs. See the complete menu at <Link href="/pricing" className="underline">/pricing</Link>.</p>
             </div>
 
             <h2>Full 2026 Pricing Tier Breakdown</h2>
-            <p>We publish flat-rate, written pricing for every tier so there are no surprises after the job is done. Here is what each tier covers and when to use it:</p>
+            <p>We publish written pricing for every tier, including any distance charges, so there are no surprises after the job is done. Here is what each tier covers and when to use it:</p>
 
             <div className="not-prose overflow-x-auto my-6">
               <table className="w-full border-collapse border border-gray-200 text-sm">
@@ -181,7 +181,7 @@ export default function ProcessServingCostGuideOklahoma() {
                     ['Standard Service', '$90', '5–10 business days', 'Most civil filings, divorces, small claims'],
                     ['Rush', '$130', '1–3 business days', 'Approaching statute of limitations'],
                     ['Same-Day', '$180', '4–8 hours', 'Last-minute filings, hearing-day service'],
-                    ['Triple-Attempt', '$200', 'Up to 3 business days', 'Known evasive defendants'],
+                    ['Triple-Attempt', '$255', 'Up to 3 business days', 'Known evasive defendants'],
                     ['After-Hours Rush', '$295', '2-hour response', 'Nights, weekends, true emergencies'],
                   ].map(([tier, price, turnaround, best]) => (
                     <tr key={tier} className="hover:bg-gray-50">
@@ -203,7 +203,7 @@ export default function ProcessServingCostGuideOklahoma() {
             <h3>2. Distance</h3>
             <p>Inside the Tulsa metro and along major corridors, pricing is flat. For rural counties outside a 30–40 mile radius from Glenpool, a small travel surcharge or mileage may apply. We disclose any distance fees in writing before accepting the job.</p>
             <h3>3. Number of Attempts</h3>
-            <p>Standard service includes up to three attempts. Triple-attempt service (starts at $200) adds documented diligence and varied times of day for known evasive defendants. See our <Link href="/blog/handling-evasive-defendants-oklahoma">guide on handling evasive defendants</Link>.</p>
+            <p>Standard service includes up to three attempts. Triple-attempt service (starts at $255) adds documented diligence and varied times of day for known evasive defendants. See our <Link href="/blog/handling-evasive-defendants-oklahoma">guide on handling evasive defendants</Link>.</p>
             <h3>4. Evasiveness and Skip Tracing</h3>
             <p>If the address you provide is bad, no amount of attempts will succeed. Skip tracing (starts at $50) confirms or updates the address before field work begins, dramatically improving first-attempt success rates. More on that in our <Link href="/blog/skip-tracing-oklahoma-guide">skip tracing guide</Link>.</p>
             <h3>5. Time of Day</h3>
@@ -275,7 +275,7 @@ export default function ProcessServingCostGuideOklahoma() {
             <p>Bundling these under one vendor eliminates the hand-off costs and timing risks of using three different services for one case.</p>
 
             <h2>How to Budget for Your Case</h2>
-            <p>For a typical uncontested civil matter where the defendant lives in the metro and is not avoiding service, plan on the standard $60 tier plus, optionally, $50 for upfront skip tracing if the address is more than a year old. For rush filings or evasive defendants, budget $100–$200. For weekend or after-hours emergencies, $265+. These numbers are predictable, so add them to your case budget instead of treating them as a surprise.</p>
+            <p>For a typical uncontested civil matter where the defendant lives in the metro and is not avoiding service, plan on the standard $90 tier plus, optionally, $50 for upfront skip tracing if the address is more than a year old. For rush filings or evasive defendants, budget $100–$200. For weekend or after-hours emergencies, $295+. These numbers are predictable, so add them to your case budget instead of treating them as a surprise.</p>
 
             <h2>Why Transparent Pricing Matters</h2>
             <p>Process serving is a deadline-driven service that touches every step of a case. Surprise fees and unclear quotes are not just annoying — they erode trust between you and counsel, between counsel and client, and between the parties and the court. Flat-rate, written pricing keeps everyone aligned. That is why we publish the full menu at <Link href="/pricing">/pricing</Link> and stand behind every number.</p>
