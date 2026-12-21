@@ -78,7 +78,7 @@ const faqs = [
   {
     question: 'Does Sunday service cost more than weekday service in Oklahoma?',
     answer:
-      'It can. Many process serving companies, including Just Legal Solutions, price standard service starting at $60 with attempts at varied times, including evenings and weekends, as needed. A dedicated weekend-only or holiday request may carry a small surcharge because the server is working outside normal routing hours. Rush and emergency service is priced separately and is available regardless of the day.',
+      'It can. Many process serving companies, including Just Legal Solutions, price standard service starting at $90 with attempts at varied times, including evenings and weekends, as needed. A dedicated weekend-only or holiday request may carry a small surcharge because the server is working outside normal routing hours. Rush and emergency service is priced separately and is available regardless of the day.',
   },
   {
     question: 'What proof does a process server need for a Sunday service?',
@@ -398,7 +398,7 @@ export default function BlogPost() {
             attempt around the defendant&apos;s patterns, not our convenience.
           </p>
           <p className="mb-4">
-            Pricing stays straightforward. Standard service starts at $60 and includes
+            Pricing stays straightforward. Standard service starts at $90 and includes
             the flexible-attempt approach described above. A dedicated weekend-only or
             holiday request may carry a small surcharge because it pulls a server out of
             normal routing, and rush and emergency service is priced separately and

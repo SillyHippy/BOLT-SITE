@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-21T05:13:30.165Z",
-  "siteContentReviewDate": "2026-11-15",
+  "generatedAt": "2026-12-21T05:14:36.941Z",
+  "siteContentReviewDate": "2026-12-21",
   "defaultDatePublished": "2025-03-01",
   "pages": {
     "/about": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/about/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/affidavit-of-service": {
       "datePublished": "2025-03-01",
@@ -35,15 +35,15 @@
     },
     "/courier-services": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/courier-services/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/courier-services-tulsa": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/courier-services-tulsa/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/downloads": {
       "datePublished": "2025-03-01",
@@ -53,15 +53,15 @@
     },
     "/eviction-notice-service": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/eviction-notice-service/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/faq": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/faq/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/field-sheet": {
       "datePublished": "2025-03-01",
@@ -71,9 +71,9 @@
     },
     "/for-attorneys": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-09-18",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/for-attorneys/page.tsx",
-      "fileMtime": "2026-09-18"
+      "fileMtime": "2026-12-21"
     },
     "/for-businesses": {
       "datePublished": "2025-03-01",
@@ -83,9 +83,9 @@
     },
     "/for-landlords": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/for-landlords/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/glossary": {
       "datePublished": "2025-03-01",
@@ -95,9 +95,9 @@
     },
     "/how-to-serve-legal-papers-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/how-to-serve-legal-papers-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/join-our-network": {
       "datePublished": "2025-03-01",
@@ -167,9 +167,9 @@
     },
     "/oklahoma-process-server-bond-requirements": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/oklahoma-process-server-bond-requirements/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/oklahoma-process-server-forms-templates": {
       "datePublished": "2025-03-01",
@@ -203,9 +203,9 @@
     },
     "/oklahoma-tools/process-serving-cost-estimator": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/oklahoma-tools/process-serving-cost-estimator/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/oklahoma-tools/publication-timeline-calculator": {
       "datePublished": "2025-03-01",
@@ -239,33 +239,33 @@
     },
     "/": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/payments": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/payments/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/pricing": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/pricing/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/process-server-license-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/process-server-license-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/process-serving": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/process-serving/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/resources/chain-of-custody-form": {
       "datePublished": "2025-03-01",
@@ -287,9 +287,9 @@
     },
     "/resources": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/resources/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/resources/skip-trace-checklist": {
       "datePublished": "2025-03-01",
@@ -305,21 +305,21 @@
     },
     "/same-day-process-server": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/same-day-process-server/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/seo/eviction-notice-process-server": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/seo/eviction-notice-process-server/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/seo/legal-posting-process-server": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/seo/legal-posting-process-server/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/seo/process-server-nowata": {
       "datePublished": "2025-03-01",
@@ -347,75 +347,75 @@
     },
     "/sitemap": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/sitemap/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/skip-tracing": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/skip-tracing/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/submit-a-job": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/submit-a-job/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/subpoena-service": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/subpoena-service/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/tools": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/tools/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/tulsa-county-divorce-process-serving": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/tulsa-county-divorce-process-serving/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/tulsa-process-server": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/tulsa-process-server/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/ultimate-guide-process-serving-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-16",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/ultimate-guide-process-serving-oklahoma/page.tsx",
-      "fileMtime": "2026-11-16"
+      "fileMtime": "2026-12-21"
     },
     "/urgent-process-server": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/urgent-process-server/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/videos": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/videos/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/volume-pricing": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/(main)/volume-pricing/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/about/joseph-iannazzi": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/about/joseph-iannazzi/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/ai-skip-tracing-guide-oklahoma": {
       "datePublished": "2025-03-01",
@@ -431,9 +431,9 @@
     },
     "/attorney-services": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/attorney-services/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/bail-bondsmen-process-serving": {
       "datePublished": "2025-03-01",
@@ -443,9 +443,9 @@
     },
     "/bankruptcy-process-serving-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/bankruptcy-process-serving-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/become-process-server-oklahoma-complete-guide": {
       "datePublished": "2025-03-01",
@@ -455,9 +455,9 @@
     },
     "/blog/25-faq-process-serving-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/25-faq-process-serving-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/adoptions-termination-parental-rights-service-requirements-oklahoma": {
       "datePublished": "2025-03-01",
@@ -467,9 +467,9 @@
     },
     "/blog/ai-changing-legal-support-services-2026": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/ai-changing-legal-support-services-2026/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/ai-skip-tracing-finding-evasive-defendants-oklahoma": {
       "datePublished": "2025-03-01",
@@ -485,39 +485,39 @@
     },
     "/blog/automation-streamlines-legal-document-workflow-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/automation-streamlines-legal-document-workflow-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/bail-bondsmen-process-servers-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/bail-bondsmen-process-servers-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/bankruptcy-process-serving-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/bankruptcy-process-serving-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/banks-lenders-process-serving-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/banks-lenders-process-serving-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/become-licensed-process-server-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/become-licensed-process-server-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/become-process-server-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/become-process-server-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/business-contract-notary-oklahoma": {
       "datePublished": "2025-03-01",
@@ -533,9 +533,9 @@
     },
     "/blog/can-i-notarize-documents-family-members-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/can-i-notarize-documents-family-members-oklahoma/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/can-notary-notarize-electronic-documents-oklahoma": {
       "datePublished": "2025-03-01",
@@ -545,15 +545,15 @@
     },
     "/blog/can-notary-refuse-notarize-document-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/can-notary-refuse-notarize-document-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/can-notary-stamp-already-signed-documents-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/can-notary-stamp-already-signed-documents-oklahoma/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/can-process-server-serve-business-oklahoma": {
       "datePublished": "2025-03-01",
@@ -575,15 +575,15 @@
     },
     "/blog/can-process-server-serve-someone-another-state": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/can-process-server-serve-someone-another-state/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/can-you-avoid-being-served-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/can-you-avoid-being-served-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/can-you-refuse-service-process-server-oklahoma": {
       "datePublished": "2025-03-01",
@@ -593,9 +593,9 @@
     },
     "/blog/certified-mail-vs-personal-service-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/certified-mail-vs-personal-service-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/chain-custody-legal-document-handling-importance-oklahoma": {
       "datePublished": "2025-03-01",
@@ -623,15 +623,15 @@
     },
     "/blog/common-process-serving-mistakes-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/common-process-serving-mistakes-oklahoma/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/complete-guide-to-hiring-process-server-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/complete-guide-to-hiring-process-server-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/construction-litigation-process-serving-mechanics-liens-oklahoma": {
       "datePublished": "2025-03-01",
@@ -641,9 +641,9 @@
     },
     "/blog/contest-improper-service-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/contest-improper-service-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/corporate-notary-services-bulk-notarization-businesses-oklahoma": {
       "datePublished": "2025-03-01",
@@ -659,9 +659,9 @@
     },
     "/blog/cost-difference-fast-vs-standard-process-serving": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/cost-difference-fast-vs-standard-process-serving/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/courier-services-integrate-process-serving-workflows-oklahoma": {
       "datePublished": "2025-03-01",
@@ -677,21 +677,21 @@
     },
     "/blog/default-judgment-oklahoma-avoid": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-12-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/default-judgment-oklahoma-avoid/page.tsx",
-      "fileMtime": "2026-12-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/deposition-subpoena-witness-service-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/deposition-subpoena-witness-service-oklahoma/page.tsx",
-      "fileMtime": "2026-12-11"
+      "fileMtime": "2026-12-21"
     },
     "/blog/difference-between-notary-and-lawyer": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/difference-between-notary-and-lawyer/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/difference-between-process-server-and-lawyer": {
       "datePublished": "2025-03-01",
@@ -701,9 +701,9 @@
     },
     "/blog/digital-proof-service-gps-photos-documentation": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/digital-proof-service-gps-photos-documentation/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/digital-proof-service-modern-documentation": {
       "datePublished": "2025-03-01",
@@ -713,9 +713,9 @@
     },
     "/blog/divorce-papers-served-oklahoma-tulsa": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/divorce-papers-served-oklahoma-tulsa/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/divorce-separation-serving-papers-sensitivity-discretion-oklahoma": {
       "datePublished": "2025-03-01",
@@ -725,15 +725,15 @@
     },
     "/blog/diy-vs-professional-service-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/diy-vs-professional-service-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/do-i-need-be-present-notarization-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/do-i-need-be-present-notarization-oklahoma/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/do-i-need-notary-business-documents-oklahoma": {
       "datePublished": "2025-03-01",
@@ -755,9 +755,9 @@
     },
     "/blog/do-process-servers-call-before-serving": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/do-process-servers-call-before-serving/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/do-process-servers-work-weekends-evenings-oklahoma": {
       "datePublished": "2025-03-01",
@@ -785,9 +785,9 @@
     },
     "/blog/documents-notarized-weekends-after-hours-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/documents-notarized-weekends-after-hours-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/domestic-violence-protective-order-service-oklahoma": {
       "datePublished": "2025-03-01",
@@ -797,9 +797,9 @@
     },
     "/blog/electronic-filing-service-oklahoma-courts": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-08-04",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/electronic-filing-service-oklahoma-courts/page.tsx",
-      "fileMtime": "2026-08-04"
+      "fileMtime": "2026-12-21"
     },
     "/blog/electronic-service-process-oklahoma-eservice": {
       "datePublished": "2025-03-01",
@@ -827,9 +827,15 @@
     },
     "/blog/estate-planning-notarization-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/estate-planning-notarization-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
+    },
+    "/blog/evening-process-serving-oklahoma": {
+      "datePublished": "2025-03-01",
+      "dateModified": "2026-12-17",
+      "sourceFile": "app/blog/evening-process-serving-oklahoma/page.tsx",
+      "fileMtime": "2026-12-17"
     },
     "/blog/eviction-notice-service-oklahoma-landlord-guide": {
       "datePublished": "2025-03-01",
@@ -839,9 +845,9 @@
     },
     "/blog/find-local-notary-near-me-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/find-local-notary-near-me-oklahoma/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/guardianship-conservatorship-process-serving-oklahoma": {
       "datePublished": "2025-03-01",
@@ -851,9 +857,9 @@
     },
     "/blog/handling-evasive-defendants-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/handling-evasive-defendants-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/hoa-property-management-process-serving-oklahoma": {
       "datePublished": "2025-03-01",
@@ -899,27 +905,27 @@
     },
     "/blog/how-long-respond-lawsuit-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/how-long-respond-lawsuit-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/how-much-cost-notarize-multiple-pages-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/how-much-cost-notarize-multiple-pages-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/how-much-does-notary-cost-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/how-much-does-notary-cost-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/how-much-does-process-server-cost-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/how-much-does-process-server-cost-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/how-much-experience-should-process-server-have": {
       "datePublished": "2025-03-01",
@@ -935,45 +941,45 @@
     },
     "/blog/how-quickly-get-documents-notarized-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/how-quickly-get-documents-notarized-oklahoma/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/how-to-apostille-document-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/how-to-apostille-document-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/how-to-file-protective-order-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/how-to-file-protective-order-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/how-to-hire-a-process-server-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/how-to-hire-a-process-server-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/how-to-hire-notary-loan-signing-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/how-to-hire-notary-loan-signing-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/how-to-hire-notary-real-estate-closing-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/how-to-hire-notary-real-estate-closing-oklahoma/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/how-to-serve-a-subpoena-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/how-to-serve-a-subpoena-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/how-to-serve-business-llc-oklahoma": {
       "datePublished": "2025-03-01",
@@ -983,15 +989,15 @@
     },
     "/blog/how-to-serve-divorce-papers-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/how-to-serve-divorce-papers-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/how-to-serve-eviction-notices-in-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/how-to-serve-eviction-notices-in-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/how-to-serve-legal-papers-oklahoma-step-by-step": {
       "datePublished": "2025-03-01",
@@ -1001,21 +1007,21 @@
     },
     "/blog/how-to-serve-legal-papers-yourself-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/how-to-serve-legal-papers-yourself-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/how-to-serve-restraining-order-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/how-to-serve-restraining-order-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/how-to-serve-small-claims-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/how-to-serve-small-claims-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/i9-verification-services-notary-employment-eligibility-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1031,9 +1037,9 @@
     },
     "/blog/in-state-vs-out-of-state-service-process-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-08-04",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/in-state-vs-out-of-state-service-process-oklahoma/page.tsx",
-      "fileMtime": "2026-08-04"
+      "fileMtime": "2026-12-21"
     },
     "/blog/insurance-adjusters-use-process-servers-claims-subpoenas-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1055,33 +1061,33 @@
     },
     "/blog/is-online-notarization-legal-my-state-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/is-online-notarization-legal-my-state-oklahoma/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/january-process-serving-spike-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/january-process-serving-spike-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/legal-support-services-beyond-process-serving": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/legal-support-services-beyond-process-serving/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/legal-tech-tools-oklahoma-law-firms-2026": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/legal-tech-tools-oklahoma-law-firms-2026/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/loan-signing-agent-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/loan-signing-agent-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/loan-signing-agent-vs-mobile-notary-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1115,15 +1121,15 @@
     },
     "/blog/mobile-notary-tulsa-guide": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/mobile-notary-tulsa-guide/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/national-process-server-week": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/national-process-server-week/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/notaries-support-bankruptcy-filings-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1133,9 +1139,9 @@
     },
     "/blog/notarize-documents-when-cant-leave-home-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/notarize-documents-when-cant-leave-home-oklahoma/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/notarize-wills-estate-documents-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1205,9 +1211,9 @@
     },
     "/blog/oklahoma-apostille-services-guide": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/oklahoma-apostille-services-guide/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/oklahoma-apostille-vs-notary": {
       "datePublished": "2025-03-01",
@@ -1217,15 +1223,15 @@
     },
     "/blog/oklahoma-child-custody-support-service": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/oklahoma-child-custody-support-service/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/oklahoma-courier-services-legal-documents": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/oklahoma-courier-services-legal-documents/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/oklahoma-court-filing-services": {
       "datePublished": "2025-03-01",
@@ -1235,33 +1241,33 @@
     },
     "/blog/oklahoma-default-judgment-guide": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/oklahoma-default-judgment-guide/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/oklahoma-document-retrieval-services": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/oklahoma-document-retrieval-services/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/oklahoma-eviction-moratorium-history": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/oklahoma-eviction-moratorium-history/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/oklahoma-landlord-tenant-eviction-timelines": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/oklahoma-landlord-tenant-eviction-timelines/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/oklahoma-mobile-notary-guide": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/oklahoma-mobile-notary-guide/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/oklahoma-notary-bond-errors-omissions-insurance": {
       "datePublished": "2025-03-01",
@@ -1277,9 +1283,9 @@
     },
     "/blog/oklahoma-notary-fees-guide": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/oklahoma-notary-fees-guide/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/oklahoma-notary-identification-credible-witness": {
       "datePublished": "2025-03-01",
@@ -1307,21 +1313,21 @@
     },
     "/blog/oklahoma-notary-vs-attorney-whats-difference": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/oklahoma-notary-vs-attorney-whats-difference/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/oklahoma-power-of-attorney-notarization": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/oklahoma-power-of-attorney-notarization/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/oklahoma-real-estate-closing-notary": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/oklahoma-real-estate-closing-notary/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/oklahoma-remote-online-notarization-identity-records": {
       "datePublished": "2025-03-01",
@@ -1331,33 +1337,33 @@
     },
     "/blog/oklahoma-service-by-publication": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/oklahoma-service-by-publication/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/oklahoma-virtual-assistant-legal-services": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/oklahoma-virtual-assistant-legal-services/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/oklahoma-witness-locate-services": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/oklahoma-witness-locate-services/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/power-of-attorney-guide-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/power-of-attorney-guide-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/private-investigators-collaborate-process-servers-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1367,9 +1373,9 @@
     },
     "/blog/probate-estate-process-serving-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-12-11",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/probate-estate-process-serving-oklahoma/page.tsx",
-      "fileMtime": "2026-12-11"
+      "fileMtime": "2026-12-21"
     },
     "/blog/process-server-safety-guide-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1391,9 +1397,9 @@
     },
     "/blog/process-server-vs-certified-mail-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/process-server-vs-certified-mail-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/process-server-vs-sheriff-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1409,9 +1415,9 @@
     },
     "/blog/process-serving-all-77-oklahoma-counties": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/process-serving-all-77-oklahoma-counties/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/process-serving-child-support-enforcement-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1427,9 +1433,9 @@
     },
     "/blog/process-serving-cost-guide-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/process-serving-cost-guide-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/process-serving-debt-collection-agencies-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1439,9 +1445,9 @@
     },
     "/blog/process-serving-demand-growing-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/process-serving-demand-growing-oklahoma/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/process-serving-ethics-professionals-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1469,15 +1475,15 @@
     },
     "/blog/process-serving-healthcare-hospitals-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/process-serving-healthcare-hospitals-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/process-serving-hoa-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/process-serving-hoa-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/process-serving-industry-trends-2026": {
       "datePublished": "2025-03-01",
@@ -1499,15 +1505,15 @@
     },
     "/blog/process-serving-non-profits-advocacy-organizations-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/process-serving-non-profits-advocacy-organizations-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/process-serving-oil-gas-companies-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/process-serving-oil-gas-companies-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/process-serving-rural-oklahoma-challenges-solutions": {
       "datePublished": "2025-03-01",
@@ -1517,9 +1523,9 @@
     },
     "/blog/process-serving-small-business-owners-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/process-serving-small-business-owners-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/process-serving-title-companies-escrow-closing-documents-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1535,9 +1541,9 @@
     },
     "/blog/proof-of-service-oklahoma-guide": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/proof-of-service-oklahoma-guide/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/questions-to-ask-before-hiring-process-server": {
       "datePublished": "2025-03-01",
@@ -1547,27 +1553,27 @@
     },
     "/blog/real-estate-agents-process-serving-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/real-estate-agents-process-serving-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/ron-vs-mobile-notary-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/ron-vs-mobile-notary-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/rush-same-day-process-serving-importance": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-14",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/rush-same-day-process-serving-importance/page.tsx",
-      "fileMtime": "2026-07-14"
+      "fileMtime": "2026-12-21"
     },
     "/blog/rush-vs-standard-vs-same-day-service-level-case-needs-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/rush-vs-standard-vs-same-day-service-level-case-needs-oklahoma/page.tsx",
-      "fileMtime": "2026-11-17"
+      "fileMtime": "2026-12-21"
     },
     "/blog/same-day-divorce-service-tulsa-case-study": {
       "datePublished": "2025-03-01",
@@ -1577,15 +1583,33 @@
     },
     "/blog/serve-business-corporation-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/serve-business-corporation-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
+    },
+    "/blog/serve-lawsuit-workplace-oklahoma": {
+      "datePublished": "2025-03-01",
+      "dateModified": "2026-12-16",
+      "sourceFile": "app/blog/serve-lawsuit-workplace-oklahoma/page.tsx",
+      "fileMtime": "2026-12-16"
+    },
+    "/blog/serve-legal-papers-apartment-complex-oklahoma": {
+      "datePublished": "2025-03-01",
+      "dateModified": "2026-12-16",
+      "sourceFile": "app/blog/serve-legal-papers-apartment-complex-oklahoma/page.tsx",
+      "fileMtime": "2026-12-16"
     },
     "/blog/serve-out-of-state-defendant-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/serve-out-of-state-defendant-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
+    },
+    "/blog/serve-papers-sunday-oklahoma": {
+      "datePublished": "2025-03-01",
+      "dateModified": "2026-12-17",
+      "sourceFile": "app/blog/serve-papers-sunday-oklahoma/page.tsx",
+      "fileMtime": "2026-12-17"
     },
     "/blog/serving-active-duty-military-personnel-scra-compliance-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1595,15 +1619,15 @@
     },
     "/blog/serving-government-entities-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/serving-government-entities-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/serving-papers-rural-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-14",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/serving-papers-rural-oklahoma/page.tsx",
-      "fileMtime": "2026-07-14"
+      "fileMtime": "2026-12-21"
     },
     "/blog/serving-subpoenas-social-media-companies-tech-platforms-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1613,21 +1637,21 @@
     },
     "/blog/serving-summons-answer-deadline-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-12-04",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/serving-summons-answer-deadline-oklahoma/page.tsx",
-      "fileMtime": "2026-12-04"
+      "fileMtime": "2026-12-21"
     },
     "/blog/sheriff-vs-private-process-server-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/sheriff-vs-private-process-server-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/skip-tracing-oklahoma-guide": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/skip-tracing-oklahoma-guide/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/skip-tracing-success-story-tulsa-case-study": {
       "datePublished": "2025-03-01",
@@ -1637,15 +1661,15 @@
     },
     "/blog/skip-tracing-technology-process-serving": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/skip-tracing-technology-process-serving/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/small-claims-tulsa-county-filing-guide": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-21",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/small-claims-tulsa-county-filing-guide/page.tsx",
-      "fileMtime": "2026-07-21"
+      "fileMtime": "2026-12-21"
     },
     "/blog/someone-avoids-being-served-oklahoma-options": {
       "datePublished": "2025-03-01",
@@ -1661,9 +1685,9 @@
     },
     "/blog/standard-vs-rush-vs-same-day-process-serving": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-21",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/standard-vs-rush-vs-same-day-process-serving/page.tsx",
-      "fileMtime": "2026-07-21"
+      "fileMtime": "2026-12-21"
     },
     "/blog/start-mobile-notary-business-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1673,33 +1697,33 @@
     },
     "/blog/subpoena-service-oklahoma-rules": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-28",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/subpoena-service-oklahoma-rules/page.tsx",
-      "fileMtime": "2026-07-28"
+      "fileMtime": "2026-12-21"
     },
     "/blog/substitute-service-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/substitute-service-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/tax-season-legal-actions-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/tax-season-legal-actions-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/tulsa-county-court-filing-guide": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/tulsa-county-court-filing-guide/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/tulsa-court-filing-guide": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/tulsa-court-filing-guide/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/types-legal-documents-process-server-deliver": {
       "datePublished": "2025-03-01",
@@ -1715,9 +1739,9 @@
     },
     "/blog/understanding-the-affidavit-of-service": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/understanding-the-affidavit-of-service/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/vehicle-title-bill-sale-notary-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1751,9 +1775,9 @@
     },
     "/blog/what-documents-can-process-server-deliver-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/what-documents-can-process-server-deliver-oklahoma/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/what-documents-cannot-be-notarized-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1763,21 +1787,21 @@
     },
     "/blog/what-documents-need-notarized-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/what-documents-need-notarized-oklahoma/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/what-does-process-server-do-day-in-life": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-28",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/what-does-process-server-do-day-in-life/page.tsx",
-      "fileMtime": "2026-07-28"
+      "fileMtime": "2026-12-21"
     },
     "/blog/what-happens-if-service-done-incorrectly-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/what-happens-if-service-done-incorrectly-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/what-happens-if-someone-wont-answer-door-process-server": {
       "datePublished": "2025-03-01",
@@ -1787,15 +1811,15 @@
     },
     "/blog/what-happens-notarization-done-incorrectly-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/what-happens-notarization-done-incorrectly-oklahoma/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/what-id-need-for-notarization-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/what-id-need-for-notarization-oklahoma/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/what-if-process-server-cant-find-person-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1805,15 +1829,15 @@
     },
     "/blog/what-is-remote-online-notarization-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/what-is-remote-online-notarization-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/what-makes-process-server-reliable-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/what-makes-process-server-reliable-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/what-proof-do-i-get-documents-served-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1823,9 +1847,9 @@
     },
     "/blog/what-questions-will-notary-ask-me-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-10-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/what-questions-will-notary-ask-me-oklahoma/page.tsx",
-      "fileMtime": "2026-10-09"
+      "fileMtime": "2026-12-21"
     },
     "/blog/what-to-bring-notary-appointment-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1835,21 +1859,21 @@
     },
     "/blog/what-to-do-when-served-papers-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/what-to-do-when-served-papers-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/blog/what-to-expect-hiring-process-server-client-faq-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-12-04",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/what-to-expect-hiring-process-server-client-faq-oklahoma/page.tsx",
-      "fileMtime": "2026-12-04"
+      "fileMtime": "2026-12-21"
     },
     "/blog/what-to-look-for-choosing-process-server-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/what-to-look-for-choosing-process-server-oklahoma/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/blog/workers-comp-subpoena-service": {
       "datePublished": "2025-03-01",
@@ -1859,21 +1883,21 @@
     },
     "/blog/writ-garnishment-execution-service-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-12-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/blog/writ-garnishment-execution-service-oklahoma/page.tsx",
-      "fileMtime": "2026-12-15"
+      "fileMtime": "2026-12-21"
     },
     "/broken-arrow-process-server": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/broken-arrow-process-server/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/can-process-server-serve-on-sunday": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/can-process-server-serve-on-sunday/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/card/calendar": {
       "datePublished": "2025-03-01",
@@ -1895,9 +1919,9 @@
     },
     "/contact": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/contact/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/cost-calculator": {
       "datePublished": "2025-03-01",
@@ -1907,351 +1931,351 @@
     },
     "/counties/adair-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/adair-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/atoka-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/atoka-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/beckham-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/beckham-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/blaine-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/blaine-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/bryan-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/bryan-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/caddo-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/caddo-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/canadian-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/canadian-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/carter-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/carter-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/cherokee-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/cherokee-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/choctaw-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/choctaw-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/cimarron-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/cimarron-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/cleveland-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/cleveland-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/comanche-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/comanche-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/craig-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/craig-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/creek-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-08-22",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/creek-county/page.tsx",
-      "fileMtime": "2026-08-22"
+      "fileMtime": "2026-12-21"
     },
     "/counties/custer-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/custer-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/delaware-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/delaware-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/dewey-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/dewey-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/garfield-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/garfield-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/grady-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/grady-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/hughes-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/hughes-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/jackson-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/jackson-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/kay-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/kay-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/kiowa-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/kiowa-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/leflore-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/leflore-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/lincoln-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/lincoln-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/logan-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/logan-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/love-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/love-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/marshall-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/marshall-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/mayes-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/mayes-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/mcclain-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/mcclain-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/mccurtain-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/mccurtain-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/mcintosh-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/mcintosh-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/murray-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/murray-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/muskogee-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/muskogee-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/noble-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/noble-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/nowata-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/nowata-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/okfuskee-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/okfuskee-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/oklahoma-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/oklahoma-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/okmulgee-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/okmulgee-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/osage-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/osage-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/ottawa-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/ottawa-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/payne-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/payne-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/pittsburg-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/pittsburg-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/pontotoc-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/pontotoc-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/pottawatomie-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/pottawatomie-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/pushmataha-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/pushmataha-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/rogers-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/rogers-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/seminole-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/seminole-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/sequoyah-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/sequoyah-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/stephens-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/stephens-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/texas-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/texas-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/tulsa-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/tulsa-county/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/counties/wagoner-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/wagoner-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/washington-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/washington-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/counties/woodward-county": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/counties/woodward-county/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/courthouse-filing-services": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/courthouse-filing-services/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/divorce-paper-service": {
       "datePublished": "2025-03-01",
@@ -2267,39 +2291,39 @@
     },
     "/gps-tracked-process-serving": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/gps-tracked-process-serving/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/guides/attorney-guide": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/guides/attorney-guide/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/guides/mcgirt-v-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/guides/mcgirt-v-oklahoma/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/guides/military-base-service": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/guides/military-base-service/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/guides": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/guides/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/guides/rural-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/guides/rural-oklahoma/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/high-profile-service-protocols-tulsa": {
       "datePublished": "2025-03-01",
@@ -2315,15 +2339,15 @@
     },
     "/how-long-does-process-serving-take": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/how-long-does-process-serving-take/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/how-much-does-process-server-cost": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/how-much-does-process-server-cost/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/immigration-document-notary-oklahoma": {
       "datePublished": "2025-03-01",
@@ -2339,15 +2363,15 @@
     },
     "/law-firm-services": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-09-18",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/law-firm-services/page.tsx",
-      "fileMtime": "2026-09-18"
+      "fileMtime": "2026-12-21"
     },
     "/leave-review": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/leave-review/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/legal-glossary": {
       "datePublished": "2025-03-01",
@@ -2357,9 +2381,9 @@
     },
     "/loan-signing-agent-tulsa": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/loan-signing-agent-tulsa/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/local-seo-marker": {
       "datePublished": "2025-03-01",
@@ -2369,51 +2393,51 @@
     },
     "/mobile-notary": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/mobile-notary/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/mobile-notary-broken-arrow": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/mobile-notary-broken-arrow/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/mobile-notary-edmond": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/mobile-notary-edmond/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/mobile-notary-lawton": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/mobile-notary-lawton/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/mobile-notary-norman": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/mobile-notary-norman/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/mobile-notary-oklahoma-city": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/mobile-notary-oklahoma-city/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/mobile-notary-tulsa": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-10-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/mobile-notary-tulsa/page.tsx",
-      "fileMtime": "2026-10-09"
+      "fileMtime": "2026-12-21"
     },
     "/mobile-notary-vs-bank": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/mobile-notary-vs-bank/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/multi-search-marker": {
       "datePublished": "2025-03-01",
@@ -2435,15 +2459,15 @@
     },
     "/notary/joseph": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/notary/joseph/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/notary": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/notary/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/notary/tulsa-county": {
       "datePublished": "2025-03-01",
@@ -2507,27 +2531,27 @@
     },
     "/oklahoma-process-server-faq": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/oklahoma-process-server-faq/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/oklahoma-process-server-laws": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/oklahoma-process-server-laws/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/oklahoma-process-server-pricing": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/oklahoma-process-server-pricing/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/oklahoma-process-server-technology": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/oklahoma-process-server-technology/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/oklahoma-process-serving-costs-comparison": {
       "datePublished": "2025-03-01",
@@ -2537,9 +2561,9 @@
     },
     "/oklahoma-process-serving-laws-simplified": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/oklahoma-process-serving-laws-simplified/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/oklahoma-vs-texas-process-server": {
       "datePublished": "2025-03-01",
@@ -2549,15 +2573,15 @@
     },
     "/out-of-state-subpoena": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/out-of-state-subpoena/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/pdf-tools": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/pdf-tools/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/performance-marker": {
       "datePublished": "2025-03-01",
@@ -2573,9 +2597,9 @@
     },
     "/power-of-attorney-notary-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-09-18",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/power-of-attorney-notary-oklahoma/page.tsx",
-      "fileMtime": "2026-09-18"
+      "fileMtime": "2026-12-21"
     },
     "/privacy-policy": {
       "datePublished": "2025-03-01",
@@ -2585,9 +2609,9 @@
     },
     "/process-server-business-startup-guide": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/process-server-business-startup-guide/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/process-server-equipment-checklist": {
       "datePublished": "2025-03-01",
@@ -2597,15 +2621,15 @@
     },
     "/process-server-marketing-guide": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/process-server-marketing-guide/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/process-server-near-me": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/process-server-near-me/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/process-server-safety-guide-oklahoma": {
       "datePublished": "2025-03-01",
@@ -2621,39 +2645,39 @@
     },
     "/process-server-vs-certified-mail": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/process-server-vs-certified-mail/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/process-server-vs-sheriff": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/process-server-vs-sheriff/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/process-serving-for-debt-collection": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/process-serving-for-debt-collection/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/process-serving-for-insurance-companies": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/process-serving-for-insurance-companies/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/process-serving-for-lenders": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/process-serving-for-lenders/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/process-serving-for-property-managers": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/process-serving-for-property-managers/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/process-serving-mistakes-guide": {
       "datePublished": "2025-03-01",
@@ -2663,15 +2687,15 @@
     },
     "/process-serving-statistics-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/process-serving-statistics-oklahoma/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/protective-order-service": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/protective-order-service/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/real-estate-notary": {
       "datePublished": "2025-03-01",
@@ -2693,9 +2717,9 @@
     },
     "/resources/attorneys-guide-hiring-process-server": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/resources/attorneys-guide-hiring-process-server/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/resources/become-process-server-oklahoma": {
       "datePublished": "2025-03-01",
@@ -2753,9 +2777,9 @@
     },
     "/reviews": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/reviews/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/reviews/phone": {
       "datePublished": "2025-03-01",
@@ -2777,9 +2801,9 @@
     },
     "/rush-vs-standard-vs-same-day-service": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/rush-vs-standard-vs-same-day-service/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/security-policy": {
       "datePublished": "2025-03-01",
@@ -2789,9 +2813,9 @@
     },
     "/seo/what-is-a-process-server": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/seo/what-is-a-process-server/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/serve-business-corporation-oklahoma": {
       "datePublished": "2025-03-01",
@@ -2801,63 +2825,63 @@
     },
     "/service-areas/ada": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/ada/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/altus": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/altus/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/ardmore": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/ardmore/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/atoka": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/atoka/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/bartlesville": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/bartlesville/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/bethany": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/bethany/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/bixby": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/bixby/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/bristow": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/bristow/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/broken-arrow": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/broken-arrow/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/broken-bow": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/broken-bow/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/catoosa": {
       "datePublished": "2025-03-01",
@@ -2867,81 +2891,81 @@
     },
     "/service-areas/chickasha": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/chickasha/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/choctaw": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/choctaw/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/claremore": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/claremore/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/collinsville": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/collinsville/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/coweta": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/coweta/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/durant": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/durant/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/edmond": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/edmond/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/el-reno": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/el-reno/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/elk-city": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/elk-city/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/enid": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/enid/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/glenpool": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/glenpool/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/guthrie": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/guthrie/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/guymon": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/guymon/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/jenks": {
       "datePublished": "2025-03-01",
@@ -2951,69 +2975,69 @@
     },
     "/service-areas/kellyville": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-09-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/kellyville/page.tsx",
-      "fileMtime": "2026-09-15"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/kiefer": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-09-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/kiefer/page.tsx",
-      "fileMtime": "2026-09-15"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/lawton": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/lawton/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/mcalester": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/mcalester/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/miami": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/miami/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/midwest-city": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/midwest-city/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/moore": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/moore/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/mounds": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/mounds/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/muskogee": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/muskogee/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/mustang": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/mustang/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/norman": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/norman/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/nowata": {
       "datePublished": "2025-03-01",
@@ -3023,111 +3047,111 @@
     },
     "/service-areas/oklahoma-city": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/oklahoma-city/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/okmulgee": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/okmulgee/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/owasso": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/owasso/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/pauls-valley": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/pauls-valley/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/pawhuska": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/pawhuska/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/ponca-city": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/ponca-city/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/poteau": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/poteau/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/pryor": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/pryor/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/sallisaw": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/sallisaw/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/sand-springs": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/sand-springs/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/sapulpa": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-09-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/sapulpa/page.tsx",
-      "fileMtime": "2026-09-15"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/shawnee": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/shawnee/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/skiatook": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/skiatook/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/stillwater": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/stillwater/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/sulphur": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/sulphur/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/tahlequah": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/tahlequah/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/vinita": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/vinita/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-areas/wagoner": {
       "datePublished": "2025-03-01",
@@ -3137,9 +3161,9 @@
     },
     "/service-areas/yukon": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/service-areas/yukon/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/service-checker": {
       "datePublished": "2025-03-01",
@@ -3155,15 +3179,15 @@
     },
     "/serving-legal-papers-on-tribal-land": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/serving-legal-papers-on-tribal-land/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/small-claims-process-serving": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/small-claims-process-serving/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     },
     "/subpoena-service-oklahoma": {
       "datePublished": "2025-03-01",
@@ -3179,15 +3203,15 @@
     },
     "/title-company-notary-services": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/title-company-notary-services/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/tulsa-process-server-faq": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/tulsa-process-server-faq/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/types-of-service-process-oklahoma": {
       "datePublished": "2025-03-01",
@@ -3197,9 +3221,9 @@
     },
     "/virtual-assistant-services": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-09-18",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/virtual-assistant-services/page.tsx",
-      "fileMtime": "2026-09-18"
+      "fileMtime": "2026-12-21"
     },
     "/voice-search-marker": {
       "datePublished": "2025-03-01",
@@ -3209,9 +3233,9 @@
     },
     "/wedding-officiant": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/wedding-officiant/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/weekend-emergency": {
       "datePublished": "2025-03-01",
@@ -3221,21 +3245,21 @@
     },
     "/what-happens-if-someone-refuses-service": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/what-happens-if-someone-refuses-service/page.tsx",
-      "fileMtime": "2026-07-09"
+      "fileMtime": "2026-12-21"
     },
     "/what-to-bring": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-15",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/what-to-bring/page.tsx",
-      "fileMtime": "2026-11-15"
+      "fileMtime": "2026-12-21"
     },
     "/why-choose-us": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-11-06",
+      "dateModified": "2026-12-21",
       "sourceFile": "app/why-choose-us/page.tsx",
-      "fileMtime": "2026-11-06"
+      "fileMtime": "2026-12-21"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "description": "Machine-readable AI search corpus for Just Legal Solutions (Tulsa, Oklahoma process server). Index of all AI-facing data files.",
   "url": "https://justlegalsolutions.org/ai-search/",
-  "generated": "2026-12-21T05:13:30.648Z",
+  "generated": "2026-12-21T05:14:40.860Z",
   "files": [
     {
       "name": "answers.txt",
