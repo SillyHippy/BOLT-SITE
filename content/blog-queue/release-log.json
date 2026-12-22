@@ -6734,6 +6734,44 @@
       },
       "warnings": [],
       "mode": "published"
+    },
+    {
+      "slug": "serve-legal-papers-hospital-oklahoma",
+      "title": "Serving Legal Papers at an Oklahoma Hospital",
+      "category": "Process Serving",
+      "releasedAt": "2026-12-22T20:38:38.668Z",
+      "releaseDate": "2026-12-22",
+      "quality": {
+        "words": 3446,
+        "headings": 24,
+        "paragraphs": 33
+      },
+      "images": {
+        "referenced": [],
+        "copiedBySlugCount": 0
+      },
+      "warnings": [],
+      "mode": "published"
+    },
+    {
+      "slug": "serve-incarcerated-person-oklahoma",
+      "title": "Serving Papers on an Oklahoma Incarcerated Person",
+      "category": "Process Serving",
+      "releasedAt": "2026-12-22T20:38:38.670Z",
+      "releaseDate": "2026-12-22",
+      "quality": {
+        "words": 3077,
+        "headings": 17,
+        "paragraphs": 31
+      },
+      "images": {
+        "referenced": [],
+        "copiedBySlugCount": 0
+      },
+      "warnings": [
+        "FAQ answers short: 1 answers under 20 words"
+      ],
+      "mode": "published"
     }
   ],
   "failures": [
@@ -12584,6 +12622,19 @@
       ],
       "warnings": [],
       "checkedAt": "2026-12-17T19:36:55.406Z"
+    },
+    {
+      "slug": "serve-divorce-papers-spouse-moves-oklahoma-counties",
+      "title": "Serving Divorce Papers When a Spouse Moves Between Oklahoma Counties",
+      "category": "Process Serving",
+      "failedChecks": [
+        "SEO/schema: Missing metadata.keywords",
+        "SEO/schema: Missing metadata.robots",
+        "SEO/schema: Missing EEAT trust phrase about Oklahoma Title 12 O.S. 158.1.",
+        "SEO/schema: Missing EEAT geography/experience proof for all 77 Oklahoma counties."
+      ],
+      "warnings": [],
+      "checkedAt": "2026-12-22T20:38:38.651Z"
     }
   ]
 }
