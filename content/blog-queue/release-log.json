@@ -6772,6 +6772,42 @@
         "FAQ answers short: 1 answers under 20 words"
       ],
       "mode": "published"
+    },
+    {
+      "slug": "serve-defendant-hotel-oklahoma",
+      "title": "Serving a Defendant at an Oklahoma Hotel or Short-Term Rental",
+      "category": "Process Serving",
+      "releasedAt": "2026-12-24T20:30:49.035Z",
+      "releaseDate": "2026-12-24",
+      "quality": {
+        "words": 2788,
+        "headings": 16,
+        "paragraphs": 28
+      },
+      "images": {
+        "referenced": [],
+        "copiedBySlugCount": 0
+      },
+      "warnings": [],
+      "mode": "published"
+    },
+    {
+      "slug": "serve-registered-agent-oklahoma",
+      "title": "How to Serve a Business Registered Agent in Oklahoma",
+      "category": "Process Serving",
+      "releasedAt": "2026-12-24T20:30:49.037Z",
+      "releaseDate": "2026-12-24",
+      "quality": {
+        "words": 2968,
+        "headings": 16,
+        "paragraphs": 30
+      },
+      "images": {
+        "referenced": [],
+        "copiedBySlugCount": 0
+      },
+      "warnings": [],
+      "mode": "published"
     }
   ],
   "failures": [
@@ -12635,6 +12671,19 @@
       ],
       "warnings": [],
       "checkedAt": "2026-12-22T20:38:38.651Z"
+    },
+    {
+      "slug": "serve-divorce-papers-spouse-moves-oklahoma-counties",
+      "title": "Serving Divorce Papers When a Spouse Moves Between Oklahoma Counties",
+      "category": "Process Serving",
+      "failedChecks": [
+        "SEO/schema: Missing metadata.keywords",
+        "SEO/schema: Missing metadata.robots",
+        "SEO/schema: Missing EEAT trust phrase about Oklahoma Title 12 O.S. 158.1.",
+        "SEO/schema: Missing EEAT geography/experience proof for all 77 Oklahoma counties."
+      ],
+      "warnings": [],
+      "checkedAt": "2026-12-24T20:30:49.020Z"
     }
   ]
 }
