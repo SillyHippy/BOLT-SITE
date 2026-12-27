@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:41:46.201Z",
+  "generatedAt": "2026-12-27T16:51:23.721Z",
   "siteContentReviewDate": "2026-12-27",
   "defaultDatePublished": "2025-03-01",
   "pages": {
@@ -608,12 +608,6 @@
       "dateModified": "2026-11-15",
       "sourceFile": "app/blog/cloud-based-case-management-process-servers-oklahoma/page.tsx",
       "fileMtime": "2026-11-15"
-    },
-    "/blog/common-process-serving-mistakes-oklahoma": {
-      "datePublished": "2025-03-01",
-      "dateModified": "2026-12-21",
-      "sourceFile": "app/blog/common-process-serving-mistakes-oklahoma/page.tsx",
-      "fileMtime": "2026-12-21"
     },
     "/blog/complete-guide-to-hiring-process-server-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1601,9 +1595,9 @@
     },
     "/blog/serve-papers-sunday-oklahoma": {
       "datePublished": "2025-03-01",
-      "dateModified": "2026-12-21",
+      "dateModified": "2026-12-27",
       "sourceFile": "app/blog/serve-papers-sunday-oklahoma/page.tsx",
-      "fileMtime": "2026-12-21"
+      "fileMtime": "2026-12-27"
     },
     "/blog/serve-registered-agent-oklahoma": {
       "datePublished": "2025-03-01",
@@ -1652,12 +1646,6 @@
       "dateModified": "2026-12-21",
       "sourceFile": "app/blog/skip-tracing-oklahoma-guide/page.tsx",
       "fileMtime": "2026-12-21"
-    },
-    "/blog/skip-tracing-success-story-tulsa-case-study": {
-      "datePublished": "2025-03-01",
-      "dateModified": "2026-07-14",
-      "sourceFile": "app/blog/skip-tracing-success-story-tulsa-case-study/page.tsx",
-      "fileMtime": "2026-07-14"
     },
     "/blog/skip-tracing-technology-process-serving": {
       "datePublished": "2025-03-01",
@@ -1875,12 +1863,6 @@
       "sourceFile": "app/blog/writ-garnishment-execution-service-oklahoma/page.tsx",
       "fileMtime": "2026-12-21"
     },
-    "/broken-arrow-process-server": {
-      "datePublished": "2025-03-01",
-      "dateModified": "2026-12-21",
-      "sourceFile": "app/broken-arrow-process-server/page.tsx",
-      "fileMtime": "2026-12-21"
-    },
     "/can-process-server-serve-on-sunday": {
       "datePublished": "2025-03-01",
       "dateModified": "2026-12-21",
@@ -1898,12 +1880,6 @@
       "dateModified": "2026-09-18",
       "sourceFile": "app/card/page.tsx",
       "fileMtime": "2026-09-18"
-    },
-    "/competitor-analysis": {
-      "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
-      "sourceFile": "app/competitor-analysis/page.tsx",
-      "fileMtime": "2026-07-09"
     },
     "/contact": {
       "datePublished": "2025-03-01",
@@ -2523,23 +2499,11 @@
       "sourceFile": "app/oklahoma-process-server-technology/page.tsx",
       "fileMtime": "2026-12-27"
     },
-    "/oklahoma-process-serving-costs-comparison": {
-      "datePublished": "2025-03-01",
-      "dateModified": "2026-12-27",
-      "sourceFile": "app/oklahoma-process-serving-costs-comparison/page.tsx",
-      "fileMtime": "2026-12-27"
-    },
     "/oklahoma-process-serving-laws-simplified": {
       "datePublished": "2025-03-01",
       "dateModified": "2026-12-21",
       "sourceFile": "app/oklahoma-process-serving-laws-simplified/page.tsx",
       "fileMtime": "2026-12-21"
-    },
-    "/oklahoma-vs-texas-process-server": {
-      "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
-      "sourceFile": "app/oklahoma-vs-texas-process-server/page.tsx",
-      "fileMtime": "2026-07-09"
     },
     "/out-of-state-subpoena": {
       "datePublished": "2025-03-01",
