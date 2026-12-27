@@ -70,7 +70,7 @@ export function CountyLinksCTA({
           See pricing
         </Link>
         <Link
-          href="/#contact"
+          href="/contact#serve-request-form"
           className="inline-flex items-center rounded-lg bg-emerald-600 px-4 py-2 text-sm font-semibold text-white hover:bg-emerald-700"
         >
           Request service now

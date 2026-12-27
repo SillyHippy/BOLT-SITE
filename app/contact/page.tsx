@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { Shield, Star, Clock, Phone, Mail, MapPin, ArrowRight } from 'lucide-react';
 import { Navbar } from '@/components/ui/navbar';
 import { Footer } from '@/components/ui/footer';
+import { ServeRequestForm } from '@/components/ui/serve-request-form';
 import EnhancedBreadcrumbSchema from '@/components/ui/enhanced-breadcrumb-schema';
 import AIVoiceSupremacy from '@/components/ui/ai-voice-supremacy';
 import LocalPromoBanner from '@/components/ui/local-promo-banner';
@@ -198,7 +199,14 @@ export default function ContactPage() {
             </div>
           </div>
         </section>
-        
+
+        {/* Serve Request Form — inline on the contact page (moved out of the footer) */}
+        <section className="max-w-4xl mx-auto px-4 mt-10">
+          <h2 className="text-2xl md:text-3xl font-bold text-blue-900 text-center mb-2">Serve Request Form</h2>
+          <p className="text-gray-600 text-center mb-6">Send the job details and documents right here. No account or login needed.</p>
+          <ServeRequestForm />
+        </section>
+
         <section className="max-w-4xl bg-white rounded-2xl shadow-xl p-8 my-12 mx-4 md:mx-auto border border-gray-100">
           {/* Clean badge grid */}
           <div className="flex flex-wrap justify-center items-center gap-6 mb-8">

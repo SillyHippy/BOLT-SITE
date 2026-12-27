@@ -568,7 +568,7 @@ export default function PricingPage() {
             </p>
 
             <div className="text-center mt-10">
-              <a href="#contact" className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 text-lg">
+              <a href="/contact#serve-request-form" className="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-700 text-white font-semibold px-8 py-4 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 text-lg">
                 <Phone className="h-5 w-5" />
                 Get a Free Quote
                 <ArrowRight className="h-5 w-5" />

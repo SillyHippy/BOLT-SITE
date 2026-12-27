@@ -102,7 +102,7 @@ export default function SubmitAJobPage() {
               Prefer phone? Call or text <a href="tel:5393676832" className="underline hover:text-white">(539) 367-6832</a>.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
-              <a href="#contact" className="inline-flex items-center justify-center bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 rounded-lg font-semibold transition-colors">
+              <a href="/contact#serve-request-form" className="inline-flex items-center justify-center bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 rounded-lg font-semibold transition-colors">
                 Open the Serve Request Form
               </a>
               <a href="tel:5393676832" className="inline-flex items-center justify-center border-2 border-white hover:bg-white hover:text-blue-900 text-white px-8 py-4 rounded-lg font-semibold transition-colors">
@@ -146,8 +146,8 @@ export default function SubmitAJobPage() {
         <div className="container mx-auto px-4 max-w-4xl">
           <div className="bg-blue-50 border border-blue-200 rounded-lg p-5 mb-2">
             <p className="text-gray-800">
-              The Serve Request Form is at the bottom of this page{' '}
-              <a href="#contact" className="text-blue-700 hover:text-blue-900 underline font-medium">— jump to it now</a>.
+              The Serve Request Form is on our contact page{' '}
+              <a href="/contact#serve-request-form" className="text-blue-700 hover:text-blue-900 underline font-medium">— open it now</a>.
               This is a <strong>service request</strong>, not a login. Required fields are marked.
               If upload fails, email the packet to <a href="mailto:info@justlegalsolutions.org" className="text-blue-700 hover:text-blue-900 underline">info@justlegalsolutions.org</a> with the case number in the subject.
             </p>
@@ -242,8 +242,8 @@ export default function SubmitAJobPage() {
       <section className="py-14 bg-blue-900 text-white">
         <div className="container mx-auto px-4 text-center">
           <h2 className="text-3xl font-bold mb-4">Ready to Send the Job?</h2>
-          <p className="text-xl text-blue-100 mb-8">The Serve Request Form is directly below this section.</p>
-          <a href="#contact" className="inline-flex items-center justify-center bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 rounded-lg font-semibold transition-colors">
+          <p className="text-xl text-blue-100 mb-8">Open the Serve Request Form on our contact page.</p>
+          <a href="/contact#serve-request-form" className="inline-flex items-center justify-center bg-orange-500 hover:bg-orange-600 text-white px-8 py-4 rounded-lg font-semibold transition-colors">
             Open the Serve Request Form
           </a>
           <p className="text-blue-200 mt-6 text-sm">

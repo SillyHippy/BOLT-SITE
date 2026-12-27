@@ -188,7 +188,7 @@ export default function WhyChooseUs() {
               
               <div className="flex flex-wrap justify-center gap-4">
                 <a 
-                  href="#contact" 
+                  href="/contact#serve-request-form" 
                   className="inline-flex items-center gap-2 rounded-lg bg-white px-8 py-4 text-lg font-bold text-blue-900 shadow-lg transition-all duration-300 hover:-translate-y-0.5 hover:bg-blue-50"
                 >
                   Get Started Today
@@ -358,7 +358,7 @@ export default function WhyChooseUs() {
               </p>
               <div className="flex flex-wrap justify-center gap-4">
                 <a 
-                  href="#contact" 
+                  href="/contact#serve-request-form" 
                   className="ui-btn-primary px-8 py-4 text-lg font-bold"
                 >
                   Request a Free Quote
