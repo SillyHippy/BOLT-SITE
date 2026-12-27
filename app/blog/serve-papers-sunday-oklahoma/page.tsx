@@ -463,7 +463,7 @@ export default function BlogPost() {
             </li>
             <li>
               <Link
-                href="/blog/how-long-does-process-serving-take"
+                href="/blog/how-long-does-process-serving-take-oklahoma"
                 className="text-blue-600 hover:underline"
               >
                 How Long Does Process Serving Take in Oklahoma?

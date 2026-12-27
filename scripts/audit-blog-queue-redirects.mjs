@@ -27,6 +27,7 @@ const MANUAL_SLUG_TARGETS = {
   'understanding-proof-of-service-oklahoma': '/blog/proof-of-service-oklahoma-guide',
   'tulsa-county-court-filing-guide': '/blog/tulsa-court-filing-guide',
   'skip-tracing-technology-process-serving': '/blog/skip-tracing-oklahoma-guide',
+  'skip-tracing-bad-address-oklahoma-process-serving': '/blog/skip-tracing-oklahoma-guide',
   'process-server-vs-sheriff-oklahoma': '/process-server-vs-sheriff',
   'scale-solo-practice-virtual-support-oklahoma': '/blog/virtual-assistants-court-filing-efiling-support-oklahoma',
   'how-long-to-respond-lawsuit-oklahoma': '/blog/how-long-respond-lawsuit-oklahoma',
