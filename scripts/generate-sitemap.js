@@ -101,6 +101,7 @@ function generateSitemap() {
     '/how-much-does-process-server-cost',
     '/oklahoma-process-server-pricing',
     '/cost-calculator',
+    '/legal-glossary', // 301 → /glossary
     '/oklahoma-tools/process-serving-cost-estimator',
     '/oklahoma-tools/rush-emergency-cost-calculator',
     '/index.html', // Redirects to /
@@ -346,7 +347,6 @@ function generateSitemap() {
     // Phase 3 — Content Expansion
     '/types-of-service-process-oklahoma',
     '/serve-business-corporation-oklahoma',
-    '/legal-glossary',
 
     // Phase 2 — Resource Landing Pages
     '/resources/oklahoma-service-of-process-reference',
