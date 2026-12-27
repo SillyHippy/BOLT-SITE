@@ -2602,7 +2602,7 @@ export default function WhatIsAProcessServerPage() {
               <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-8 text-center voice-optimized">Transparent Pricing Structure and Payment Options</h2>
 
               <div className="text-center mb-6">
-                <p className="text-gray-700 mb-4">Need detailed pricing information? <Link href="/oklahoma-process-server-pricing" className="text-blue-600 hover:underline font-medium">View our complete pricing guide →</Link></p>
+                <p className="text-gray-700 mb-4">Need detailed pricing information? <Link href="/blog/process-serving-cost-guide-oklahoma" className="text-blue-600 hover:underline font-medium">View our complete pricing guide →</Link></p>
               </div>
 
               <div className="grid lg:grid-cols-3 gap-8 mb-8">

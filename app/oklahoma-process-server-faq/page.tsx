@@ -750,7 +750,7 @@ export default function OklahomaProcessServerFAQ2026() {
                   Guides & Tutorials
                 </h3>
                 <ul className="space-y-3">
-                  <li><Link href="/oklahoma-process-server-pricing" className="text-blue-600 hover:underline">Oklahoma Process Server Pricing Guide</Link></li>
+                  <li><Link href="/blog/process-serving-cost-guide-oklahoma" className="text-blue-600 hover:underline">Oklahoma Process Server Pricing Guide</Link></li>
                   <li><Link href="/oklahoma-process-server-laws" className="text-blue-600 hover:underline">Oklahoma Process Server Laws & Requirements</Link></li>
                   <li><Link href="/oklahoma-process-server-best-practices-checklist" className="text-blue-600 hover:underline">Process Server Best Practices Checklist 2026</Link></li>
                   <li><Link href="/process-serving-mistakes-guide" className="text-blue-600 hover:underline">Top 10 Process Serving Mistakes to Avoid</Link></li>

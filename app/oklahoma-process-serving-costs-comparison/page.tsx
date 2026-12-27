@@ -278,7 +278,7 @@ export default function OklahomaProcessServingCostsComparison() {
         <section className="mb-8">
           <h2 className="text-3xl font-semibold mb-4">Related Resources</h2>
           <ul className="list-disc ml-6 mb-4">
-            <li><Link href="/oklahoma-process-server-pricing" className="text-blue-700 underline">Oklahoma Process Server Pricing Guide</Link></li>
+            <li><Link href="/blog/process-serving-cost-guide-oklahoma" className="text-blue-700 underline">Oklahoma Process Server Pricing Guide</Link></li>
             <li><Link href="/oklahoma-legal-service-areas" className="text-blue-700 underline">Oklahoma Legal Service Areas Coverage</Link></li>
             <li><Link href="/oklahoma-process-server-faq" className="text-blue-700 underline">Process Server FAQ</Link></li>
           </ul>

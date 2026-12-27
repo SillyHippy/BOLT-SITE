@@ -319,7 +319,7 @@ export default function WagonerCountyCountyPage() {
               <ul className="space-y-2">
                 <li><Link href="/oklahoma-process-server-faq" className="text-blue-600 hover:underline">Process Serving FAQ</Link></li>
                 <li><Link href="/oklahoma-process-server-laws" className="text-blue-600 hover:underline">Oklahoma Process Server Laws</Link></li>
-                <li><Link href="/oklahoma-process-server-pricing" className="text-blue-600 hover:underline">Pricing Guide</Link></li>
+                <li><Link href="/blog/process-serving-cost-guide-oklahoma" className="text-blue-600 hover:underline">Pricing Guide</Link></li>
               </ul>
             </div>
             <div>

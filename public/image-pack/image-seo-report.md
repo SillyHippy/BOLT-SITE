@@ -110,7 +110,7 @@ The following 11 priority pages were covered first:
 | 44 | `image-044-reviews-hero.png` | /reviews | hero | 1920x1080 | No | Satisfied client shaking hands with service provid... |
 | 45 | `image-045-oklahoma-process-server-faq-og.png` | /oklahoma-process-server-faq | og | 1200x630 | Yes | (decorative - empty) |
 | 46 | `image-046-oklahoma-process-server-laws-hero.png` | /oklahoma-process-server-laws | hero | 1920x1080 | No | Oklahoma State Capitol building exterior with dome... |
-| 47 | `image-047-oklahoma-process-server-pricing-og.png` | /oklahoma-process-server-pricing | og | 1200x630 | Yes | (decorative - empty) |
+| 47 | `image-047-oklahoma-process-server-pricing-og.png` | /blog/process-serving-cost-guide-oklahoma | og | 1200x630 | Yes | (decorative - empty) |
 | 48 | `image-048-law-firm-services-hero.png` | /law-firm-services | hero | 1920x1080 | No | Modern law firm conference room with glass table a... |
 | 49 | `image-049-virtual-assistant-services-og.png` | /virtual-assistant-services | og | 1200x630 | No | Modern professional home office with dual monitors... |
 | 50 | `image-050-payments-og.png` | /payments | og | 1200x630 | Yes | (decorative - empty) |
@@ -120,7 +120,7 @@ The following 11 priority pages were covered first:
 | 54 | `image-054-high-profile-service-protocols-tulsa-og.png` | /high-profile-service-protocols-tulsa | og | 1200x630 | No | Discreet professional process server at a corporat... |
 | 55 | `image-055-process-server-tulsa-guide-og.png` | /process-server-tulsa-guide | og | 1200x630 | Yes | (decorative - empty) |
 | 56 | `image-056-can-process-server-serve-on-sunday-og.png` | /can-process-server-serve-on-sunday | og | 1200x630 | No | Quiet Oklahoma residential neighborhood on a Sunda... |
-| 57 | `image-057-how-much-does-process-server-cost-og.png` | /how-much-does-process-server-cost | og | 1200x630 | Yes | (decorative - empty) |
+| 57 | `image-057-how-much-does-process-server-cost-og.png` | /blog/process-serving-cost-guide-oklahoma | og | 1200x630 | Yes | (decorative - empty) |
 | 58 | `image-058-skip-tracing-oklahoma-guide-og.png` | /skip-tracing-oklahoma-guide | og | 1200x630 | Yes | (decorative - empty) |
 | 59 | `image-059-broken-arrow-process-server-hero.png` | /broken-arrow-process-server | hero | 1920x1080 | No | Broken Arrow Oklahoma Rose District with historic ... |
 | 60 | `image-060-affidavit-of-service-og.png` | /affidavit-of-service | og | 1200x630 | Yes | (decorative - empty) |
@@ -142,7 +142,7 @@ The following 11 priority pages were covered first:
 | 76 | `image-076-ai-skip-tracing-guide-oklahoma-og.png` | /ai-skip-tracing-guide-oklahoma | og | 1200x630 | Yes | (decorative - empty) |
 | 77 | `image-077-guides-hero.png` | /guides | hero | 1920x1080 | No | Legal guidebooks and reference materials on librar... |
 | 78 | `image-078-resources-hero.png` | /resources | hero | 1920x1080 | No | Organized resource center with filing cabinets and... |
-| 79 | `image-079-cost-calculator-card.png` | /cost-calculator | card | 1200x800 | Yes | (decorative - empty) |
+| 79 | `image-079-cost-calculator-card.png` | /pricing | card | 1200x800 | Yes | (decorative - empty) |
 | 80 | `image-080-oklahoma-tools-hero.png` | /oklahoma-tools | hero | 1920x1080 | No | Legal tools arranged on workbench with magnifying ... |
 | 81 | `image-081-process-server-license-oklahoma-card.png` | /process-server-license-oklahoma | card | 1200x800 | Yes | (decorative - empty) |
 | 82 | `image-082-how-to-serve-legal-papers-oklahoma-og.png` | /how-to-serve-legal-papers-oklahoma | og | 1200x630 | Yes | (decorative - empty) |

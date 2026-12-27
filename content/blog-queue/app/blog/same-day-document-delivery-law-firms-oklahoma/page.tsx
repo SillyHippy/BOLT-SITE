@@ -371,7 +371,7 @@ export default function BlogPost() {
                 <h3 className="text-lg font-bold text-gray-900 group-hover:text-blue-700 transition-colors mb-2">Secure Document Handling & Privilege Protection</h3>
                 <p className="text-sm text-gray-600">HIPAA-compliant and privilege-protected document handling for Oklahoma legal professionals.</p>
               </Link>
-              <Link href="/blog/how-much-does-process-server-cost-oklahoma" className="group block bg-white p-6 rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-all hover:border-blue-300">
+              <Link href="/blog/process-serving-cost-guide-oklahoma" className="group block bg-white p-6 rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-all hover:border-blue-300">
                 <span className="text-xs font-semibold tracking-wider text-blue-600 uppercase mb-2 block">Pricing Guide</span>
                 <h3 className="text-lg font-bold text-gray-900 group-hover:text-blue-700 transition-colors mb-2">Process Server Costs in Oklahoma</h3>
                 <p className="text-sm text-gray-600">2026 pricing guide for process serving across all 77 Oklahoma counties.</p>

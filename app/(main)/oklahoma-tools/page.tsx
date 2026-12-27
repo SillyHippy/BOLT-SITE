@@ -33,10 +33,8 @@ export const metadata: Metadata = {
 const tools = [
   { href: '/oklahoma-tools/service-deadline-calculator', title: 'Service Deadline Calculator', desc: 'Calculate 180-day, 20-day answer & other critical Oklahoma deadlines with court holiday adjustments.', icon: '📅' },
   { href: '/oklahoma-tools/service-method-wizard', title: 'Service Method Wizard', desc: 'Answer 5 questions to get the right service method recommendation for your case.', icon: '🔮' },
-  { href: '/oklahoma-tools/process-serving-cost-estimator', title: 'Process Serving Cost Estimator', desc: 'Estimate process serving costs across all 77 Oklahoma counties based on service speed and conditions.', icon: '💰' },
   { href: '/oklahoma-tools/subpoena-witness-fee-calculator', title: 'Subpoena Witness Fee Calculator', desc: 'Calculate witness fees and mileage for Oklahoma subpoenas under 28A O.S. § 28-81.', icon: '⚖️' },
   { href: '/oklahoma-tools/e-service-validity-checker', title: 'E-Service Validity Checker', desc: 'Check if electronic service is valid for your Oklahoma case under 12 O.S. § 2004.5.', icon: '✅' },
-  { href: '/oklahoma-tools/rush-emergency-cost-calculator', title: 'Rush & Emergency Cost Calculator', desc: 'Compare rush, same-day, and emergency process serving costs in Oklahoma.', icon: '⚡' },
   { href: '/oklahoma-tools/publication-timeline-calculator', title: 'Publication Timeline Calculator', desc: 'Plan your service by publication schedule and estimate newspaper costs.', icon: '📰' },
   { href: '/oklahoma-tools/can-i-serve-my-own-papers', title: 'Can I Serve My Own Papers?', desc: 'Interactive decision tree to find out if you can serve your own legal papers in Oklahoma.', icon: '🤔' },
 ];

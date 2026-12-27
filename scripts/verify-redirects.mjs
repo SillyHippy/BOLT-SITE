@@ -100,7 +100,16 @@ async function main() {
   const compareRedirect = [
     { src: '/compare/process-server-vs-sheriff', dest: '/process-server-vs-sheriff' },
   ];
-  const toTest = [...malformed, ...literalMalformed, ...compareRedirect, ...bingCountyFails, ...sampleCounty];
+  const costConsolidation = [
+    { src: '/blog/how-much-does-process-server-cost-oklahoma', dest: '/blog/process-serving-cost-guide-oklahoma' },
+    { src: '/how-much-does-process-server-cost', dest: '/blog/process-serving-cost-guide-oklahoma' },
+    { src: '/oklahoma-process-server-pricing', dest: '/blog/process-serving-cost-guide-oklahoma' },
+    { src: '/how-much-process-server-cost', dest: '/blog/process-serving-cost-guide-oklahoma' },
+    { src: '/cost-calculator', dest: '/pricing' },
+    { src: '/oklahoma-tools/process-serving-cost-estimator', dest: '/pricing' },
+    { src: '/oklahoma-tools/rush-emergency-cost-calculator', dest: '/pricing' },
+  ];
+  const toTest = [...malformed, ...literalMalformed, ...compareRedirect, ...bingCountyFails, ...sampleCounty, ...costConsolidation];
 
   const results = [];
   for (const { src, dest } of toTest) {

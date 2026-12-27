@@ -96,6 +96,13 @@ function generateSitemap() {
     '/faq/', // Trailing slash variant
     '/services', // Redirects to /pricing
     '/services/', // Trailing slash variant
+    // 2026-12-27 cost-guide consolidation (301 → keeper /blog/process-serving-cost-guide-oklahoma or /pricing)
+    '/blog/how-much-does-process-server-cost-oklahoma',
+    '/how-much-does-process-server-cost',
+    '/oklahoma-process-server-pricing',
+    '/cost-calculator',
+    '/oklahoma-tools/process-serving-cost-estimator',
+    '/oklahoma-tools/rush-emergency-cost-calculator',
     '/index.html', // Redirects to /
     '/sitemap/', // Not needed in sitemap (has sitemap.xml)
     // Original SEO redirects
@@ -301,7 +308,6 @@ function generateSitemap() {
     '/oklahoma-case-law-service-process',
     '/oklahoma-electronic-service-guide',
     '/oklahoma-legal-service-areas',
-    '/oklahoma-process-server-pricing',
     '/oklahoma-process-server-technology',
     '/process-server-tulsa-guide',
     '/process-serving-mistakes-guide',
@@ -316,7 +322,6 @@ function generateSitemap() {
     '/guides/rural-oklahoma',
 
     // Blog / Informational Content Pages
-    '/how-much-does-process-server-cost',
     '/what-happens-if-someone-refuses-service',
     '/how-long-does-process-serving-take',
     '/can-process-server-serve-on-sunday',
@@ -365,10 +370,8 @@ function generateSitemap() {
     '/oklahoma-tools',
     '/oklahoma-tools/service-deadline-calculator',
     '/oklahoma-tools/service-method-wizard',
-    '/oklahoma-tools/process-serving-cost-estimator',
     '/oklahoma-tools/subpoena-witness-fee-calculator',
     '/oklahoma-tools/e-service-validity-checker',
-    '/oklahoma-tools/rush-emergency-cost-calculator',
     '/oklahoma-tools/publication-timeline-calculator',
     '/oklahoma-tools/can-i-serve-my-own-papers',
     '/learn',
@@ -497,7 +500,7 @@ function generateSitemap() {
       priority = '0.8';
       changefreq = 'monthly';
     } else if (['/about', '/affidavit-of-service', '/why-choose-us', '/payments', '/law-firm-services',
-      '/how-much-does-process-server-cost', '/what-happens-if-someone-refuses-service',
+      '/what-happens-if-someone-refuses-service',
       '/how-long-does-process-serving-take', '/can-process-server-serve-on-sunday',
       '/courier-services-tulsa', '/family-law-service-guide-tulsa', '/high-profile-service-protocols-tulsa',
       '/serving-legal-papers-on-tribal-land', '/ai-skip-tracing-guide-oklahoma', '/weekend-emergency',

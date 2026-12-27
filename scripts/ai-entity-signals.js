@@ -125,7 +125,7 @@ const topicalAuthority = {
       "authority": "expert",
       "content": [
         "/oklahoma-process-server-laws",
-        "/oklahoma-process-server-pricing",
+        "/blog/process-serving-cost-guide-oklahoma",
         "/oklahoma-process-server-faq-2025"
       ]
     },

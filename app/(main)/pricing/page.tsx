@@ -873,7 +873,7 @@ export default function PricingPage() {
           <div className="max-w-4xl mx-auto">
             <h2 className="text-2xl font-bold text-center mb-8 text-blue-900">Related Pricing & Service Resources</h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <Link href="/oklahoma-process-server-pricing" className="block p-4 bg-gray-50 rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition-all">
+              <Link href="/blog/process-serving-cost-guide-oklahoma" className="block p-4 bg-gray-50 rounded-lg border border-gray-200 hover:border-blue-300 hover:shadow-md transition-all">
                 <h3 className="font-semibold text-blue-800">Oklahoma Process Server Pricing Guide</h3>
                 <p className="text-sm text-gray-600 mt-1">Detailed breakdown of process serving costs across Oklahoma</p>
               </Link>

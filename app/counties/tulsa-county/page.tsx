@@ -299,7 +299,7 @@ export default function TulsaCountyProcessServer() {
                     Tulsa County stands as Oklahoma&apos;s most populous and economically significant county, serving as the heart of the state&apos;s energy industry and second-largest metropolitan area. From the Oil Capital of the World in <Link href="/tulsa-process-server" className="text-blue-600 hover:text-blue-800 underline">Tulsa</Link> to the fastest-growing suburbs like <Link href="/service-areas/broken-arrow" className="text-blue-600 hover:text-blue-800 underline">Broken Arrow</Link> and <Link href="/service-areas/owasso" className="text-blue-600 hover:text-blue-800 underline">Owasso</Link>, our county encompasses diverse communities with sophisticated legal needs.
                   </p>
                   <p>
-                    Our process serving team provides comprehensive coverage throughout all of Tulsa County&apos;s incorporated cities and unincorporated areas. We understand the unique characteristics of each community, from urban Tulsa&apos;s complex business district to the suburban neighborhoods of <Link href="/service-areas/bixby" className="text-blue-600 hover:text-blue-800 underline">Bixby</Link> and <Link href="/service-areas/jenks" className="text-blue-600 hover:text-blue-800 underline">Jenks</Link>, ensuring professional service regardless of location. Learn more about our <Link href="/oklahoma-process-server-technology" className="text-blue-600 hover:text-blue-800 underline">advanced GPS tracking technology</Link> and <Link href="/oklahoma-process-server-pricing" className="text-blue-600 hover:text-blue-800 underline">transparent pricing structure</Link>.
+                    Our process serving team provides comprehensive coverage throughout all of Tulsa County&apos;s incorporated cities and unincorporated areas. We understand the unique characteristics of each community, from urban Tulsa&apos;s complex business district to the suburban neighborhoods of <Link href="/service-areas/bixby" className="text-blue-600 hover:text-blue-800 underline">Bixby</Link> and <Link href="/service-areas/jenks" className="text-blue-600 hover:text-blue-800 underline">Jenks</Link>, ensuring professional service regardless of location. Learn more about our <Link href="/oklahoma-process-server-technology" className="text-blue-600 hover:text-blue-800 underline">advanced GPS tracking technology</Link> and <Link href="/blog/process-serving-cost-guide-oklahoma" className="text-blue-600 hover:text-blue-800 underline">transparent pricing structure</Link>.
                   </p>
                 </div>
               </div>
@@ -851,7 +851,7 @@ export default function TulsaCountyProcessServer() {
                   Professional Resources
                 </h3>
                 <div className="space-y-3">
-                  <Link href="/oklahoma-process-server-pricing" className="block text-blue-600 hover:text-blue-800 font-medium">
+                  <Link href="/blog/process-serving-cost-guide-oklahoma" className="block text-blue-600 hover:text-blue-800 font-medium">
                     Pricing & Service Options
                   </Link>
                   <Link href="/oklahoma-process-server-technology" className="block text-blue-600 hover:text-blue-800 font-medium">
@@ -1632,7 +1632,7 @@ export default function TulsaCountyProcessServer() {
                     <Link href="/oklahoma-process-server-technology" className="block text-blue-600 hover:text-blue-800 text-sm underline">
                       Technology & GPS Tracking
                     </Link>
-                    <Link href="/oklahoma-process-server-pricing" className="block text-blue-600 hover:text-blue-800 text-sm underline">
+                    <Link href="/blog/process-serving-cost-guide-oklahoma" className="block text-blue-600 hover:text-blue-800 text-sm underline">
                       Pricing & Service Options
                     </Link>
                     <Link href="/ai-skip-tracing-guide-oklahoma" className="block text-blue-600 hover:text-blue-800 text-sm underline">

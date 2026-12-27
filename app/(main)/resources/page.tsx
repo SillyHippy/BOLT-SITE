@@ -173,7 +173,7 @@ const ResourcesPage = () => {
     },
     {
       title: "Oklahoma Process Server Pricing",
-      url: "/oklahoma-process-server-pricing",
+      url: "/blog/process-serving-cost-guide-oklahoma",
       preview: "Transparent pricing guide for process serving across Oklahoma—standard, rush, same-day, and stakeout rates for all 77 counties."
     },
     {

@@ -295,7 +295,7 @@ const ToolsPage = () => {
             </Link>
 
             <Link
-              href="/oklahoma-process-server-pricing"
+              href="/blog/process-serving-cost-guide-oklahoma"
               className="block bg-white p-6 rounded-lg shadow-md hover:shadow-xl transition-shadow group"
             >
               <h3 className="font-semibold text-xl mb-2 text-blue-800 group-hover:text-blue-600 transition-colors">

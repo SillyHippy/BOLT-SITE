@@ -131,6 +131,20 @@
 # ── 3b. Pricing page consolidation (legacy duplicates) ───────
 /oklahoma-process-serving-costs-comparison /pricing 301
 
+# ── 3c. Cost-guide consolidation 2026-12-27 — ONE cost guide (keeper: /blog/process-serving-cost-guide-oklahoma) ──
+/blog/how-much-does-process-server-cost-oklahoma /blog/process-serving-cost-guide-oklahoma 301
+/how-much-does-process-server-cost /blog/process-serving-cost-guide-oklahoma 301
+/oklahoma-process-server-pricing /blog/process-serving-cost-guide-oklahoma 301
+/cost-calculator /pricing 301
+/oklahoma-tools/process-serving-cost-estimator /pricing 301
+/oklahoma-tools/rush-emergency-cost-calculator /pricing 301
+/blog/how-much-does-process-server-cost-oklahoma/ /blog/process-serving-cost-guide-oklahoma 301
+/how-much-does-process-server-cost/ /blog/process-serving-cost-guide-oklahoma 301
+/oklahoma-process-server-pricing/ /blog/process-serving-cost-guide-oklahoma 301
+/cost-calculator/ /pricing 301
+/oklahoma-tools/process-serving-cost-estimator/ /pricing 301
+/oklahoma-tools/rush-emergency-cost-calculator/ /pricing 301
+
 # ── 4. Topic-cannibalizing pages ─────────────────────────────
 /competitor-analysis /why-choose-us 301
 /oklahoma-vs-texas-process-server /oklahoma-process-server-laws 301
@@ -284,7 +298,7 @@
 /how-long-respond-served-papers /blog/how-long-respond-lawsuit-oklahoma 301
 /how-many-attempts-process-server /what-happens-if-someone-refuses-service 301
 /how-much-notary-cost-oklahoma /blog/oklahoma-notary-fees-guide 301
-/how-much-process-server-cost /how-much-does-process-server-cost 301
+/how-much-process-server-cost /blog/process-serving-cost-guide-oklahoma 301
 /how-to-become-process-server-oklahoma /blog/become-process-server-oklahoma 301
 /how-to-file-small-claims-oklahoma /blog/how-to-serve-small-claims-oklahoma 301
 /how-to-serve-divorce-papers-oklahoma /blog/how-to-serve-divorce-papers-oklahoma 301

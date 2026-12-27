@@ -720,7 +720,7 @@ export default function BankruptcyProcessServingPage() {
             </div>
             
             <p className="text-center text-gray-600 mt-8">
-              <Link href="/how-much-does-process-server-cost/" className="text-blue-600 hover:underline">
+              <Link href="/blog/process-serving-cost-guide-oklahoma/" className="text-blue-600 hover:underline">
                 View detailed pricing information →
               </Link>
             </p>
@@ -866,7 +866,7 @@ export default function BankruptcyProcessServingPage() {
                   for Tulsa County and Northern District cases.
                 </p>
               </Link>
-              <Link href="/how-much-does-process-server-cost/" className="bg-blue-50 p-8 rounded-xl hover:bg-blue-100 transition-colors">
+              <Link href="/blog/process-serving-cost-guide-oklahoma/" className="bg-blue-50 p-8 rounded-xl hover:bg-blue-100 transition-colors">
                 <h3 className="text-xl font-bold text-blue-900 mb-3">Process Server Pricing</h3>
                 <p className="text-gray-700">
                   Detailed information about our pricing structure, additional fees, and what 

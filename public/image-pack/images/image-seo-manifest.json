@@ -1354,7 +1354,7 @@
     {
       "id": 47,
       "filename": "image-047-oklahoma-process-server-pricing-og.png",
-      "page": "/oklahoma-process-server-pricing",
+      "page": "/blog/process-serving-cost-guide-oklahoma",
       "slot": "og",
       "dimensions": "1200x630",
       "ratio": "3:2",
@@ -1645,7 +1645,7 @@
     {
       "id": 57,
       "filename": "image-057-how-much-does-process-server-cost-og.png",
-      "page": "/how-much-does-process-server-cost",
+      "page": "/blog/process-serving-cost-guide-oklahoma",
       "slot": "og",
       "dimensions": "1200x630",
       "ratio": "16:9",
@@ -2285,7 +2285,7 @@
     {
       "id": 79,
       "filename": "image-079-cost-calculator-card.png",
-      "page": "/cost-calculator",
+      "page": "/pricing",
       "slot": "card",
       "dimensions": "1200x800",
       "ratio": "3:2",
