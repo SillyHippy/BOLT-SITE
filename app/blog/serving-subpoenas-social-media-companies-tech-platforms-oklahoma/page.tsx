@@ -180,7 +180,7 @@ export default function BlogPost() {
 
           <p>Here is the reality on the ground: Meta Platforms, Inc. (the entity that owns Facebook) lists CT Corporation System at 818 W. 7th Street, Suite 930, Los Angeles, CA 90017 as its California registered agent. That's where your subpoena gets served — not at 1 Hacker Way in Menlo Park. Google's California registered agent is Corporation Service Company at 2710 Gateway Oaks Drive, Suite 150N, Sacramento, CA 95833. Apple's is CT Corporation System at 330 N. Brand Blvd, Suite 700, Glendale, CA 91203. X Corp, formerly Twitter, uses CT Corporation as well — not any X office address you might find online.</p>
 
-          <p>If you or your <Link href="/services" className="text-blue-600 hover:underline">process server</Link> show up at a corporate campus with papers in hand, you're going to get turned away. Worse, you might think you've completed valid service when you haven't, which can create jurisdictional headaches down the line. The registered agent is the only legally valid service target, full stop.</p>
+          <p>If you or your <Link href="/pricing" className="text-blue-600 hover:underline">process server</Link> show up at a corporate campus with papers in hand, you're going to get turned away. Worse, you might think you've completed valid service when you haven't, which can create jurisdictional headaches down the line. The registered agent is the only legally valid service target, full stop.</p>
 
           <h3>Why Tech Companies Structure Themselves This Way</h3>
 

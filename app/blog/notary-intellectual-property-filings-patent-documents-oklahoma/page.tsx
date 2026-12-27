@@ -280,7 +280,7 @@ export default function BlogPost() {
               <Link href="/contact" className="inline-block bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition-colors text-sm font-medium">
                 Schedule a Notary Appointment
               </Link>
-              <Link href="/services/notary" className="inline-block bg-white text-blue-600 border border-blue-600 px-4 py-2 rounded-md hover:bg-blue-50 transition-colors text-sm font-medium">
+              <Link href="/mobile-notary" className="inline-block bg-white text-blue-600 border border-blue-600 px-4 py-2 rounded-md hover:bg-blue-50 transition-colors text-sm font-medium">
                 View Our Notary Services
               </Link>
             </div>
@@ -468,7 +468,7 @@ export default function BlogPost() {
               <Link href="/contact" className="inline-block bg-blue-600 text-white px-6 py-3 rounded-md hover:bg-blue-700 transition-colors font-medium">
                 Schedule a Patent Document Notary
               </Link>
-              <Link href="/services/notary" className="inline-block bg-white text-blue-600 border border-blue-600 px-6 py-3 rounded-md hover:bg-blue-50 transition-colors font-medium">
+              <Link href="/mobile-notary" className="inline-block bg-white text-blue-600 border border-blue-600 px-6 py-3 rounded-md hover:bg-blue-50 transition-colors font-medium">
                 View Our Notary Services
               </Link>
               <Link href="/pricing" className="inline-block bg-white text-blue-600 border border-blue-600 px-6 py-3 rounded-md hover:bg-blue-50 transition-colors font-medium">

@@ -12,7 +12,7 @@ import AeoProcessServingHubLinks from '@/components/seo/aeo-process-serving-hub-
 
 export const metadata: Metadata = {
   openGraph: {
-    title: 'How Do Process Servers Handle Difficult or Evasive Defend...',
+    title: "How Do Process Servers Handle Difficult or Evasive Defendants?",
     description: 'Learn the professional techniques process servers use to serve evasive defendants in Oklahoma, including stakeouts, surveillance, skip tracing, and technology.',
     url: 'https://justlegalsolutions.org/blog/how-process-servers-handle-difficult-evasive-defendants',
     siteName: 'Just Legal Solutions',
@@ -25,13 +25,13 @@ export const metadata: Metadata = {
       alt: 'Just Legal Solutions blog — Oklahoma process serving and legal support',
     }],
   },
-  title: "How Do Process Servers Handle Difficult or Evasive Defend...",
+  title: "How Do Process Servers Handle Difficult or Evasive Defendants?",
   description: "Learn the professional techniques process servers use to serve evasive defendants in Oklahoma, including stakeouts, surveillance, skip tracing, and technology.",
   keywords:
     "evasive defendant process server, difficult serve process serving, stakeout process server, Oklahoma process server tactics, skip tracing legal",
   twitter: {
     card: 'summary_large_image',
-    title: 'How Do Process Servers Handle Difficult or Evasive Defend...',
+    title: "How Do Process Servers Handle Difficult or Evasive Defendants?",
     description: 'Learn the professional techniques process servers use to serve evasive defendants in Oklahoma, including stakeouts, surveillance, skip tracing, and technology.',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

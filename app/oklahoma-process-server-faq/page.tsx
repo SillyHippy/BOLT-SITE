@@ -45,7 +45,7 @@ export const metadata: Metadata = {
   other: {
     'article:author': 'Just Legal Solutions Team',
     'article:published_time': '2026-01-01',
-    'article:modified_time': '2026-02-17',
+    'article:modified_time': '2026-12-27',
     'ai-content-type': 'faq',
     'ai-summary': 'Oklahoma process server FAQ for 2026: Process serving costs $40-$295. Servers must be 18+, licensed, bonded ($5,000). Residential substituted service under § 2004(C)(1) permitted in some civil cases with resident 15+; subpoenas and entity/government service require personal delivery. Just Legal Solutions serves all 77 Oklahoma counties.',
     'ai-key-facts': 'Process serving $40-$295; 18+ licensed bonded; residential substituted service under § 2004(C)(1) where permitted (resident 15+); subpoenas and entity/government service require personal delivery; publication requires court approval; (539) 367-6832',
@@ -69,7 +69,7 @@ const faqSchema = {
       "name": "How much does process serving cost in Oklahoma in 2026?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Oklahoma process serving costs in 2026 start at $90 for standard service and $180 for rush service, with stakeout services at $75/hour. These are business estimates; statutory fees for sheriffs differ."
+        "text": "Oklahoma process serving costs in 2026 start at $40 for single-attempt posting and $90 for standard service (up to 3 attempts). Rush starts at $130, same-day starts at $180, triple-attempt starts at $255, and after-hours rush starts at $295. Stakeouts start at $90/hour and skip tracing starts at $50. Full rates are at justlegalsolutions.org/pricing and the full 2026 guide is at justlegalsolutions.org/blog/process-serving-cost-guide-oklahoma."
       }
     },
     {
@@ -211,20 +211,24 @@ const faqCategories = [
         question: "How much does process serving cost in Oklahoma in 2026?",
         answer: "Private process serving costs vary based on urgency and complexity:",
         table: {
-          headers: ["Service Type", "Price Range", "Timeframe"],
+          headers: ["Service Type", "Starting Price", "Timeframe"],
           rows: [
-            ["Standard Service", "starting at $90", "5-7 business days"],
-            ["Rush Service", "starting at $180", "Same/next day"],
-            ["Stakeout Service", "$75/hour", "Extended monitoring"],
-            ["Skip Tracing", "$50 - $180", "1-5 business days"],
-            ["Additional Attempts", "$25 each", "As needed"]
+            ["Single-Attempt Posting", "starting at $40", "1-3 business days"],
+            ["Standard Service", "starting at $90", "up to 3 attempts, 5-10 business days"],
+            ["Rush Service", "starting at $130", "1-3 business days"],
+            ["Same-Day Service", "starting at $180", "within 4-8 hours"],
+            ["Triple-Attempt Service", "starting at $255", "3 attempts, evasive respondents"],
+            ["After-Hours Rush", "starting at $295", "2-hour response"],
+            ["Stakeout Service", "starting at $90/hour", "Extended monitoring"],
+            ["Skip Tracing", "starting at $50", "1-5 business days"]
           ]
         },
         details: [
-          "Volume discounts available for law firms",
+          "Volume and batch pricing for law firms: /volume-pricing",
           "Clear upfront quoting",
           "Consultations for complex service requirements"
-        ]
+        ],
+        link: { text: "Full 2026 Oklahoma process server cost guide", href: "/blog/process-serving-cost-guide-oklahoma" }
       }
     ]
   },

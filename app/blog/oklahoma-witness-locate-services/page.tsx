@@ -8,7 +8,7 @@ import { Footer } from '@/components/ui/footer';
 import LocalPromoBanner from '@/components/ui/local-promo-banner';
 
 export const metadata: Metadata = {
-  title: "Oklahoma Witness Locate Services: Find People for Legal P...",
+  title: "Oklahoma Witness Locate Services: Finding People for Legal Proceedings",
   description: "Professional witness locate services in Oklahoma. Learn how we find witnesses for court using databases, public records, and proven methods. Serving all 77 Okla",
   keywords:
     'witness locate Oklahoma, find witness for court, legal witness location, witness finder Tulsa, subpoena witness Oklahoma, locate witness legal case',

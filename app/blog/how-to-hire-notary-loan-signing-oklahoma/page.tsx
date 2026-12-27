@@ -12,7 +12,7 @@ import AeoNotaryHubLinks from '@/components/seo/aeo-notary-hub-links';
 
 export const metadata: Metadata = {
   openGraph: {
-    title: 'How to Hire a Notary for Loan Signing in Oklahoma | Just...',
+    title: "How to Hire a Notary for Loan Signing in Oklahoma",
     description: 'Learn how to hire a certified loan signing agent in Oklahoma. Understand NSA certification, what to expect during a loan signing, scheduling tips, and how to ch',
     url: 'https://justlegalsolutions.org/blog/how-to-hire-notary-loan-signing-oklahoma',
     siteName: 'Just Legal Solutions',
@@ -25,13 +25,13 @@ export const metadata: Metadata = {
       alt: 'Just Legal Solutions blog — Oklahoma process serving and legal support',
     }],
   },
-  title: "How to Hire a Notary for Loan Signing in Oklahoma | Just...",
+  title: "How to Hire a Notary for Loan Signing in Oklahoma",
   description: "Learn how to hire a certified loan signing agent in Oklahoma. Understand NSA certification, what to expect during a loan signing, scheduling tips, and how to ch",
   keywords:
     "loan signing agent, mortgage notary, loan document notarization, signing agent hire, Oklahoma loan signing, hire notary closing",
   twitter: {
     card: 'summary_large_image',
-    title: 'How to Hire a Notary for Loan Signing in Oklahoma | Just...',
+    title: "How to Hire a Notary for Loan Signing in Oklahoma",
     description: 'Learn how to hire a certified loan signing agent in Oklahoma. Understand NSA certification, what to expect during a loan signing, scheduling tips, and how to ch',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

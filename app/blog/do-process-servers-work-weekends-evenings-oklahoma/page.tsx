@@ -30,7 +30,7 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: "Do Process Servers Work Weekends and Evenings in Oklahoma...",
+  title: "Do Process Servers Work Weekends and Evenings in Oklahoma?",
   description: "Learn when Oklahoma process servers work, including weekends and evenings. Understand the law (Title 12 O.S. § 2004), after-hours availability, rush service opt",
   keywords: "do process servers work weekends, after hours process server tulsa, weekend process serving oklahoma, process server availability, same day process serving, 24/7 process server",
   openGraph: {
@@ -111,7 +111,7 @@ function Footer() {
             <li><Link href="/same-day-process-server" className="hover:text-white transition-colors">Rush Service</Link></li>
             <li><Link href="/same-day-process-server" className="hover:text-white transition-colors">Same-Day Service</Link></li>
             <li><Link href="/mobile-notary" className="hover:text-white transition-colors">Notary Services</Link></li>
-            <li><Link href="/services/skip-tracing" className="hover:text-white transition-colors">Skip Tracing</Link></li>
+            <li><Link href="/skip-tracing" className="hover:text-white transition-colors">Skip Tracing</Link></li>
           </ul>
         </div>
         <div>
@@ -274,7 +274,7 @@ export default function BlogPost() {
           <h2 className="text-2xl md:text-3xl font-bold text-slate-900 mt-10 mb-4">The Practical Reality: How We Schedule Evening and Weekend Serves</h2>
           <p className="leading-relaxed mb-6">At Just Legal Solutions, our scheduling process for after-hours service is designed to maximize efficiency and success rates. When a client requests Rush, Same-Day, or After-Hours service, here is how we approach it:</p>
 
-          <p className="leading-relaxed mb-6"><strong>First, we analyze the defendant&apos;s patterns.</strong> Our intake process includes questions about employment, known schedules, vehicle descriptions, and any intelligence gathered through <Link href="/services/skip-tracing" className="text-blue-700 hover:underline">skip tracing</Link>. If we know someone works night shifts and is home during the day, we will recommend daytime service even on a weekend. If they work days, we will target evenings.</p>
+          <p className="leading-relaxed mb-6"><strong>First, we analyze the defendant&apos;s patterns.</strong> Our intake process includes questions about employment, known schedules, vehicle descriptions, and any intelligence gathered through <Link href="/skip-tracing" className="text-blue-700 hover:underline">skip tracing</Link>. If we know someone works night shifts and is home during the day, we will recommend daytime service even on a weekend. If they work days, we will target evenings.</p>
 
           <p className="leading-relaxed mb-6"><strong>Second, we match the serve to the right server.</strong> Not all process servers work evenings and weekends. Our After-Hours Rush Service (our after-hours rate) deploys servers who have specifically opted into extended-hours work. These are experienced professionals who understand the unique considerations of serving papers after dark — safety protocols, proper identification display, and respectful interaction with potentially surprised recipients.</p>
 

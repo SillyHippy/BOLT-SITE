@@ -300,6 +300,7 @@ function generateSitemap() {
     '/apostille',
     '/notary-faqs',
     '/notary-laws',
+    '/notary-tools',
 
     // Guide & Educational Pages
     '/ultimate-guide-process-serving-oklahoma',

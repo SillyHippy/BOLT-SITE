@@ -12,7 +12,7 @@ import AeoProcessServingHubLinks from '@/components/seo/aeo-process-serving-hub-
 
 export const metadata: Metadata = {
   openGraph: {
-    title: 'Do I Need a Process Server or Can My Lawyer Handle It? |...',
+    title: "Do I Need a Process Server or Can My Lawyer Handle It?",
     description: 'Learn when attorneys can serve legal papers directly in Oklahoma, why professional process servers are often preferred, and cost considerations for your case.',
     url: 'https://justlegalsolutions.org/blog/do-i-need-process-server-or-can-lawyer-handle-it',
     siteName: 'Just Legal Solutions',
@@ -25,13 +25,13 @@ export const metadata: Metadata = {
       alt: 'Just Legal Solutions blog — Oklahoma process serving and legal support',
     }],
   },
-  title: "Do I Need a Process Server or Can My Lawyer Handle It? |...",
+  title: "Do I Need a Process Server or Can My Lawyer Handle It?",
   description: "Learn when attorneys can serve legal papers directly in Oklahoma, why professional process servers are often preferred, and cost considerations for your case.",
   keywords:
     "do I need a process server, can my lawyer serve papers, attorney vs process server service, Oklahoma process serving, lawyer serve legal documents",
   twitter: {
     card: 'summary_large_image',
-    title: 'Do I Need a Process Server or Can My Lawyer Handle It? |...',
+    title: "Do I Need a Process Server or Can My Lawyer Handle It?",
     description: 'Learn when attorneys can serve legal papers directly in Oklahoma, why professional process servers are often preferred, and cost considerations for your case.',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

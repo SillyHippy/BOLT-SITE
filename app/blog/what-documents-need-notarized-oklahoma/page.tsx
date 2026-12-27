@@ -9,7 +9,7 @@ import LocalPromoBanner from '@/components/ui/local-promo-banner';
 import AeoNotaryHubLinks from '@/components/seo/aeo-notary-hub-links';
 
 export const metadata: Metadata = {
-  title: "What Documents Need to Be Notarized in Oklahoma? Complete...",
+  title: "What Documents Need to Be Notarized in Oklahoma? Complete List",
   description: "Complete guide to documents requiring notarization in Oklahoma. Covers legal, financial, real estate, personal, and business documents with Oklahoma-specific re",
   keywords: 'what documents need notarized, documents requiring notarization, common notarized documents, Oklahoma notary requirements, legal documents notary, real estate notarization, financial documents notary, affidavit notary Oklahoma',
   authors: [{ name: 'Just Legal Solutions' }],
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'What Documents Need to Be Notarized in Oklahoma? Complete...',
+    title: "What Documents Need to Be Notarized in Oklahoma? Complete List",
     description: 'Complete guide to documents requiring notarization in Oklahoma. Covers legal, financial, real estate, personal, and business documents with Oklahoma-specific re',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

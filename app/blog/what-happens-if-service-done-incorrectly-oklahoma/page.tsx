@@ -12,7 +12,7 @@ import AeoProcessServingHubLinks from '@/components/seo/aeo-process-serving-hub-
 
 export const metadata: Metadata = {
   openGraph: {
-    title: 'What Happens If Service Is Done Incorrectly in Oklahoma?...',
+    title: "What Happens If Service Is Done Incorrectly in Oklahoma?",
     description: 'Understand the legal consequences of improper service in Oklahoma, including case dismissal risks, how to fix invalid service, and how to prevent service mistak',
     url: 'https://justlegalsolutions.org/blog/what-happens-if-service-done-incorrectly-oklahoma',
     siteName: 'Just Legal Solutions',
@@ -25,13 +25,13 @@ export const metadata: Metadata = {
       alt: 'Just Legal Solutions blog — Oklahoma process serving and legal support',
     }],
   },
-  title: "What Happens If Service Is Done Incorrectly in Oklahoma?...",
+  title: "What Happens If Service Is Done Incorrectly in Oklahoma?",
   description: "Understand the legal consequences of improper service in Oklahoma, including case dismissal risks, how to fix invalid service, and how to prevent service mistak",
   keywords:
     "improper service consequences, invalid service oklahoma, what happens if service is wrong, Oklahoma process serving mistakes, service of process errors",
   twitter: {
     card: 'summary_large_image',
-    title: 'What Happens If Service Is Done Incorrectly in Oklahoma?...',
+    title: "What Happens If Service Is Done Incorrectly in Oklahoma?",
     description: 'Understand the legal consequences of improper service in Oklahoma, including case dismissal risks, how to fix invalid service, and how to prevent service mistak',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

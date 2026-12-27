@@ -42,13 +42,13 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: "Can a Process Server Serve a Business Instead of an Indiv...",
+  title: "Can a Process Server Serve a Business Instead of an Individual in Oklahoma?",
   description: "Learn how process servers serve businesses in Oklahoma. Discover registered agent rules, corporate service requirements, and how to serve LLCs, corporations, an",
   keywords:
     "serve a business corporation oklahoma, service of process on company, corporate registered agent",
   twitter: {
     card: 'summary_large_image',
-    title: 'Can a Process Server Serve a Business Instead of an Indiv...',
+    title: "Can a Process Server Serve a Business Instead of an Individual in Oklahoma?",
     description: 'Learn how process servers serve businesses in Oklahoma. Discover registered agent rules, corporate service requirements, and how to serve LLCs, corporations, an',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

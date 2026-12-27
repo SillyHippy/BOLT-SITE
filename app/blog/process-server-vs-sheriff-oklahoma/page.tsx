@@ -8,7 +8,7 @@ import { Footer } from '@/components/ui/footer';
 import LocalPromoBanner from '@/components/ui/local-promo-banner';
 
 export const metadata: Metadata = {
-  title: "Process Server vs Sheriff: Which Should You Choose in Okl...",
+  title: "Process Server vs Sheriff: Which Should You Choose in Oklahoma?",
   description: "Compare process servers vs sheriffs for serving legal papers in Oklahoma. Learn which option offers better speed, cost, and success rates. Serving all 77 Oklaho",
   keywords: 'process server vs sheriff, private process server vs sheriff Oklahoma, sheriff service vs professional',
   authors: [{ name: 'Just Legal Solutions' }],

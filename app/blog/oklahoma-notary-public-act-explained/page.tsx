@@ -9,7 +9,7 @@ import LocalPromoBanner from '@/components/ui/local-promo-banner';
 import AeoNotaryHubLinks from '@/components/seo/aeo-notary-hub-links';
 
 export const metadata: Metadata = {
-  title: "The Oklahoma Notary Public Act Explained: Rules and Requi...",
+  title: "The Oklahoma Notary Public Act Explained: Rules and Requirements",
   description: "Understand the Oklahoma Notary Public Act (Title 49 O.S.). Learn what notaries can and cannot do, qualifications, and recent law changes. Serving all 77 Oklahom",
   keywords:
     'Oklahoma Notary Public Act, notary laws Oklahoma, notary rules, Oklahoma notary qualifications, what notaries can do Oklahoma, electronic notarization Oklahoma, notary misconduct penalties',
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'The Oklahoma Notary Public Act Explained: Rules and Requi...',
+    title: "The Oklahoma Notary Public Act Explained: Rules and Requirements",
     description: 'Understand the Oklahoma Notary Public Act (Title 49 O.S.). Learn what notaries can and cannot do, qualifications, and recent law changes. Serving all 77 Oklahom',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

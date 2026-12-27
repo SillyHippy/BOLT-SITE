@@ -4,7 +4,7 @@ import Navbar from '@/components/ui/navbar';
 import Footer from '@/components/ui/footer';
 
 export const metadata: Metadata = {
-  title: 'Just Legal Solutions Reviews | Oklahoma Process Server',
+  title: 'Client Reviews | Oklahoma Process Server',
   description: 'Verified Google, phone, email, and survey reviews for Just Legal Solutions process serving across Oklahoma.',
   robots: {
     index: true,
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     canonical: '/reviews',
   },
   openGraph: {
-    title: 'Just Legal Solutions Reviews | Oklahoma Process Server',
+    title: 'Client Reviews | Oklahoma Process Server',
     description: 'Verified reviews for Oklahoma process serving by Just Legal Solutions.',
     url: '/reviews',
     type: 'website',

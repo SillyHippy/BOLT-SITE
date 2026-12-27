@@ -428,7 +428,7 @@ export default function BlogPost() {
             seven days for production, and specify requested records with reasonable particularity.
             Your process server then delivers the subpoena personally and documents the service with
             a detailed affidavit. If you need help with{' '}
-            <Link href="/services/courier" className="text-blue-600 hover:underline">
+            <Link href="/courier-services" className="text-blue-600 hover:underline">
               secure document retrieval and delivery for discovery materials
             </Link>,
             our courier services can handle pickup and delivery of produced records to your office.

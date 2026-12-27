@@ -9,7 +9,7 @@ import LocalPromoBanner from '@/components/ui/local-promo-banner';
 import AeoProcessServingHubLinks from '@/components/seo/aeo-process-serving-hub-links';
 
 export const metadata: Metadata = {
-  title: "Digital Proof of Service: GPS, Photos, and Modern Documen...",
+  title: "Digital Proof of Service: GPS, Photos, and Modern Documentation",
   description: "Learn how digital proof of service with GPS and photo documentation protects your case. Modern verification methods explained for Oklahoma attorneys. Serving al",
   keywords: 'digital proof of service, GPS process server documentation, modern proof of service',
   authors: [{ name: 'Just Legal Solutions' }],
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Digital Proof of Service: GPS, Photos, and Modern Documen...',
+    title: "Digital Proof of Service: GPS, Photos, and Modern Documentation",
     description: 'Learn how digital proof of service with GPS and photo documentation protects your case. Modern verification methods explained for Oklahoma attorneys. Serving al',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

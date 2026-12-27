@@ -155,6 +155,17 @@ function main() {
   const queueMeta = loadQueueManifest();
   const appFiles = walk(APP);
 
+  let redirectsText = fs.readFileSync(REDIRECTS_PATH, 'utf8');
+  const markerPos = redirectsText.indexOf(REDIRECT_MARKER);
+  const legacyText = markerPos >= 0 ? redirectsText.slice(0, markerPos) : redirectsText;
+  const legacySources = new Set();
+  for (const line of legacyText.split('\n')) {
+    const s = line.trim();
+    if (!s || s.startsWith('#')) continue;
+    const parts = s.split(/\s+/);
+    if (parts.length >= 3) legacySources.add(parts[0].replace(/\/$/, ''));
+  }
+
   const allHrefs = new Set();
   for (const file of appFiles) {
     for (const slug of extractBlogHrefs(fs.readFileSync(file, 'utf8'))) {
@@ -162,7 +173,11 @@ function main() {
     }
   }
 
-  const missing = [...allHrefs].filter((slug) => !published.has(slug)).sort();
+  // A slug already covered by a rule above the marker needs no interim rule
+  // (first match wins; re-adding it would duplicate/conflict with the legacy rule).
+  const missing = [...allHrefs]
+    .filter((slug) => !published.has(slug) && !legacySources.has(`/blog/${slug}`))
+    .sort();
 
   /** @type {Record<string, { target: string, reason: string, inboundLinkCount: number, inQueue: boolean }>} */
   const pending = {};
@@ -193,7 +208,6 @@ function main() {
     'utf8'
   );
 
-  let redirectsText = fs.readFileSync(REDIRECTS_PATH, 'utf8');
   const markerIdx = redirectsText.indexOf(REDIRECT_MARKER);
   if (markerIdx >= 0) {
     redirectsText = redirectsText.slice(0, markerIdx).replace(/\s+$/, '') + '\n';

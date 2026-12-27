@@ -110,7 +110,7 @@ export default async function CountyPage({ params }: { params: Promise<{ slug: s
     {
       name: 'We attempt service and document everything',
       text: `Our server completes legally compliant service attempts in ${countyName} with GPS-backed notes and timestamps.`,
-      url: '/services',
+      url: '/pricing',
     },
     {
       name: 'Receive your affidavit for filing',

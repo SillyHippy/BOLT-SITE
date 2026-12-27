@@ -80,7 +80,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://justlegalsolutions.org/blog/what-to-look-for-choosing-process-server-oklahoma',
   },
-  title: "What Should I Look for When Choosing a Process Server in...",
+  title: "What Should I Look for When Choosing a Process Server in Oklahoma?",
   description:
     "10-point checklist for choosing the best process server in Oklahoma. Learn about licensing, experience, technology, pricing transparency, reviews & more.",
   keywords:
@@ -101,7 +101,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'What Should I Look for When Choosing a Process Server in...',
+    title: "What Should I Look for When Choosing a Process Server in Oklahoma?",
     description: '10-point checklist for choosing the best process server in Oklahoma. Learn about licensing, experience, technology, pricing transparency, reviews & more.',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

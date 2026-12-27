@@ -9,7 +9,7 @@ import LocalPromoBanner from '@/components/ui/local-promo-banner';
 import AeoNotaryHubLinks from '@/components/seo/aeo-notary-hub-links';
 
 export const metadata: Metadata = {
-  title: "Can a Notary Stamp Documents That Are Already Signed in O...",
+  title: "Can a Notary Stamp Documents That Are Already Signed in Oklahoma?",
   description: "Signed your document before seeing the notary? Learn Oklahoma rules about pre-signed documents, witnessing requirements & what options you have to fix the issue",
   keywords: 'notary already signed document, can notary notarize signed document, signature requirement, pre-signed document notary oklahoma, can I sign before notary',
   authors: [{ name: 'Just Legal Solutions' }],
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Can a Notary Stamp Documents That Are Already Signed in O...',
+    title: "Can a Notary Stamp Documents That Are Already Signed in Oklahoma?",
     description: 'Signed your document before seeing the notary? Learn Oklahoma rules about pre-signed documents, witnessing requirements & what options you have to fix the issue',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

@@ -144,9 +144,13 @@
 /cost-calculator/ /pricing 301
 /oklahoma-tools/process-serving-cost-estimator/ /pricing 301
 /oklahoma-tools/rush-emergency-cost-calculator/ /pricing 301
+/blog/cost-difference-fast-vs-standard-process-serving /blog/process-serving-cost-guide-oklahoma 301
+/blog/cost-difference-fast-vs-standard-process-serving/ /blog/process-serving-cost-guide-oklahoma 301
 
 # ── 4. Topic-cannibalizing pages ─────────────────────────────
 /competitor-analysis /why-choose-us 301
+/legal-glossary /glossary 301
+/legal-glossary/ /glossary 301
 /oklahoma-vs-texas-process-server /oklahoma-process-server-laws 301
 
 # ── 5. Duplicate city/SEO pages → service-areas ─────────────
@@ -304,7 +308,6 @@
 /how-to-serve-divorce-papers-oklahoma /blog/how-to-serve-divorce-papers-oklahoma 301
 /how-to-serve-family-law-papers /blog/how-to-serve-divorce-papers-oklahoma 301
 /how-to-serve-subpoena-oklahoma /blog/how-to-serve-a-subpoena-oklahoma 301
-/jenks-process-server /service-areas/jenks 301
 /lawton-process-server /service-areas/lawton 301
 /legal-courier-tulsa /courier-services-tulsa 301
 /mcalester-process-server /service-areas/mcalester 301
@@ -316,7 +319,6 @@
 /notary-real-estate-oklahoma /real-estate-notary 301
 /oklahoma-city-process-server /service-areas/oklahoma-city 301
 /oklahoma-court-system-guide /blog/tulsa-court-filing-guide 301
-/owasso-process-server /service-areas/owasso 301
 /ponca-city-process-server /service-areas/ponca-city 301
 /poteau-process-server /service-areas/poteau 301
 /pro-se-litigant-service-guide /blog/diy-vs-professional-service-oklahoma 301
@@ -339,7 +341,6 @@
 /registered-agent-oklahoma /blog/serve-business-corporation-oklahoma 301
 /remote-online-notarization-oklahoma /remote-online-notary 301
 /return-of-service-affidavit /affidavit-of-service 301
-/sand-springs-process-server /service-areas/sand-springs 301
 /sapulpa-process-server /service-areas/sapulpa 301
 /serve-business-entity-oklahoma /blog/serve-business-corporation-oklahoma 301
 /serve-government-entity-oklahoma /blog/serving-government-entities-oklahoma 301
@@ -469,15 +470,9 @@
 
 # ── interim blog queue redirects ──
 # regen: node scripts/audit-blog-queue-redirects.mjs
-/blog/electronic-proof-service-digital-signatures-court-acceptance-oklahoma /blog/proof-of-service-oklahoma-guide 301
 /blog/gps-proof-service-process-server-accountability-oklahoma /blog/proof-of-service-oklahoma-guide 301
 /blog/gps-tracking-revolutionizes-process-serving-accountability-oklahoma /blog/proof-of-service-oklahoma-guide 301
-/blog/how-long-to-respond-lawsuit-oklahoma /blog/how-long-respond-lawsuit-oklahoma 301
 /blog/legal-document-courier-services-speed-security-chain-custody-oklahoma /blog/document-courier-vs-regular-mail-law-firms-oklahoma 301
-/blog/oklahoma-180-day-rule-service-process-explained /blog/25-faq-process-serving-oklahoma 301
-/blog/oklahoma-process-server-best-practices-checklist /oklahoma-process-server-best-practices-checklist 301
-/blog/oklahoma-process-server-faq /oklahoma-process-server-faq 301
-/blog/oklahoma-process-server-laws /oklahoma-process-server-laws 301
 /blog/onboard-virtual-assistant-legal-practice-oklahoma /blog/virtual-assistants-court-filing-efiling-support-oklahoma 301
 /blog/same-day-document-delivery-law-firms-oklahoma /blog/document-courier-vs-regular-mail-law-firms-oklahoma 301
 /blog/scale-solo-practice-virtual-support-oklahoma /blog/virtual-assistants-court-filing-efiling-support-oklahoma 301
@@ -486,6 +481,3 @@
 /blog/skip-tracing-bad-address-oklahoma-process-serving /blog/skip-tracing-oklahoma-guide 301
 /blog/track-legal-documents-transit-gps-proof-delivery-oklahoma /blog/document-courier-vs-regular-mail-law-firms-oklahoma 301
 /blog/virtual-assistant-transform-law-firm-efficiency-oklahoma /blog/virtual-assistants-court-filing-efiling-support-oklahoma 301
-/blog/what-happens-if-someone-refuses-service /what-happens-if-someone-refuses-service 301
-
-

@@ -23,7 +23,7 @@ import {
 } from 'lucide-react';
 
 const url = 'https://justlegalsolutions.org/about/joseph-iannazzi';
-const title = 'Joseph Iannazzi | Founder & CEO, Just Legal Solutions — Oklahoma Process Server & Notary';
+const title = 'Joseph Iannazzi | Founder, Oklahoma Process Server & Notary';
 const description =
   "Meet Joseph Iannazzi, Founder & CEO of Just Legal Solutions. Licensed and bonded Oklahoma process server (12 O.S. § 158.1), commissioned notary public and Remote Online Notary (RON), NAPPS Member ID 14801, Snapdocs-verified (ID, Commission, E&O, background check), NSU alumnus, and disability-owned business owner serving all 77 Oklahoma counties.";
 

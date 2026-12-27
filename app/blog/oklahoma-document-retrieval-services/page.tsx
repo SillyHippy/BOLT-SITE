@@ -8,7 +8,7 @@ import { Footer } from '@/components/ui/footer';
 import LocalPromoBanner from '@/components/ui/local-promo-banner';
 
 export const metadata: Metadata = {
-  title: "Oklahoma Document Retrieval Services: Get the Records You...",
+  title: "Oklahoma Document Retrieval Services: Get the Records You Need",
   description: "Professional document retrieval services in Oklahoma. Learn how to get court records, county records, and certified copies quickly and efficiently. Serving all",
   keywords: 'document retrieval Oklahoma, court records retrieval, legal document copy services',
   authors: [{ name: 'Just Legal Solutions' }],

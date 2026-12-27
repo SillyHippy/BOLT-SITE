@@ -23,7 +23,7 @@ export default function StaticSiteOptimizer() {
     // Prefetch critical pages for faster navigation
     const prefetchCriticalPages = () => {
       const criticalPages = [
-        '/services',
+        '/pricing',
         '/contact',
         '/service-areas'
       ]

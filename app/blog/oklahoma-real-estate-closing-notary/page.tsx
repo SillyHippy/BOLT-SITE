@@ -8,7 +8,7 @@ import { Footer } from '@/components/ui/footer';
 import LocalPromoBanner from '@/components/ui/local-promo-banner';
 
 export const metadata: Metadata = {
-  title: "Oklahoma Real Estate Closing Notary: What to Expect at Cl...",
+  title: "Oklahoma Real Estate Closing Notary: What to Expect at Closing",
   description: "What to expect from your notary at an Oklahoma real estate closing. Documents notarized, ID requirements, and the closing process explained. Serving all 77 Okla",
   keywords: 'real estate closing notary Oklahoma, mortgage signing, closing notary Tulsa, deed notarization Oklahoma, refinance notary, home closing documents',
   authors: [{ name: 'Just Legal Solutions' }],

@@ -12,7 +12,7 @@ import AeoNotaryHubLinks from '@/components/seo/aeo-notary-hub-links';
 
 export const metadata: Metadata = {
   openGraph: {
-    title: 'Can I Get Documents Notarized on Weekends or After Hours...',
+    title: "Can I Get Documents Notarized on Weekends or After Hours in Oklahoma?",
     description: 'Find weekend notary, after-hours notary, and 24-hour notary services in Oklahoma. Learn about mobile notary availability, scheduling tips, emergency notarizatio',
     url: 'https://justlegalsolutions.org/blog/documents-notarized-weekends-after-hours-oklahoma',
     siteName: 'Just Legal Solutions',
@@ -25,13 +25,13 @@ export const metadata: Metadata = {
       alt: 'Just Legal Solutions blog — Oklahoma process serving and legal support',
     }],
   },
-  title: "Can I Get Documents Notarized on Weekends or After Hours...",
+  title: "Can I Get Documents Notarized on Weekends or After Hours in Oklahoma?",
   description: "Find weekend notary, after-hours notary, and 24-hour notary services in Oklahoma. Learn about mobile notary availability, scheduling tips, emergency notarizatio",
   keywords:
     "weekend notary, after hours notary, 24 hour notary, emergency notary, Oklahoma notary weekend, mobile notary after hours",
   twitter: {
     card: 'summary_large_image',
-    title: 'Can I Get Documents Notarized on Weekends or After Hours...',
+    title: "Can I Get Documents Notarized on Weekends or After Hours in Oklahoma?",
     description: 'Find weekend notary, after-hours notary, and 24-hour notary services in Oklahoma. Learn about mobile notary availability, scheduling tips, emergency notarizatio',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

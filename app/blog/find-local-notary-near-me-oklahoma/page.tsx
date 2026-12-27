@@ -80,7 +80,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://justlegalsolutions.org/blog/find-local-notary-near-me-oklahoma',
   },
-  title: "Where Can I Find a Local Notary Near Me in Oklahoma? Comp...",
+  title: "Where Can I Find a Local Notary Near Me in Oklahoma? Complete Guide",
   description:
     "Looking for a local notary in Oklahoma? Learn where to find notary services at banks, UPS stores, libraries & the benefits of mobile notary that comes to you.",
   keywords:
@@ -101,7 +101,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Where Can I Find a Local Notary Near Me in Oklahoma? Comp...',
+    title: "Where Can I Find a Local Notary Near Me in Oklahoma? Complete Guide",
     description: 'Looking for a local notary in Oklahoma? Learn where to find notary services at banks, UPS stores, libraries & the benefits of mobile notary that comes to you.',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

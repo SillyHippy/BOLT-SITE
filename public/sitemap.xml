@@ -498,6 +498,12 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://justlegalsolutions.org/notary-tools</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://justlegalsolutions.org/ultimate-guide-process-serving-oklahoma</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>weekly</changefreq>
@@ -709,7 +715,6 @@
   </url>
   <url>
     <loc>https://justlegalsolutions.org/legal-glossary</loc>
-    <lastmod>2026-07-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1118,12 +1123,6 @@
   <url>
     <loc>https://justlegalsolutions.org/blog/corporate-resolution-notarization-board-meetings-shareholder-votes-oklahoma</loc>
     <lastmod>2026-08-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://justlegalsolutions.org/blog/cost-difference-fast-vs-standard-process-serving</loc>
-    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

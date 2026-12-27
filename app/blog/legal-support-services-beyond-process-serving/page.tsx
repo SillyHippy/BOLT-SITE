@@ -9,7 +9,7 @@ import LocalPromoBanner from '@/components/ui/local-promo-banner';
 import AeoProcessServingHubLinks from '@/components/seo/aeo-process-serving-hub-links';
 
 export const metadata: Metadata = {
-  title: "Legal Support Services Beyond Process Serving: Full-Servi...",
+  title: "Legal Support Services Beyond Process Serving: Your Complete Guide to Full-Service Legal Support in Oklahoma",
   description: "Discover the full range of legal support services beyond process serving. Court filing, notary, skip tracing, courier, and more for Oklahoma law firms.",
   keywords:
     'legal support services, full service legal support, legal document services Oklahoma, court filing Oklahoma, skip tracing services, mobile notary Tulsa, legal courier services, document retrieval Oklahoma',
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Legal Support Services Beyond Process Serving: Full-Servi...',
+    title: "Legal Support Services Beyond Process Serving: Your Complete Guide to Full-Service Legal Support in Oklahoma",
     description: 'Discover the full range of legal support services beyond process serving. Court filing, notary, skip tracing, courier, and more for Oklahoma law firms.',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

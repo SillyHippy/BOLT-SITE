@@ -27,7 +27,6 @@ export const PerformanceOptimizer = () => {
         // Prefetch likely next pages
         const pagesToPrefetch = [
           '/pricing',
-          '/services',
           '/payments',
           '/card'
         ];

@@ -8,7 +8,7 @@ import { Footer } from '@/components/ui/footer';
 import LocalPromoBanner from '@/components/ui/local-promo-banner';
 
 export const metadata: Metadata = {
-  title: "Oklahoma Power of Attorney Notarization: Requirements and...",
+  title: "Oklahoma Power of Attorney Notarization: Requirements and Process",
   description: "Learn how to notarize a power of attorney in Oklahoma. Covers types of POA, notarization requirements, witness rules, and common mistakes. Serving all 77 Oklaho",
   keywords: 'power of attorney notary Oklahoma, POA notarization, notarize power of attorney, durable POA Oklahoma, medical power of attorney notary, financial POA notary Tulsa',
   authors: [{ name: 'Just Legal Solutions' }],

@@ -9,7 +9,7 @@ import LocalPromoBanner from '@/components/ui/local-promo-banner';
 import AeoNotaryHubLinks from '@/components/seo/aeo-notary-hub-links';
 
 export const metadata: Metadata = {
-  title: "What Questions Will a Notary Ask Me? Oklahoma Notary Appo...",
+  title: "What Questions Will a Notary Ask Me? Oklahoma Notary Appointment Guide",
   description: "Wondering what questions a notary will ask? Learn what to expect during your Oklahoma notary appointment, including ID verification, willingness checks & docume",
   keywords: 'what does notary ask, notary questions, notary appointment what to expect, oklahoma notary questions, notary ask you, what to bring notary',
   authors: [{ name: 'Just Legal Solutions' }],
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'What Questions Will a Notary Ask Me? Oklahoma Notary Appo...',
+    title: "What Questions Will a Notary Ask Me? Oklahoma Notary Appointment Guide",
     description: 'Wondering what questions a notary will ask? Learn what to expect during your Oklahoma notary appointment, including ID verification, willingness checks & docume',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

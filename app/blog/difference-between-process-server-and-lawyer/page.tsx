@@ -79,7 +79,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://justlegalsolutions.org/blog/difference-between-process-server-and-lawyer',
   },
-  title: "What\u2019s the Difference Between a Process Server and a...",
+  title: "What\\u2019s the Difference Between a Process Server and a Lawyer?",
   description:
     "Learn the key differences between process servers and lawyers in Oklahoma. Discover when to hire each, how they work together, cost comparisons, and their distinct legal roles.",
   keywords:
@@ -100,7 +100,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'What\u2019s the Difference Between a Process Server and a...',
+    title: "What\\u2019s the Difference Between a Process Server and a Lawyer?",
     description: 'Learn the key differences between process servers and lawyers in Oklahoma. Discover when to hire each, how they work together, cost comparisons, and their disti',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

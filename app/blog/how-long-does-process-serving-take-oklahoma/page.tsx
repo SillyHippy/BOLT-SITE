@@ -80,7 +80,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://justlegalsolutions.org/blog/how-long-does-process-serving-take-oklahoma',
   },
-  title: "How Long Does Process Serving Usually Take in Oklahoma? T...",
+  title: "How Long Does Process Serving Usually Take in Oklahoma? Timeline Guide",
   description:
     "Complete timeline guide for process serving in Oklahoma. Learn how long each service tier takes, factors that affect speed, and what happens after each attempt.",
   keywords:
@@ -101,7 +101,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'How Long Does Process Serving Usually Take in Oklahoma? T...',
+    title: "How Long Does Process Serving Usually Take in Oklahoma? Timeline Guide",
     description: 'Complete timeline guide for process serving in Oklahoma. Learn how long each service tier takes, factors that affect speed, and what happens after each attempt.',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

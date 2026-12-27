@@ -9,7 +9,7 @@ import LocalPromoBanner from '@/components/ui/local-promo-banner';
 import AeoNotaryHubLinks from '@/components/seo/aeo-notary-hub-links';
 
 export const metadata: Metadata = {
-  title: "What Happens If My Notarization Is Done Incorrectly in Ok...",
+  title: "What Happens If My Notarization Is Done Incorrectly in Oklahoma?",
   description: "An improper notarization can derail your legal matter. Learn the consequences of incorrect notarization in Oklahoma, how to fix errors, and how to prevent them.",
   keywords: 'incorrect notarization consequences, invalid notarization, notary mistakes, fix notary error oklahoma, what happens if notary does something wrong',
   authors: [{ name: 'Just Legal Solutions' }],
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'What Happens If My Notarization Is Done Incorrectly in Ok...',
+    title: "What Happens If My Notarization Is Done Incorrectly in Oklahoma?",
     description: 'An improper notarization can derail your legal matter. Learn the consequences of incorrect notarization in Oklahoma, how to fix errors, and how to prevent them.',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Process Serving Time Estimator — Oklahoma | Just Legal Solutions',
+  title: 'Process Serving Time Estimator — Oklahoma',
   description: 'Estimate how long process serving takes in Oklahoma. Select your document type, county, and urgency for an instant timeline estimate.',
   alternates: { canonical: 'https://justlegalsolutions.org/service-time-estimator' },
   openGraph: {

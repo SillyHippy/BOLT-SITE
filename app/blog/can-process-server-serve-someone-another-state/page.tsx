@@ -30,7 +30,7 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: "Can a Process Server Serve Someone in Another State? Okla...",
+  title: "Can a Process Server Serve Someone in Another State? Oklahoma Guide",
   description: "Learn how to serve out-of-state defendants from Oklahoma. Understand long-arm statutes, interstate service rules, federal procedures, and how to hire licensed s",
   keywords: "serve out of state defendant, interstate process serving, long arm service oklahoma, serve someone in another state, out of state process service, UIDDA oklahoma",
   openGraph: {
@@ -111,7 +111,7 @@ function Footer() {
             <li><Link href="/same-day-process-server" className="hover:text-white transition-colors">Rush Service</Link></li>
             <li><Link href="/same-day-process-server" className="hover:text-white transition-colors">Same-Day Service</Link></li>
             <li><Link href="/mobile-notary" className="hover:text-white transition-colors">Notary Services</Link></li>
-            <li><Link href="/services/skip-tracing" className="hover:text-white transition-colors">Skip Tracing</Link></li>
+            <li><Link href="/skip-tracing" className="hover:text-white transition-colors">Skip Tracing</Link></li>
           </ul>
         </div>
         <div>
@@ -240,7 +240,7 @@ export default function BlogPost() {
             <li><strong>Motor vehicle accidents:</strong> A non-resident driver involved in an accident on Oklahoma roads</li>
           </ul>
 
-          <p className="leading-relaxed mb-6">If any of these apply, your attorney can file a motion for long-arm service, and you may be able to serve the defendant's registered agent in Oklahoma or another designated representative. This avoids the complexity and cost of interstate service entirely. At Just Legal Solutions, we can often research whether an out-of-state defendant maintains a registered agent in Oklahoma as part of our <Link href="/services/skip-tracing" className="text-blue-700 hover:underline">skip tracing</Link> service.</p>
+          <p className="leading-relaxed mb-6">If any of these apply, your attorney can file a motion for long-arm service, and you may be able to serve the defendant's registered agent in Oklahoma or another designated representative. This avoids the complexity and cost of interstate service entirely. At Just Legal Solutions, we can often research whether an out-of-state defendant maintains a registered agent in Oklahoma as part of our <Link href="/skip-tracing" className="text-blue-700 hover:underline">skip tracing</Link> service.</p>
 
           <h2 className="text-2xl md:text-3xl font-bold text-slate-900 mt-10 mb-4">Method 1: Hire a Licensed Process Server in the Target State</h2>
           <p className="leading-relaxed mb-6">The most common and reliable method for serving an out-of-state defendant is to hire a licensed process server in the state where the defendant currently resides or works. This ensures full compliance with the destination state's laws and provides the strongest defense against service challenges.</p>

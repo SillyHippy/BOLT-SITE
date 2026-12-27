@@ -9,7 +9,7 @@ import LocalPromoBanner from '@/components/ui/local-promo-banner';
 import AeoNotaryHubLinks from '@/components/seo/aeo-notary-hub-links';
 
 export const metadata: Metadata = {
-  title: "Can a Notary Notarize Documents I Sign Electronically in...",
+  title: "Can a Notary Notarize Documents I Sign Electronically in Oklahoma?",
   description: "Yes — Oklahoma notaries can notarize electronically signed documents. Learn the difference between electronic and digital signatures, Oklahoma law requirements,",
   keywords: 'electronic notarization, e-signature notary, digital notary oklahoma, electronic signature notarization, can a notary notarize electronic signature, Oklahoma e-notary',
   authors: [{ name: 'Just Legal Solutions' }],
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Can a Notary Notarize Documents I Sign Electronically in...',
+    title: "Can a Notary Notarize Documents I Sign Electronically in Oklahoma?",
     description: 'Yes — Oklahoma notaries can notarize electronically signed documents. Learn the difference between electronic and digital signatures, Oklahoma law requirements,',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

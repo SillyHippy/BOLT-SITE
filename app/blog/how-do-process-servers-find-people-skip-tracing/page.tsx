@@ -30,7 +30,7 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: "How Do Process Servers Find People? Skip Tracing Explaine...",
+  title: "How Do Process Servers Find People? Skip Tracing Explained",
   description: "Learn how Oklahoma process servers locate hard-to-find defendants. Discover skip tracing techniques, databases, surveillance methods, social media research, and",
   keywords: "how do process servers find people, skip tracing process serving, locate defendant oklahoma, skip tracing databases, find someone for service of process",
   openGraph: {
@@ -108,7 +108,7 @@ function Footer() {
             <li><Link href="/same-day-process-server" className="hover:text-white transition-colors">Rush Service</Link></li>
             <li><Link href="/same-day-process-server" className="hover:text-white transition-colors">Same-Day Service</Link></li>
             <li><Link href="/mobile-notary" className="hover:text-white transition-colors">Notary Services</Link></li>
-            <li><Link href="/services/skip-tracing" className="hover:text-white transition-colors">Skip Tracing</Link></li>
+            <li><Link href="/skip-tracing" className="hover:text-white transition-colors">Skip Tracing</Link></li>
           </ul>
         </div>
         <div>
@@ -134,7 +134,7 @@ function LocalPromoBanner() {
       <p className="text-blue-100 mb-6 max-w-2xl mx-auto">Just Legal Solutions offers professional skip tracing services across all 77 Oklahoma counties. From database searches to field surveillance, we have the tools and experience to locate even the hardest-to-find defendants.</p>
       <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
         <a href="tel:539-367-6832" className="px-6 py-3 bg-white text-blue-900 font-semibold rounded-lg hover:bg-slate-100 transition-colors">Call (539) 367-6832</a>
-        <Link href="/services/skip-tracing" className="px-6 py-3 border border-white text-white font-semibold rounded-lg hover:bg-white/10 transition-colors">Learn About Skip Tracing</Link>
+        <Link href="/skip-tracing" className="px-6 py-3 border border-white text-white font-semibold rounded-lg hover:bg-white/10 transition-colors">Learn About Skip Tracing</Link>
       </div>
     </div>
   );
@@ -355,7 +355,7 @@ export default function BlogPost() {
 
           <p className="leading-relaxed mb-6">If you have a defendant who cannot be found, do not let your case stall. Our skip tracing team is ready to put our databases, expertise, and field resources to work for you. From a basic digital search to a comprehensive locate investigation, we have the right service level for your situation and budget.</p>
 
-          <p className="leading-relaxed mb-6">Call <strong>Just Legal Solutions</strong> today at <strong>(539) 367-6832</strong> to discuss your skip tracing needs, or <Link href="/services/skip-tracing" className="text-blue-700 hover:underline">learn more about our skip tracing services</Link> online. With coverage across all 77 Oklahoma counties and a proven track record of locating even the most elusive defendants, we are the partner you need when finding someone is the first step toward justice.</p>
+          <p className="leading-relaxed mb-6">Call <strong>Just Legal Solutions</strong> today at <strong>(539) 367-6832</strong> to discuss your skip tracing needs, or <Link href="/skip-tracing" className="text-blue-700 hover:underline">learn more about our skip tracing services</Link> online. With coverage across all 77 Oklahoma counties and a proven track record of locating even the most elusive defendants, we are the partner you need when finding someone is the first step toward justice.</p>
 
           <AuthorBox />
         </article>

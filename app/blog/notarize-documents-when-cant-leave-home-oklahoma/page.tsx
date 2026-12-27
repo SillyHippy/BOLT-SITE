@@ -9,7 +9,7 @@ import LocalPromoBanner from '@/components/ui/local-promo-banner';
 import AeoNotaryHubLinks from '@/components/seo/aeo-notary-hub-links';
 
 export const metadata: Metadata = {
-  title: "How to Notarize Documents When You Cannot Leave Your Home...",
+  title: "How to Notarize Documents When You Cannot Leave Your Home in Oklahoma",
   description: "Homebound, in a hospital, or caring for an elderly loved one? Learn how mobile <Link href=\"/notary\" className='text-blue-600\">notary services</Link> bring docum",
   keywords: 'homebound notary, mobile notary house call, notary for elderly, hospital notary, nursing home notary oklahoma, hospice notary, notary comes to you',
   authors: [{ name: 'Just Legal Solutions' }],
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'How to Notarize Documents When You Cannot Leave Your Home...',
+    title: "How to Notarize Documents When You Cannot Leave Your Home in Oklahoma",
     description: 'Homebound, in a hospital, or caring for an elderly loved one? Learn how mobile notary services bring document authentication to your doorstep across Oklahoma.',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

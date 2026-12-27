@@ -9,7 +9,7 @@ import LocalPromoBanner from '@/components/ui/local-promo-banner';
 import AeoNotaryHubLinks from '@/components/seo/aeo-notary-hub-links';
 
 export const metadata: Metadata = {
-  title: "Can I Get a Notary to Come to My Office in Oklahoma? Mobi...",
+  title: "Can I Get a Notary to Come to My Office in Oklahoma? Mobile Notary Guide",
   description: "Learn how mobile notary office visits work in Oklahoma. Covers scheduling, travel radius, group discounts, document preparation, and what to expect from an onsi",
   keywords: 'mobile notary office visit, notary comes to you, onsite notary services tulsa, office notary Oklahoma, mobile notary workplace, corporate notary visit, notary at your office, business notary services',
   authors: [{ name: 'Just Legal Solutions' }],
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Can I Get a Notary to Come to My Office in Oklahoma? Mobi...',
+    title: "Can I Get a Notary to Come to My Office in Oklahoma? Mobile Notary Guide",
     description: 'Learn how mobile notary office visits work in Oklahoma. Covers scheduling, travel radius, group discounts, document preparation, and what to expect from an onsi',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

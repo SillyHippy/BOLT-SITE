@@ -42,13 +42,13 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: "What Makes a Process Server Reliable? 10 Traits to Look F...",
+  title: "What Makes a Process Server Reliable? 10 Traits to Look For",
   description: "Discover the 10 essential traits of a reliable process server. Learn what separates professional servers from amateurs and how to choose the right server in Okl",
   keywords:
     "reliable process server traits, professional process server qualities, trustworthy process server",
   twitter: {
     card: 'summary_large_image',
-    title: 'What Makes a Process Server Reliable? 10 Traits to Look F...',
+    title: "What Makes a Process Server Reliable? 10 Traits to Look For",
     description: 'Discover the 10 essential traits of a reliable process server. Learn what separates professional servers from amateurs and how to choose the right server in Okl',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

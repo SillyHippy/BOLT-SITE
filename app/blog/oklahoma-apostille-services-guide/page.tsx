@@ -9,7 +9,7 @@ import LocalPromoBanner from '@/components/ui/local-promo-banner';
 import AeoProcessServingHubLinks from '@/components/seo/aeo-process-serving-hub-links';
 
 export const metadata: Metadata = {
-  title: "Oklahoma Apostille Services: Authenticate Documents for I...",
+  title: "Oklahoma Apostille Services: Authenticate Documents for International Use",
   description: "Learn how Oklahoma apostille services authenticate documents for international use. Covers the Secretary of State process, timeline, and requirements.",
   keywords:
     'Oklahoma apostille, document authentication Oklahoma, apostille services Tulsa',
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Oklahoma Apostille Services: Authenticate Documents for I...',
+    title: "Oklahoma Apostille Services: Authenticate Documents for International Use",
     description: 'Learn how Oklahoma apostille services authenticate documents for international use. Covers the Secretary of State process, timeline, and requirements.',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

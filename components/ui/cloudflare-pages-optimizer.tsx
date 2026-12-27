@@ -38,8 +38,7 @@ export default function CloudflarePagesOptimizer({
       const criticalResources = [
         '/images/hero.webp',
         'https://justlegalsolutions.org/images/jls-logo.webp',
-        '/pricing',
-        '/services'
+        '/pricing'
       ];
 
       criticalResources.forEach(resource => {

@@ -214,7 +214,7 @@ export default function BlogPost() {
             Let us look at three scenarios where PI collaboration makes the difference between a stalled case and a successful serve:
           </p>
           <p>
-            <strong>Scenario A — The Moved Defendant:</strong> Your defendant relocated after a job change and left no forwarding address. A PI uses TLOxp or LexisNexis to identify the new residence, cross-references utility records to confirm occupancy, and provides the process server with a verified address. <Link href="/services/skip-tracing" className="text-blue-600 hover:underline">Our skip tracing services</Link> specialize in these exact situations across all 77 Oklahoma counties.
+            <strong>Scenario A — The Moved Defendant:</strong> Your defendant relocated after a job change and left no forwarding address. A PI uses TLOxp or LexisNexis to identify the new residence, cross-references utility records to confirm occupancy, and provides the process server with a verified address. <Link href="/skip-tracing" className="text-blue-600 hover:underline">Our skip tracing services</Link> specialize in these exact situations across all 77 Oklahoma counties.
           </p>
           <p>
             <strong>Scenario B — The Actively Evading Defendant:</strong> Your defendant knows they are being sued and is dodging service — hiding when they see a stranger approach, refusing to answer the door, or having others claim they are not home. A PI conducts surveillance that confirms residency and documents the evasion pattern. This evidence becomes critical if your firm needs to file a motion for alternative service methods.

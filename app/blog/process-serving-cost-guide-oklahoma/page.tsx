@@ -94,6 +94,14 @@ const faqs: { question: string; answer: string }[] = [
   {
     question: 'How much does a stakeout cost?',
     answer: 'Stakeouts start at $90 an hour and are billed hourly (2-hour minimum). It is the option when attempts at varied times are not enough and someone needs to be waiting on site when the defendant appears.'
+  },
+  {
+    question: 'When should I pay for fast process serving instead of standard service?',
+    answer: 'Choose rush or same-day service when: (1) your court deadline is within 7–10 days; (2) the defendant has been evading service and time is running out; (3) the case involves an emergency protective order or temporary restraining order; (4) a hearing cannot be continued without proof of service; or (5) the defendant is transient and may not be locatable for much longer. Standard service is the right fit for routine serves with flexible timelines.'
+  },
+  {
+    question: 'Does paying for faster service guarantee the defendant is served?',
+    answer: 'No. Faster service buys priority handling and quicker dispatch, not a guaranteed result. Success still depends on an accurate address and whether the defendant is evasive — which is why skip tracing starts at $50 and triple-attempt service starts at $255. We tell you what we find on every attempt so you can decide the next step.'
   }
 ];
 
@@ -223,7 +231,7 @@ export default function ProcessServingCostGuideOklahoma() {
 
             <h2>What Actually Affects the Price?</h2>
             <h3>1. Speed</h3>
-            <p>This is the single biggest driver. Standard service uses normal routing and field schedules, while rush, same-day, and after-hours service jump the queue. Same-day service requires a server to drop other work and head out immediately — which is why it costs more.</p>
+            <p>This is the single biggest driver. Standard service uses normal routing and field schedules, while rush, same-day, and after-hours service jump the queue. Rush and same-day also put your job at the front of our dispatch queue, so a server is assigned and on the road sooner. Same-day service requires a server to drop other work and head out immediately — which is why it costs more.</p>
             <h3>2. Distance</h3>
             <p>Inside the Tulsa metro and along major corridors, pricing is flat. For rural counties outside a 30–40 mile radius from Glenpool, a small travel surcharge or mileage may apply. We disclose any distance fees in writing before accepting the job.</p>
             <h3>3. Number of Attempts</h3>
@@ -310,6 +318,8 @@ export default function ProcessServingCostGuideOklahoma() {
 
             <h2>How to Budget for Your Case</h2>
             <p>For a typical uncontested civil matter where the defendant lives in the metro and is not avoiding service, plan on the standard $90 tier plus, optionally, $50 for upfront skip tracing if the address is more than a year old. For rush filings, budget $130; for a known evasive defendant, triple-attempt starts at $255. For weekend or after-hours emergencies, $295+. These starting numbers are predictable, so add them to your case budget instead of treating them as a surprise — and remember your written quote reflects the factors for your job.</p>
+
+            <p>And remember the other side of the ledger: a missed deadline costs far more than the upgrade. A motion for continuance, re-issued papers, extra attorney hours, and a 30–60 day delay routinely dwarf the difference between standard and rush. A $130 rush serve that holds your hearing date is usually the cheapest line item in the case.</p>
 
             <h2>Why Transparent Pricing Matters</h2>
             <p>Process serving is a deadline-driven service that touches every step of a case. Surprise fees and unclear quotes are not just annoying — they erode trust between you and counsel, between counsel and client, and between the parties and the court. Written, itemized quotes keep everyone aligned. That is why we publish the full menu at <Link href="/pricing">/pricing</Link> and stand behind every number.</p>

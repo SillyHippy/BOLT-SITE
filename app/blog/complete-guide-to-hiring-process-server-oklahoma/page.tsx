@@ -9,7 +9,7 @@ import LocalPromoBanner from '@/components/ui/local-promo-banner';
 import AeoProcessServingHubLinks from '@/components/seo/aeo-process-serving-hub-links';
 
 export const metadata: Metadata = {
-  title: "The Complete Guide to Hiring a Process Server in Oklahoma...",
+  title: "The Complete Guide to Hiring a Process Server in Oklahoma (2026)",
   description: "Learn how to hire a licensed process server in Oklahoma. Our 2026 guide covers licensing, pricing, and what to expect. Serving all 77 counties. Serving all 77 O",
   keywords: 'hire a process server Oklahoma, how to hire a process server, Oklahoma process server hiring guide, licensed process server Tulsa',
   authors: [{ name: 'Just Legal Solutions' }],
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'The Complete Guide to Hiring a Process Server in Oklahoma...',
+    title: "The Complete Guide to Hiring a Process Server in Oklahoma (2026)",
     description: 'Learn how to hire a licensed process server in Oklahoma. Our 2026 guide covers licensing, pricing, and what to expect. Serving all 77 counties. Serving all 77 O',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

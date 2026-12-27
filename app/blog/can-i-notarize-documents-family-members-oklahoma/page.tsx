@@ -80,7 +80,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://justlegalsolutions.org/blog/can-i-notarize-documents-family-members-oklahoma',
   },
-  title: "Can I Notarize Documents for Family Members in Oklahoma?...",
+  title: "Can I Notarize Documents for Family Members in Oklahoma?",
   description:
     "Learn Oklahoma's rules on notarizing for family members. Understand conflict of interest laws, when it's allowed, best practices & alternatives.",
   keywords:
@@ -101,7 +101,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Can I Notarize Documents for Family Members in Oklahoma?...',
+    title: "Can I Notarize Documents for Family Members in Oklahoma?",
     description: 'Learn Oklahoma',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

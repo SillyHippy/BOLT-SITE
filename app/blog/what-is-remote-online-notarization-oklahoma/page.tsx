@@ -9,7 +9,7 @@ import LocalPromoBanner from '@/components/ui/local-promo-banner';
 import AeoNotaryHubLinks from '@/components/seo/aeo-notary-hub-links';
 
 export const metadata: Metadata = {
-  title: "What is Remote Online Notarization and How Does It Work i...",
+  title: "What is Remote Online Notarization and How Does It Work in Oklahoma?",
   description: "Remote online notarization (RON) is now legal in Oklahoma. Learn how RON works step-by-step, technology requirements, Oklahoma law, and how it compares to tradi",
   keywords: 'remote online notarization oklahoma, RON notary, online notary services, virtual notarization, Oklahoma remote notary, how does online notarization work',
   authors: [{ name: 'Just Legal Solutions' }],
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'What is Remote Online Notarization and How Does It Work i...',
+    title: "What is Remote Online Notarization and How Does It Work in Oklahoma?",
     description: 'Remote online notarization (RON) is now legal in Oklahoma. Learn how RON works step-by-step, technology requirements, Oklahoma law, and how it compares to tradi',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

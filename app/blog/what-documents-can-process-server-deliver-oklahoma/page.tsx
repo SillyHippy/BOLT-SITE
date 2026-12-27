@@ -80,7 +80,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://justlegalsolutions.org/blog/what-documents-can-process-server-deliver-oklahoma',
   },
-  title: "What Documents Can a Process Server Deliver in Oklahoma?...",
+  title: "What Documents Can a Process Server Deliver in Oklahoma? Complete List",
   description:
     "Comprehensive guide to documents a process server can deliver in Oklahoma. Learn about summons, subpoenas, divorce papers, eviction notices & more under Title 12 O.S.",
   keywords:
@@ -101,7 +101,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'What Documents Can a Process Server Deliver in Oklahoma?...',
+    title: "What Documents Can a Process Server Deliver in Oklahoma? Complete List",
     description: 'Comprehensive guide to documents a process server can deliver in Oklahoma. Learn about summons, subpoenas, divorce papers, eviction notices & more under Title 1',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

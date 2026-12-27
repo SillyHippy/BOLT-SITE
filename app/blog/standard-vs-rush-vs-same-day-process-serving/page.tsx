@@ -8,7 +8,7 @@ import { Footer } from '@/components/ui/footer';
 import LocalPromoBanner from '@/components/ui/local-promo-banner';
 
 export const metadata: Metadata = {
-  title: "Standard vs Rush vs Same-Day Process Serving: Which Do Yo...",
+  title: "Standard vs Rush vs Same-Day Process Serving: Which Do You Need?",
   description: "Compare standard, rush, and same-day process serving tiers. Learn how to choose the right service level for your Oklahoma case timeline and court deadlines.",
   keywords: 'standard vs rush process serving, same day process server, process service tiers, process serving Oklahoma, rush process service, same-day process serving, after-hours process server',
   authors: [{ name: 'Just Legal Solutions' }],

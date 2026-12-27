@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T16:51:23.721Z",
+  "generatedAt": "2026-12-27T17:44:31.310Z",
   "siteContentReviewDate": "2026-12-27",
   "defaultDatePublished": "2025-03-01",
   "pages": {
@@ -25,12 +25,6 @@
       "datePublished": "2025-03-01",
       "dateModified": "2026-07-09",
       "sourceFile": "app/(main)/compare/page.tsx",
-      "fileMtime": "2026-07-09"
-    },
-    "/compare/process-server-vs-sheriff": {
-      "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
-      "sourceFile": "app/(main)/compare/process-server-vs-sheriff/page.tsx",
       "fileMtime": "2026-07-09"
     },
     "/courier-services": {
@@ -309,29 +303,11 @@
       "sourceFile": "app/(main)/seo/legal-posting-process-server/page.tsx",
       "fileMtime": "2026-12-21"
     },
-    "/seo/process-server-nowata": {
-      "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
-      "sourceFile": "app/(main)/seo/process-server-nowata/page.tsx",
-      "fileMtime": "2026-07-09"
-    },
-    "/seo/process-server-vinita": {
-      "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
-      "sourceFile": "app/(main)/seo/process-server-vinita/page.tsx",
-      "fileMtime": "2026-07-09"
-    },
     "/seo-dashboard": {
       "datePublished": "2025-03-01",
       "dateModified": "2026-11-06",
       "sourceFile": "app/(main)/seo-dashboard/page.tsx",
       "fileMtime": "2026-11-06"
-    },
-    "/services": {
-      "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
-      "sourceFile": "app/(main)/services/page.tsx",
-      "fileMtime": "2026-07-09"
     },
     "/sitemap": {
       "datePublished": "2025-03-01",
@@ -638,12 +614,6 @@
       "dateModified": "2026-08-22",
       "sourceFile": "app/blog/corporate-resolution-notarization-board-meetings-shareholder-votes-oklahoma/page.tsx",
       "fileMtime": "2026-08-22"
-    },
-    "/blog/cost-difference-fast-vs-standard-process-serving": {
-      "datePublished": "2025-03-01",
-      "dateModified": "2026-12-21",
-      "sourceFile": "app/blog/cost-difference-fast-vs-standard-process-serving/page.tsx",
-      "fileMtime": "2026-12-21"
     },
     "/blog/courier-services-integrate-process-serving-workflows-oklahoma": {
       "datePublished": "2025-03-01",
@@ -2324,12 +2294,6 @@
       "dateModified": "2026-12-21",
       "sourceFile": "app/leave-review/page.tsx",
       "fileMtime": "2026-12-21"
-    },
-    "/legal-glossary": {
-      "datePublished": "2025-03-01",
-      "dateModified": "2026-07-09",
-      "sourceFile": "app/legal-glossary/page.tsx",
-      "fileMtime": "2026-07-09"
     },
     "/loan-signing-agent-tulsa": {
       "datePublished": "2025-03-01",

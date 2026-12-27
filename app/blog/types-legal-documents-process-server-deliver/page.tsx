@@ -8,7 +8,7 @@ import { Footer } from '@/components/ui/footer';
 import LocalPromoBanner from '@/components/ui/local-promo-banner';
 
 export const metadata: Metadata = {
-  title: "What Legal Documents Can a Process Server Deliver? Comple...",
+  title: "What Legal Documents Can a Process Server Deliver? Complete List",
   description: "Comprehensive list of legal documents that process servers can deliver in Oklahoma. From summons to subpoenas to eviction notices. Serving all 77 Oklahoma count",
   keywords: 'what documents can a process server serve, types of legal documents served, process server document types',
   authors: [{ name: 'Just Legal Solutions' }],

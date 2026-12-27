@@ -8,7 +8,7 @@ import { Footer } from '@/components/ui/footer';
 import LocalPromoBanner from '@/components/ui/local-promo-banner';
 
 export const metadata: Metadata = {
-  title: "Oklahoma Virtual Assistant Services for Law Firms: Comple...",
+  title: "Oklahoma Virtual Assistant Services for Law Firms: Complete Guide",
   description: "Guide to virtual assistant services for Oklahoma law firms. Learn about tasks, benefits, security, and how to get started with legal VA services. Serving all 77",
   keywords: 'virtual assistant law firm Oklahoma, legal VA services, law firm outsourcing, legal virtual assistant, Oklahoma law firm support, remote legal assistant, legal administrative support, attorney virtual assistant',
   authors: [{ name: 'Just Legal Solutions' }],

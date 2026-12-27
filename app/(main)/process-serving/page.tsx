@@ -518,7 +518,7 @@ export default function ProcessServingPage() {
                             </div>
                         </div>
                         <p className="text-sm text-gray-500 text-center">
-                            <Link href="/pricing" className="text-blue-600 hover:underline font-medium">View complete pricing details →</Link> &bull; All prices are starting rates &bull; Same-day and emergency dispatch depend on location and server availability &bull; Distance charges for distant counties quoted upfront
+                            <Link href="/pricing" className="text-blue-600 hover:underline font-medium">View complete pricing details →</Link> &bull; <Link href="/blog/process-serving-cost-guide-oklahoma" className="text-blue-600 hover:underline font-medium">What a process server costs in Oklahoma →</Link> &bull; All prices are starting rates &bull; Same-day and emergency dispatch depend on location and server availability &bull; Distance charges for distant counties quoted upfront
                         </p>
                     </section>
 

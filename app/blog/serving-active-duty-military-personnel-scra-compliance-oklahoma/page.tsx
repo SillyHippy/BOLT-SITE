@@ -305,7 +305,7 @@ export default function BlogPost() {
             reflects the official Department of Defense records, which take the guesswork out of determining 
             whether someone is currently covered. For more on Oklahoma's general timing rules for service 
             of process, see our article on the{' '}
-            <Link href="/blog/oklahoma-180-day-rule-service-process-explained" className="text-blue-600 hover:underline">
+            <Link href="/blog/oklahoma-180-day-rule-service-process" className="text-blue-600 hover:underline">
               Oklahoma 180-day service rule
             </Link>.
           </p>
@@ -482,14 +482,14 @@ export default function BlogPost() {
           <p>
             For a deeper dive into how Oklahoma's 180-day rule works, check out our detailed article 
             on the{' '}
-            <Link href="/blog/oklahoma-180-day-rule-service-process-explained" className="text-blue-600 hover:underline">
+            <Link href="/blog/oklahoma-180-day-rule-service-process" className="text-blue-600 hover:underline">
               Oklahoma 180-day service rule
             </Link>.
           </p>
 
           <p className="text-gray-700 italic mt-6 mb-8">
             Need a process server who understands Oklahoma's military installations and SCRA requirements?{' '}
-            <Link href="/services" className="text-blue-600 hover:underline">
+            <Link href="/pricing" className="text-blue-600 hover:underline">
               Learn about our process serving services
             </Link>{' '}
             and how we handle military cases across all 77 Oklahoma counties.

@@ -4,8 +4,8 @@ import { ChevronRight, Phone, TrendingUp, Users, FileText, Handshake, CheckCircl
 import UnifiedSchema from '@/components/UnifiedSchema';
 
 export const metadata: Metadata = {
-  title: 'Volume Process Serving & Bulk Rates Oklahoma | Just Legal Solutions',
-  description: 'Volume process serving for Oklahoma firms and businesses. Bulk serve pricing, consolidated invoicing, priority scheduling. Lender program $50 + mileage. Call (539) 367-6832.',
+  title: 'Volume Process Serving & Bulk Rates Oklahoma',
+  description: 'Volume process serving for Oklahoma firms: batched jobs from about $50 per extra job, consolidated invoicing, priority scheduling. Call (539) 367-6832.',
   keywords: 'volume process serving oklahoma, bulk process server rates, high volume process server tulsa, batch process serving oklahoma, wholesale process serving, volume discounts process server',
   authors: [{ name: 'Just Legal Solutions', url: 'https://justlegalsolutions.org' }],
   creator: 'Just Legal Solutions',

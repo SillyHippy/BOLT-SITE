@@ -204,7 +204,7 @@ export default function BlogPost() {
                   Just Legal Solutions' team of Oklahoma notaries carries comprehensive E&O insurance and follows meticulous journal-keeping practices — so you never have to worry about the risks we've described.
                 </p>
                 <div className="flex flex-wrap gap-3">
-                  <Link href="/notary-services" className="inline-block px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition">
+                  <Link href="/mobile-notary" className="inline-block px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition">
                     Explore Our Notary Services
                   </Link>
                   <Link href="/contact" className="inline-block px-4 py-2 bg-white text-blue-600 border border-blue-600 rounded-md hover:bg-blue-50 transition">
@@ -381,7 +381,7 @@ export default function BlogPost() {
                   Whether you need a single document notarized or ongoing support for your business, Just Legal Solutions provides fully insured, bonded, and trained notary professionals across all 77 Oklahoma counties.
                 </p>
                 <div className="flex flex-wrap gap-3">
-                  <Link href="/notary-services" className="inline-block px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition">
+                  <Link href="/mobile-notary" className="inline-block px-4 py-2 bg-blue-600 text-white rounded-md hover:bg-blue-700 transition">
                     View Our Notary Services
                   </Link>
                   <Link href="/contact" className="inline-block px-4 py-2 bg-white text-blue-600 border border-blue-600 rounded-md hover:bg-blue-50 transition">

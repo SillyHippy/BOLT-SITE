@@ -80,7 +80,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://justlegalsolutions.org/blog/what-to-bring-notary-appointment-oklahoma',
   },
-  title: "What Should I Bring When Getting Documents Notarized in O...",
+  title: "What Should I Bring When Getting Documents Notarized in Oklahoma?",
   description:
     "Complete guide to preparing for your Oklahoma notary appointment. Learn ID requirements, document prep, witness rules & common mistakes to avoid.",
   keywords:
@@ -101,7 +101,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'What Should I Bring When Getting Documents Notarized in O...',
+    title: "What Should I Bring When Getting Documents Notarized in Oklahoma?",
     description: 'Complete guide to preparing for your Oklahoma notary appointment. Learn ID requirements, document prep, witness rules & common mistakes to avoid. Serving all 77',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

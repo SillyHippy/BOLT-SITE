@@ -8,7 +8,7 @@ import { Footer } from '@/components/ui/footer';
 import LocalPromoBanner from '@/components/ui/local-promo-banner';
 
 export const metadata: Metadata = {
-  title: "The Future of Electronic Filing and Service in Oklahoma C...",
+  title: "The Future of Electronic Filing and Service in Oklahoma Courts",
   description: "Oklahoma eFiling via OSCN is expanding in 2026, but electronic court filing does not satisfy service of process—learn what changes and what stays the same.",
   keywords: 'Oklahoma electronic filing, eFiling Oklahoma courts, electronic court service',
   authors: [{ name: 'Just Legal Solutions' }],

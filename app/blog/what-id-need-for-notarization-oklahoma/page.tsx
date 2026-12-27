@@ -80,7 +80,7 @@ export const metadata: Metadata = {
   alternates: {
     canonical: 'https://justlegalsolutions.org/blog/what-id-need-for-notarization-oklahoma',
   },
-  title: "What ID Do I Need for Notarization in Oklahoma? Requireme...",
+  title: "What ID Do I Need for Notarization in Oklahoma?",
   description:
     "Complete guide to Oklahoma notary ID requirements. Learn acceptable ID types, expired ID rules, alternatives for those without ID & foreign passport policies.",
   keywords:
@@ -101,7 +101,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'What ID Do I Need for Notarization in Oklahoma? Requireme...',
+    title: "What ID Do I Need for Notarization in Oklahoma?",
     description: 'Complete guide to Oklahoma notary ID requirements. Learn acceptable ID types, expired ID rules, alternatives for those without ID & foreign passport policies.',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

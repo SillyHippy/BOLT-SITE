@@ -112,8 +112,7 @@ export default function CloudflarePerformanceMonitor() {
       // Preload critical resources for CDN
       const criticalResources = [
         'https://justlegalsolutions.org/images/jls-logo.webp',
-        '/pricing',
-        '/services'
+        '/pricing'
       ];
 
       criticalResources.forEach(resource => {

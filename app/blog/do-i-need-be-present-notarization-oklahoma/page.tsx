@@ -9,7 +9,7 @@ import LocalPromoBanner from '@/components/ui/local-promo-banner';
 import AeoNotaryHubLinks from '@/components/seo/aeo-notary-hub-links';
 
 export const metadata: Metadata = {
-  title: "Do I Need to Be Present When Documents Are Notarized in O...",
+  title: "Do I Need to Be Present When Documents Are Notarized in Oklahoma?",
   description: "Physical presence is generally required for notarization in Oklahoma. Learn the presence rules, RON exceptions, penalties for violation, and your alternatives.",
   keywords: 'do I need to be present for notary, remote notarization, signer presence requirement, Oklahoma notary presence, physical presence notarization',
   authors: [{ name: 'Just Legal Solutions' }],
@@ -27,7 +27,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Do I Need to Be Present When Documents Are Notarized in O...',
+    title: "Do I Need to Be Present When Documents Are Notarized in Oklahoma?",
     description: 'Physical presence is generally required for notarization in Oklahoma. Learn the presence rules, RON exceptions, penalties for violation, and your alternatives.',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

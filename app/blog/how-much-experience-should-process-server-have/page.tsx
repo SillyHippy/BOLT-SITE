@@ -42,13 +42,13 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: "How Much Experience Should a Process Server Have? | Just...",
+  title: "How Much Experience Should a Process Server Have?",
   description: "Learn about process server experience requirements, why experience matters, and what qualifications to look for when hiring a process server in Oklahoma.",
   keywords:
     "process server experience requirements, qualified process server, experienced process server oklahoma",
   twitter: {
     card: 'summary_large_image',
-    title: 'How Much Experience Should a Process Server Have? | Just...',
+    title: "How Much Experience Should a Process Server Have?",
     description: 'Learn about process server experience requirements, why experience matters, and what qualifications to look for when hiring a process server in Oklahoma.',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

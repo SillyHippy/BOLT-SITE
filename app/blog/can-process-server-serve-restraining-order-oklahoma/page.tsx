@@ -12,7 +12,7 @@ import AeoProcessServingHubLinks from '@/components/seo/aeo-process-serving-hub-
 
 export const metadata: Metadata = {
   openGraph: {
-    title: 'Can a Process Server Serve a Restraining Order in Oklahom...',
+    title: "Can a Process Server Serve a Restraining Order in Oklahoma?",
     description: 'Learn about protective order service requirements in Oklahoma, emergency procedures, safety considerations, and timeline requirements for process servers.',
     url: 'https://justlegalsolutions.org/blog/can-process-server-serve-restraining-order-oklahoma',
     siteName: 'Just Legal Solutions',
@@ -25,13 +25,13 @@ export const metadata: Metadata = {
       alt: 'Just Legal Solutions blog — Oklahoma process serving and legal support',
     }],
   },
-  title: "Can a Process Server Serve a Restraining Order in Oklahom...",
+  title: "Can a Process Server Serve a Restraining Order in Oklahoma?",
   description: "Learn about protective order service requirements in Oklahoma, emergency procedures, safety considerations, and timeline requirements for process servers.",
   keywords:
     "process server restraining order, serve protective order oklahoma, emergency process serving, Oklahoma protective order service, VPO service",
   twitter: {
     card: 'summary_large_image',
-    title: 'Can a Process Server Serve a Restraining Order in Oklahom...',
+    title: "Can a Process Server Serve a Restraining Order in Oklahoma?",
     description: 'Learn about protective order service requirements in Oklahoma, emergency procedures, safety considerations, and timeline requirements for process servers.',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

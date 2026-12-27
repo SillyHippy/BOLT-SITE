@@ -4,7 +4,7 @@ import { Phone, Mail, Clock, CheckCircle, FileText, MapPin, ShieldCheck, HelpCir
 import UnifiedSchema from '@/components/UnifiedSchema';
 
 export const metadata: Metadata = {
-  title: 'Submit a Job | Oklahoma Process Serving Intake — Just Legal Solutions',
+  title: 'Submit a Job | Oklahoma Process Serving Intake',
   description: 'Submit a process serving job to Just Legal Solutions. Use our serve request form — no customer login. Or call or text (539) 367-6832.',
   keywords: 'submit process serving job oklahoma, serve request form, process server intake tulsa, send legal documents for service, oklahoma process serving submission',
   authors: [{ name: 'Just Legal Solutions', url: 'https://justlegalsolutions.org' }],

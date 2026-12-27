@@ -30,7 +30,7 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: "What Proof Do I Get That Documents Were Served in Oklahom...",
+  title: "What Proof Do I Get That Documents Were Served in Oklahoma?",
   description: "Learn what proof of service you receive after documents are served in Oklahoma. Understand affidavits of service, GPS tracking, photos, court-admissible documen",
   keywords: "proof of service oklahoma, affidavit of service, what is proof of service, process server documentation, return of service oklahoma, court proof of service",
   openGraph: {
@@ -111,7 +111,7 @@ function Footer() {
             <li><Link href="/same-day-process-server" className="hover:text-white transition-colors">Rush Service</Link></li>
             <li><Link href="/same-day-process-server" className="hover:text-white transition-colors">Same-Day Service</Link></li>
             <li><Link href="/mobile-notary" className="hover:text-white transition-colors">Notary Services</Link></li>
-            <li><Link href="/services/skip-tracing" className="hover:text-white transition-colors">Skip Tracing</Link></li>
+            <li><Link href="/skip-tracing" className="hover:text-white transition-colors">Skip Tracing</Link></li>
           </ul>
         </div>
         <div>

@@ -42,13 +42,13 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-  title: "Is It Legal to Serve Someone Yourself Instead of Hiring a...",
+  title: "Is It Legal to Serve Someone Yourself Instead of Hiring a Professional in Oklahoma?",
   description: "Learn about Oklahoma's self-service rules for legal documents. Discover the risks of DIY process serving, when professionals are required, and the true cost com",
   keywords:
     "can I serve papers myself oklahoma, self service legal documents, DIY process serving",
   twitter: {
     card: 'summary_large_image',
-    title: 'Is It Legal to Serve Someone Yourself Instead of Hiring a...',
+    title: "Is It Legal to Serve Someone Yourself Instead of Hiring a Professional in Oklahoma?",
     description: 'Learn about Oklahoma',
     images: ['https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.png'],
   },

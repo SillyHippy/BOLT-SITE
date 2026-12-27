@@ -218,7 +218,7 @@ export default function BlogPost() {
             When any of these red flags appear, a professional Oklahoma notary must refuse the notarization. This is not optional — it is both a right and a duty. Document the refusal in your notary journal, including the specific concerns that led to your decision. This documentation protects you legally and demonstrates that you acted responsibly.
           </p>
           <p>
-            <Link href="/notary-services" className="text-blue-600 hover:underline">Schedule a mobile notary who understands Oklahoma's capacity requirements</Link> for your healthcare facility signing needs.
+            <Link href="/mobile-notary" className="text-blue-600 hover:underline">Schedule a mobile notary who understands Oklahoma's capacity requirements</Link> for your healthcare facility signing needs.
           </p>
 
           <h2>The "Lucid Interval" Rule: Notarizing During Periods of Clarity</h2>

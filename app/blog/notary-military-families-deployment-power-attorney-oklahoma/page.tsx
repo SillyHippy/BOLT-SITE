@@ -452,7 +452,7 @@ export default function BlogPost() {
               We know the clock is ticking. Just Legal Solutions provides mobile notary services for military families across all 77 Oklahoma counties — including base housing areas around Tinker AFB, Fort Sill, Vance AFB, Altus AFB, and McAlester. We work evenings and weekends because deployment schedules do not wait for business hours. Whether you need a single POA notarized or a complete deployment document package, we have you covered.
             </p>
             <p className="text-blue-800">
-              <Link href="/notary-services" className="text-blue-600 font-semibold hover:underline">
+              <Link href="/mobile-notary" className="text-blue-600 font-semibold hover:underline">
                 Explore our notary services
               </Link>{' '}
               or visit our{' '}

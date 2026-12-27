@@ -20,7 +20,7 @@ interface DynamicBreadcrumbSchemaProps {
  * <DynamicBreadcrumbSchema
  *   items={[
  *     { name: 'Services', url: '/pricing' },
- *     { name: 'Process Serving', url: '/services/process-serving' }
+ *     { name: 'Process Serving', url: '/process-serving' }
  *   ]}
  * />
  */

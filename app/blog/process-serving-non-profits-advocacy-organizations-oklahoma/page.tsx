@@ -246,7 +246,7 @@ export default function BlogPost() {
             Licensed Oklahoma process servers are officers of the court under 12 O.S. § 158.1, authorized to serve process statewide across all 77 Oklahoma counties. To become licensed, a process server must be at least 18 years old, an Oklahoma resident for at least six months, of good moral character, and carry a $5,000 bond. When you hire a licensed server, you are getting someone who understands the nuanced requirements for each defendant type and can navigate the multi-party complexity that advocacy cases often present.
           </p>
           <p>
-            <Link href="/services/courier" className="text-blue-600 hover:underline">When court documents need to reach multiple government offices across Oklahoma counties</Link>, reliable courier services complement process serving to keep your case moving efficiently.
+            <Link href="/courier-services" className="text-blue-600 hover:underline">When court documents need to reach multiple government offices across Oklahoma counties</Link>, reliable courier services complement process serving to keep your case moving efficiently.
           </p>
 
           <h2>Volunteer Immunity, Board Liability, and the Role of Proper Service</h2>
