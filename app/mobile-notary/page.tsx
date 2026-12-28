@@ -555,7 +555,7 @@ export default function MobileNotaryPage() {
               <div>
                 <p className="uppercase tracking-widest text-blue-200 mb-4">Mobile Notary | 24/7 Dispatch</p>
                 <h1 className="text-4xl md:text-5xl font-bold mb-6">
-                  Hospital, Jail, and Loan Signing Specialists Serving Tulsa Metro
+                  Mobile Notary Services Across Oklahoma
                 </h1>
                 <p className="text-lg text-blue-100 leading-relaxed mb-6">
                   Just Legal Solutions is a Glenpool-based legal support firm delivering on-demand mobile notarizations throughout Tulsa, Glenpool, Broken Arrow, Bixby, Jenks, Sapulpa, Sand Springs, Owasso, Collinsville, and every corner of Creek, Wagoner, and Osage counties. Clients rely on us for hospital signings, detention center notarizations, high-stakes real estate loan closings, structured settlement executions, and compassionate late-night visits. Call (539) 367-6832 or email info@JustLegalSolutions.org to reach a commissioned Oklahoma notary who can be at your door, bedside, lobby, or closing table when it matters.

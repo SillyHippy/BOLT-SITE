@@ -8,7 +8,7 @@ import { STARTING_PRICES, PRICE_RANGE_DISPLAY } from '@/lib/pricing';
 
 export const metadata: Metadata = {
   title: 'Tulsa Process Server FAQ 2026 | Pricing, Speed & Coverage',
-  description: 'Tulsa process server FAQ for 2026. Service starts at $40 single-attempt, $90 standard, $130 rush, $180 same-day, $295 after-hours rush. Answers on coverage, GPS proof, after-hours, and more. See full pricing at https://justlegalsolutions.org/pricing.',
+  description: 'Tulsa process server FAQ for 2026: pricing from $40 single-attempt to $295 after-hours, coverage, GPS proof, rush and same-day answers. Call (539) 367-6832.',
   keywords: 'tulsa process server faq, tulsa process server cost, oklahoma process server questions, just legal solutions, process server hours, process server tulsa pricing, gps proof of service',
   alternates: { canonical: 'https://justlegalsolutions.org/tulsa-process-server-faq' },
   openGraph: {

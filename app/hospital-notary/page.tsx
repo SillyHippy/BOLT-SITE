@@ -30,7 +30,7 @@ import {
 const canonicalUrl = 'https://justlegalsolutions.org/hospital-notary';
 
 export const metadata: Metadata = {
-  title: 'Hospital & Jail Notary Oklahoma | 24/7 Medical Notary',
+  title: 'Hospital Notary Oklahoma | 24/7 Bedside Signings',
   description: '24/7 HIPAA-aware hospital and jail notary services across Oklahoma for advance directives, healthcare proxies, and POAs. Call (539) 367-6832.',
   keywords: [
     'hospital notary Tulsa',

@@ -103,7 +103,7 @@ export default function OklahomaCityMobileNotaryPage() {
               <div>
                 <p className="uppercase tracking-widest text-blue-200 mb-4">Oklahoma City Mobile Notary | 24/7 Dispatch</p>
                 <h1 className="text-4xl md:text-5xl font-bold mb-6">
-                  Hospital, Jail, and Loan Signing Specialists Serving Oklahoma City
+                  Mobile Notary Services in Oklahoma City, Oklahoma
                 </h1>
                 <p className="text-lg text-blue-100 leading-relaxed mb-6">
                   Just Legal Solutions delivers on-demand mobile notarizations throughout Oklahoma City and all of Oklahoma County. Clients rely on us for hospital signings at INTEGRIS Health, Mercy Hospital, and OU Health, detention center notarizations at Oklahoma County Detention Center, high-stakes real estate loan closings, and compassionate late-night visits. Call (539) 367-6832 to reach a commissioned Oklahoma notary.

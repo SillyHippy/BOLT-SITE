@@ -103,7 +103,7 @@ export default function EdmondMobileNotaryPage() {
               <div>
                 <p className="uppercase tracking-widest text-blue-200 mb-4">Edmond Mobile Notary | 24/7 Dispatch</p>
                 <h1 className="text-4xl md:text-5xl font-bold mb-6">
-                  Hospital, Jail, and Loan Signing Specialists Serving Edmond
+                  Mobile Notary Services in Edmond, Oklahoma
                 </h1>
                 <p className="text-lg text-blue-100 leading-relaxed mb-6">
                   Just Legal Solutions delivers on-demand mobile notarizations throughout Edmond and all of Oklahoma County. Clients rely on us for hospital signings at INTEGRIS Health Edmond and OU Medical Center Edmond, detention center notarizations at Edmond Municipal Jail, high-stakes real estate loan closings, and compassionate late-night visits. Call (539) 367-6832 to reach a commissioned Oklahoma notary.

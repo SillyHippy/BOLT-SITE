@@ -103,7 +103,7 @@ export default function TulsaMobileNotaryPage() {
               <div>
                 <p className="uppercase tracking-widest text-blue-200 mb-4">Tulsa Mobile Notary | 24/7 Dispatch</p>
                 <h1 className="text-4xl md:text-5xl font-bold mb-6">
-                  Hospital, Jail, and Loan Signing Specialists Serving Tulsa
+                  Mobile Notary Services in Tulsa, Oklahoma
                 </h1>
                 <p className="text-lg text-blue-100 leading-relaxed mb-6">
                   Just Legal Solutions delivers on-demand mobile notarizations throughout Tulsa and all of Tulsa County. Clients rely on us for hospital signings at Saint Francis Hospital, Hillcrest Medical Center, Ascension St. John, detention center notarizations at David L. Moss Criminal Justice Center, high-stakes real estate loan closings, and compassionate late-night visits. Call (539) 367-6832 to reach a commissioned Oklahoma notary.

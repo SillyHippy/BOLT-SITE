@@ -557,7 +557,7 @@ export default function TulsaProcessServerPage() {
         {/* Comprehensive Neighborhoods & Service Areas */}
         <section className="mb-12">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold text-gray-900 mb-4">Serving Every Corner of Tulsa County</h2>
+            <h2 className="text-3xl font-bold text-gray-900 mb-4">Neighborhoods We Serve in Tulsa</h2>
             <p className="text-lg text-gray-600 max-w-3xl mx-auto">
               Professional process serving throughout all Tulsa neighborhoods, suburbs, and surrounding communities
             </p>
