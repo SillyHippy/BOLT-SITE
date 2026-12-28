@@ -49,7 +49,7 @@ const faqs: { question: string; answer: string }[] = [
   },
   {
     question: "Is a private process server more expensive than the sheriff?",
-    answer: "Private process servers typically charge $60-$85 for standard service in Tulsa and Oklahoma City metro areas, which is $10-$35 more than the sheriff's $50 fee. However, private servers often include multiple attempts, GPS tracking, and faster service in their base fee. When you factor in success rates and speed, the total cost difference becomes negligible."
+    answer: "Private process server pricing at Just Legal Solutions starts at $40 for a single attempt and $90 for standard service (up to 3 attempts, 5-10 business days), with rush at $130 (1-3 business days) and same-day at $180 (4-8 hours). The sheriff's fee is about $50 per case, per address, but private servers typically include multiple attempts, GPS tracking, and faster service in the base price. When you factor in success rates and speed, the total cost difference is often small."
   },
   {
     question: "How long does it take for the sheriff to serve papers in Oklahoma?",
@@ -149,7 +149,7 @@ export default function SheriffVsPrivateProcessServerOklahoma() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 -mt-8 relative z-10 pb-16">
           <article className="prose prose-lg prose-blue max-w-none bg-white p-8 md:p-12 rounded-2xl shadow-lg border border-gray-100">
             <p>When you need legal documents served in Oklahoma, you face an important decision: Should you use the county sheriff&apos;s department or hire a private process server? This choice can significantly impact how quickly your case moves forward, how much you spend, and whether service is completed successfully.</p>
-            <p>Both options are legally valid under Oklahoma law, but they offer very different experiences. The sheriff&apos;s office charges a flat $50 fee statewide, while private process servers typically charge $60 to $85 per service. Yet the price difference tells only part of the story. Success rates, speed, flexibility, and customer service vary dramatically between these two options.</p>
+            <p>Both options are legally valid under Oklahoma law, but they offer very different experiences. The sheriff&apos;s office charges a flat fee of about $50 statewide, while private process servers set their own rates. Just Legal Solutions starts at $40 for a single attempt and $90 for standard service with up to 3 attempts. Yet the price difference tells only part of the story. Success rates, speed, flexibility, and customer service vary dramatically between these two options.</p>
             <p>This comprehensive guide breaks down everything you need to know to make the right choice for your specific situation. Whether you&apos;re an attorney managing multiple cases or an individual navigating the legal system for the first time, understanding these differences will save you time, money, and frustration.</p>
 
             <h2>Understanding Sheriff&apos;s Department Service in Oklahoma</h2>
@@ -279,44 +279,44 @@ export default function SheriffVsPrivateProcessServerOklahoma() {
               <li>Potential re-service fees if initial attempts fail</li>
             </ul>
 
-            <h3>Private Process Server Fees in Oklahoma</h3>
+            <h3>Private Process Server Fees in Oklahoma (Just Legal Solutions Rates)</h3>
 
             <div className="overflow-x-auto my-8">
               <table className="min-w-full border border-gray-200 rounded-lg">
                 <thead className="bg-gray-50">
                   <tr>
                     <th className="px-4 py-3 text-left text-sm font-semibold text-gray-900 border-b">Service Type</th>
-                    <th className="px-4 py-3 text-left text-sm font-semibold text-gray-900 border-b">Fee Range</th>
+                    <th className="px-4 py-3 text-left text-sm font-semibold text-gray-900 border-b">Fee</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr className="border-b">
-                    <td className="px-4 py-3 text-sm text-gray-700">Standard service (Tulsa metro)</td>
-                    <td className="px-4 py-3 text-sm text-gray-700">$85.00 - $90.00</td>
+                    <td className="px-4 py-3 text-sm text-gray-700">Single-attempt service</td>
+                    <td className="px-4 py-3 text-sm text-gray-700">$40.00</td>
                   </tr>
                   <tr className="border-b">
-                    <td className="px-4 py-3 text-sm text-gray-700">Standard service (Oklahoma City metro)</td>
-                    <td className="px-4 py-3 text-sm text-gray-700">$85.00 - $90.00</td>
+                    <td className="px-4 py-3 text-sm text-gray-700">Standard service (up to 3 attempts, 5-10 business days)</td>
+                    <td className="px-4 py-3 text-sm text-gray-700">$90.00</td>
                   </tr>
                   <tr className="border-b">
-                    <td className="px-4 py-3 text-sm text-gray-700">Rural/remote counties</td>
-                    <td className="px-4 py-3 text-sm text-gray-700">$125.00 - $130.00</td>
+                    <td className="px-4 py-3 text-sm text-gray-700">Rush service (1-3 business days)</td>
+                    <td className="px-4 py-3 text-sm text-gray-700">$130.00</td>
                   </tr>
                   <tr className="border-b">
-                    <td className="px-4 py-3 text-sm text-gray-700">Rush/same-day service</td>
-                    <td className="px-4 py-3 text-sm text-gray-700">Starting at $180.00</td>
+                    <td className="px-4 py-3 text-sm text-gray-700">Same-day service (4-8 hours)</td>
+                    <td className="px-4 py-3 text-sm text-gray-700">$180.00</td>
                   </tr>
                   <tr className="border-b">
-                    <td className="px-4 py-3 text-sm text-gray-700">Emergency (2-hour) service</td>
-                    <td className="px-4 py-3 text-sm text-gray-700">$295.00+</td>
+                    <td className="px-4 py-3 text-sm text-gray-700">After-hours service (2-hour response)</td>
+                    <td className="px-4 py-3 text-sm text-gray-700">$295.00</td>
                   </tr>
                   <tr className="border-b">
                     <td className="px-4 py-3 text-sm text-gray-700">Skip tracing</td>
-                    <td className="px-4 py-3 text-sm text-gray-700">$50.00 - $150.00</td>
+                    <td className="px-4 py-3 text-sm text-gray-700">Starts at $50.00</td>
                   </tr>
                   <tr className="border-b">
                     <td className="px-4 py-3 text-sm text-gray-700">Stakeout/surveillance</td>
-                    <td className="px-4 py-3 text-sm text-gray-700">$75.00 - $100.00 per hour</td>
+                    <td className="px-4 py-3 text-sm text-gray-700">$90.00 per hour</td>
                   </tr>
                 </tbody>
               </table>
@@ -364,11 +364,11 @@ export default function SheriffVsPrivateProcessServerOklahoma() {
             <h3>Private Process Server Timelines</h3>
             <p>Private process servers offer significantly faster service:</p>
             <ul>
-              <li><strong>First attempt</strong>: Often within 24-48 hours; same-day available for rush requests</li>
+              <li><strong>First attempt</strong>: Within 1-3 business days for rush service; same-day (4-8 hours) and after-hours (2-hour response) service available</li>
               <li><strong>Subsequent attempts</strong>: Can occur multiple times per day at varied times</li>
-              <li><strong>Standard service</strong>: Typically completed within 3-7 days</li>
-              <li><strong>Rush service</strong>: Same-day or next-day completion</li>
-              <li><strong>Emergency service</strong>: 2-4 hour completion available</li>
+              <li><strong>Standard service</strong>: Completed within 5-10 business days with up to 3 attempts</li>
+              <li><strong>Rush service</strong>: 1-3 business days</li>
+              <li><strong>After-hours service</strong>: 2-hour response available</li>
             </ul>
             <p><strong>Why private servers are faster:</strong></p>
             <ul>

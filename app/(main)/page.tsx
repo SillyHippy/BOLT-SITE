@@ -700,7 +700,7 @@ export default function Home() {
           },
           {
             question: "How fast can you serve documents?",
-            answer: "We offer standard service (5-7 business days), rush service (1-3 business days), same-day service (within 4-8 hours), and after-hours rush (2-hour response)."
+            answer: "We offer standard service (5-10 business days), rush service (1-3 business days), same-day service (within 4-8 hours), and after-hours rush (2-hour response)."
           },
           {
             question: "What types of documents do you serve?",

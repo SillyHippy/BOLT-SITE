@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   title: 'How Much Does a Process Server Cost in Oklahoma? 2026 Pricing Guide',
   description: 'Every job is priced individually in Oklahoma — speed, distance, attempts, defendants, and difficulty. Just Legal Solutions rates start at $40. Itemized written quotes before any work starts.',
   keywords: 'oklahoma process server cost, process server pricing oklahoma, how much process server tulsa, process serving fees 2026, process server vs sheriff cost, rush process server price, same day process server cost',
-  authors: [{ name: 'Just Legal Solutions' }],
+  authors: [{ name: 'Joseph Iannazzi' }],
   creator: 'Just Legal Solutions',
   publisher: 'Just Legal Solutions',
   robots: 'index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1',
@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   other: {
     'article:published_time': '2026-04-19',
     'article:modified_time': '2026-12-27',
-    'article:author': 'Just Legal Solutions Team',
+    'article:author': 'Joseph Iannazzi',
     'ai-content-type': 'article',
     'ai-summary': 'Complete 2026 cost guide for Oklahoma process servers. Every job is priced individually: speed, distance, attempts, number of defendants, difficulty, and volume all move the price. Just Legal Solutions starting rates: $40 single-attempt, $90 standard, $130 rush, $180 same-day, $255 triple-attempt, $295 after-hours rush. Compares sheriff service, explains market ranges, and lists hidden fees to avoid.',
     'ai-key-facts': 'Oklahoma process server pricing tiers (starts at): $40 single-attempt, $90 standard (3 attempts), $130 rush, $180 same-day, $255 triple-attempt evasive, $295 after-hours rush. Every job is priced individually (distance/mileage, attempts, defendants, access difficulty, volume). Sheriff service typically $50–$75 + mileage but slow. Skip tracing starts at $50; court filing starts at $25 plus court costs; stakeouts start at $90/hr.',
@@ -123,7 +123,7 @@ export default function ProcessServingCostGuideOklahoma() {
         ]}
         articleDetails={{
           headline: 'How Much Does a Process Server Cost in Oklahoma? 2026 Pricing Guide',
-          author: 'Just Legal Solutions Team',
+          author: 'Joseph Iannazzi',
           datePublished: '2026-04-19',
           dateModified: '2026-12-27',
           image: 'https://justlegalsolutions.org/image-pack/images/image-043-blog-hero.webp'
@@ -152,7 +152,7 @@ export default function ProcessServingCostGuideOklahoma() {
           </h1>
 
           <p className="text-lg md:text-xl text-blue-100 max-w-3xl leading-relaxed">
-            It depends — and here is exactly what it depends on. We do not use a calculator, because every job is priced individually: how fast you need it, how far the address is, how many attempts it will take, how many defendants you have, and how hard the person is to reach. Call or email and you get a written quote before anything is attempted.
+            Here are the numbers up front. Single-attempt posting starts at $40. Standard service (up to 3 attempts) starts at $90. Rush starts at $130, same-day starts at $180, triple-attempt starts at $255, and after-hours rush starts at $295. Every job is priced individually: how fast you need it, how far the address is, how many attempts it will take, how many defendants you have, and how hard the person is to reach. Call or email and you get a written quote before anything is attempted.
           </p>
 
           <div className="flex flex-wrap items-center gap-4 mt-6">
@@ -177,6 +177,15 @@ export default function ProcessServingCostGuideOklahoma() {
           <article className="prose prose-lg prose-blue max-w-none bg-white p-8 md:p-12 rounded-2xl shadow-lg border border-gray-100">
 
             <p>One of the first questions we hear from attorneys, landlords, and self-represented filers is simple: <strong>how much does a process server cost in Oklahoma?</strong> The honest answer is &quot;it depends&quot; — but it does not have to be a mystery. Pricing is driven by a small number of clear factors: how fast you need service, how many attempts are realistic, where the defendant is located, and whether they are actively avoiding service.</p>
+
+            {/* TL;DR Answer Block */}
+            <div className="not-prose bg-blue-900 text-white rounded-xl p-6 my-8">
+              <h2 className="text-lg font-bold text-white mb-3">TL;DR: What a Process Server Costs in Oklahoma</h2>
+              <p className="text-blue-100 text-sm leading-relaxed">
+                A process server in Oklahoma starts around $40 for a single attempt and $90 for standard service. Rush is $130, same-day is $180, triple-attempt is $255, and after-hours rush is $295. Your written quote prices your exact job: distance, attempts, defendants, speed, and difficulty. More answers are in our <Link href="/oklahoma-process-server-faq" className="underline text-white">Oklahoma process server FAQ</Link>.
+              </p>
+              <p className="text-blue-200 text-xs mt-3">Last reviewed December 2026 by Joseph Iannazzi, owner of Just Legal Solutions.</p>
+            </div>
 
             <p>This 2026 guide breaks down every pricing tier we offer, compares it to sheriff service, explains what actually drives price up or down, and exposes the hidden fees you should never agree to. Use it to budget accurately and to recognize a fair quote when you get one.</p>
 
@@ -250,6 +259,11 @@ export default function ProcessServingCostGuideOklahoma() {
             <h2>What Process Servers Charge in Oklahoma — and Why There Is No Honest Average</h2>
             <p>You will see &quot;average process server cost in Oklahoma&quot; numbers online. Treat them as rough guesstimates, not quotes: they ignore the distance, the number of attempts, how many defendants there are, and how hard the person is to reach. In our experience, standard service from Oklahoma vendors typically lands somewhere between about $50 and $150, while budget operators advertise $20–$40 — but the low end usually comes with an unlicensed or unbonded server, and an improperly served case can get you sanctioned or dismissed. Under 12 O.S. § 158.1, Oklahoma process servers must be licensed and bonded.</p>
             <p>Any provider who quotes you a firm price before knowing the address, the speed you need, the number of defendants, and how evasive the person is — is guessing. We do not guess; we quote. Our starting rates are published on <Link href="/pricing">/pricing</Link> so you can compare, and every quote is written and itemized before anything is attempted.</p>
+
+            <h2>Mileage Fees: The Add-On Nobody Quotes You Up Front</h2>
+            <p>Most Oklahoma process servers charge a flat rate and do not charge mileage. Some do. When they do, they charge a base rate plus mileage at the IRS rate, currently $0.76 per mile, round trip, for each attempt.</p>
+            <p>Here is the math on a serve 5 miles away one way. That is 10 miles round trip. At $0.76 per mile, each attempt adds $7.60 in mileage. Three attempts add $22.80. Four attempts add $30.40. So a &quot;cheap&quot; $50 base serve can run $80.40 once it takes four attempts, and you can end up with no attempt left in reserve.</p>
+            <p>Just Legal Solutions quotes a flat rate. We run a network of licensed process servers across Oklahoma, so there is no mileage guesswork. Standard service includes up to 3 attempts (4 where the destination state requires it for due diligence), and the flat rate covers them. You know the number before we start.</p>
 
             <h2>Process Server vs. Sheriff: True Cost Comparison</h2>
             <p>On paper, sheriff service looks cheaper. In practice, the math usually favors a private licensed server. Our full breakdown is in the <Link href="/blog/sheriff-vs-private-process-server-oklahoma">sheriff vs. private process server guide</Link>; here is the short version:</p>
@@ -346,6 +360,10 @@ export default function ProcessServingCostGuideOklahoma() {
               <Link href="/process-serving" className="bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:border-blue-200 hover:shadow-md transition-all group">
                 <h3 className="font-bold text-gray-900 group-hover:text-blue-600 transition-colors">Process Serving Services</h3>
                 <p className="text-gray-600 text-sm mt-2">What is included in every job — GPS, photos, court-ready affidavits.</p>
+              </Link>
+              <Link href="/oklahoma-process-server-faq" className="bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:border-blue-200 hover:shadow-md transition-all group">
+                <h3 className="font-bold text-gray-900 group-hover:text-blue-600 transition-colors">Oklahoma Process Server FAQ</h3>
+                <p className="text-gray-600 text-sm mt-2">Licensing, timelines, attempts, and service rules answered in one place.</p>
               </Link>
               <Link href="/blog/sheriff-vs-private-process-server-oklahoma" className="bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:border-blue-200 hover:shadow-md transition-all group">
                 <h3 className="font-bold text-gray-900 group-hover:text-blue-600 transition-colors">Sheriff vs. Private Process Server</h3>

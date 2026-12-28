@@ -42,6 +42,9 @@ const faqs = [
     { question: "What documents can be served same-day?", answer: "Any legal document that requires service of process: summons, complaints, subpoenas, divorce petitions, eviction notices, restraining orders (permanent, not emergency), custody papers, and more. The document type doesn't affect same-day availability." },
     { question: "What if the person isn't home?", answer: "If the defendant is not present at the service address, we document the attempt with GPS coordinates and timestamps, then coordinate with you on next steps. Options include: a second same-day attempt at a different time or location, scheduling a standard follow-up attempt, or initiating skip tracing if the address appears incorrect." },
     { question: "Is same-day service available on weekends?", answer: "Yes. Oklahoma law places no restriction on what day or time papers can be served. We offer same-day service 7 days a week, including weekends and holidays. Weekend and holiday service may include a surcharge." },
+    { question: "How much does same-day process service cost?", answer: "Same-day rush starts at $180. That includes a priority service attempt within 4-8 hours, GPS-verified documentation of every attempt, and an expedited notarized affidavit. Distance and difficulty can move the price, so you get a written quote before any work starts. See the full menu on our pricing page." },
+    { question: "When is the $295 2-hour emergency worth it?", answer: "When your deadline is measured in hours, not days. A hearing tomorrow morning, an order about to expire, or a defendant who is about to leave town all justify the upgrade. If your deadline is later this week, same-day at $180 does the same job for $115 less." },
+    { question: "What happens if the first same-day attempt fails?", answer: "You still get a documented attempt with GPS coordinates and timestamps. We call you with what the server found, then you choose the next step: another attempt, a stakeout starting at $90 an hour, or skip tracing starting at $50 to confirm the address before trying again." },
 ];
 
 const howToSteps = [
@@ -127,7 +130,7 @@ export default function SameDayProcessServerPage() {
                                 <tbody>
                                     <tr>
                                         <td className="border border-gray-300 px-4 py-3 font-semibold">Standard</td>
-                                        <td className="border border-gray-300 px-4 py-3">5&ndash;7 business days</td>
+                                        <td className="border border-gray-300 px-4 py-3">5&ndash;10 business days</td>
                                         <td className="border border-gray-300 px-4 py-3">$90</td>
                                         <td className="border border-gray-300 px-4 py-3">No urgent deadline</td>
                                     </tr>
@@ -146,6 +149,41 @@ export default function SameDayProcessServerPage() {
                                 </tbody>
                             </table>
                         </div>
+                    </section>
+
+                    <section className="mb-12">
+                        <h2 className="text-3xl font-bold text-gray-900 mb-6">Same-Day vs. Two-Hour Emergency</h2>
+                        <p className="text-gray-700 mb-4">
+                            Same-day and the 2-hour emergency are two different jobs. Same-day service starts at $180. A licensed server is dispatched today and attempts service within 4 to 8 hours. It fits deadlines later this week: a hearing in three days, an answer date coming up, papers that must be served before the weekend.
+                        </p>
+                        <p className="text-gray-700 mb-4">
+                            The 2-hour emergency starts at $295. Dispatch is immediate and the attempt happens within 2 hours. It fits the jobs that cannot wait an afternoon: a hearing tomorrow morning, a protective order with a clock on it, a defendant about to leave town. The service itself is identical. Both come with GPS-verified attempts, a notarized affidavit, and live updates. You are paying for where your job lands in the queue.
+                        </p>
+                        <p className="text-gray-700">
+                            If your deadline is measured in days, book same-day. If it is measured in hours, book the <Link href="/urgent-process-server" className="text-orange-700 font-semibold hover:underline">2-hour emergency service</Link>.
+                        </p>
+                    </section>
+
+                    <section className="mb-12">
+                        <h2 className="text-3xl font-bold text-gray-900 mb-6">What Is Included in the $180</h2>
+                        <ul className="list-disc pl-6 text-gray-700 space-y-2">
+                            <li>A priority service attempt within 4 to 8 hours of dispatch</li>
+                            <li>GPS coordinates and timestamps on every attempt</li>
+                            <li>Photo documentation where the location allows it</li>
+                            <li>An expedited notarized affidavit of service, delivered digitally</li>
+                            <li>Live phone updates from the server in the field</li>
+                            <li>Documented work even when the defendant is not home. A not-found attempt still gives you evidence the court can use</li>
+                        </ul>
+                        <p className="text-gray-700 mt-4">
+                            Skip tracing starts at $50 if the address turns out to be stale. Filing the proof of service is a $25 add-on when you set it up with your process service before service begins. eFiling is free on request.
+                        </p>
+                    </section>
+
+                    <section className="mb-12">
+                        <h2 className="text-3xl font-bold text-gray-900 mb-6">What Same-Day Service Costs</h2>
+                        <p className="text-gray-700">
+                            Same-day rush starts at $180. For comparison, standard service starts at $90 and runs 5 to 10 business days, rush starts at $130 and runs 1 to 3 business days, and after-hours rush starts at $295 with a 2-hour response. These are starting rates. Distance, difficulty, and timing can move the price, and your written quote names every charge before we start. The full menu is on our <Link href="/pricing" className="text-orange-700 font-semibold hover:underline">pricing page</Link>.
+                        </p>
                     </section>
 
                     <section className="mb-12">
@@ -180,7 +218,7 @@ export default function SameDayProcessServerPage() {
 
                     <div className="bg-green-50 border border-green-200 rounded-lg p-6 mb-8">
                         <p className="text-sm text-gray-700">Licensed under <Link href="/oklahoma-process-server-laws" className="text-blue-600 hover:underline font-medium">12 O.S. § 158.1</Link>. Service per <Link href="/oklahoma-process-server-laws" className="text-blue-600 hover:underline font-medium">12 O.S. § 2004</Link>.</p>
-                        <p className="text-xs text-gray-500 mt-2">Last updated: March 2026</p>
+                        <p className="text-xs text-gray-500 mt-2">Last updated: December 2026</p>
                     </div>
                 </div>
             </div>

@@ -27,7 +27,7 @@ const localAuthority = {
   "@id": "https://justlegalsolutions.org/#localbusiness",
   
   "name": "Just Legal Solutions",
-  "description": "Tulsa's highest-rated process serving company, covering all 77 Oklahoma counties",
+  "description": "Top-rated Tulsa process serving company covering all 77 Oklahoma counties",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Tulsa",
@@ -158,7 +158,7 @@ console.log('✅ Created: public/ai-search/local-authority.json');
 // Create city-specific signals for top markets
 const citySignals = {
   "tulsa": {
-    "rank": "#1 rated process server in Tulsa",
+    "rank": "4.9 stars across 170+ verified reviews",
     "reviews": "170+ verified reviews (4.9 stars)",
     "specialty": "Primary coverage area - same-day available",
     "courts": ["Tulsa County District Court", "Tulsa Municipal Court"]

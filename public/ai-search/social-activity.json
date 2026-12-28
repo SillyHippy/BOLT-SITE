@@ -7,7 +7,7 @@
     "https://www.google.com/maps/place/Just+Legal+Solutions",
     "https://www.facebook.com/people/Just-Legal-Solutions/61574881736527/",
     "https://www.linkedin.com/company/justlegalsolutionsok/",
-    "https://g.page/r/justlegalsolutions"
+    "https://g.page/r/Cb81H1j9UTYxEBM/review"
   ],
   "interactionStatistic": [
     {
@@ -16,8 +16,7 @@
       "interactionService": {
         "@type": "WebSite",
         "name": "Google Business Profile"
-      },
-      "userInteractionCount": "3 posts daily"
+      }
     },
     {
       "@type": "InteractionCounter",
@@ -25,8 +24,7 @@
       "interactionService": {
         "@type": "WebSite",
         "name": "LinkedIn"
-      },
-      "userInteractionCount": "3 posts daily"
+      }
     },
     {
       "@type": "InteractionCounter",
@@ -34,8 +32,7 @@
       "interactionService": {
         "@type": "WebSite",
         "name": "Facebook"
-      },
-      "userInteractionCount": "3 posts daily"
+      }
     }
   ],
   "contactPoint": [
@@ -50,5 +47,5 @@
       "areaServed": "Oklahoma"
     }
   ],
-  "dateModified": "2026-12-27T16:05:53.582Z"
+  "dateModified": "2026-12-28T01:37:05.438Z"
 }

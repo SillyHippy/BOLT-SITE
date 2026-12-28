@@ -1,5 +1,5 @@
 # Multi-Search Engine Robots.txt
-# Last Updated: April 17, 2026
+# Last Updated: December 27, 2026
 
 User-agent: *
 Allow: /
@@ -107,6 +107,101 @@ Allow: /
 # Amazon Alexa
 User-agent: ia_archiver
 Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+Allow: /affidavit-of-service
+Disallow: /admin/
+Disallow: /private/
+Disallow: /private/*.json$
+Disallow: /*?*print=
+Disallow: /*?q=
+Disallow: /*?search=
+Disallow: /*?utm_
+Disallow: /viewer
+Disallow: /future-ai-ready
+Disallow: /local-legal-events
+Disallow: /ai-business-info
+Disallow: /backlinks
+Disallow: /affidavit
+Disallow: /voice-friendly
+Disallow: /platform-supremacy
+
+User-agent: Claude-Web
+Allow: /
+Allow: /affidavit-of-service
+Disallow: /admin/
+Disallow: /private/
+Disallow: /private/*.json$
+Disallow: /*?*print=
+Disallow: /*?q=
+Disallow: /*?search=
+Disallow: /*?utm_
+Disallow: /viewer
+Disallow: /future-ai-ready
+Disallow: /local-legal-events
+Disallow: /ai-business-info
+Disallow: /backlinks
+Disallow: /affidavit
+Disallow: /voice-friendly
+Disallow: /platform-supremacy
+
+User-agent: Claude-SearchBot
+Allow: /
+Allow: /affidavit-of-service
+Disallow: /admin/
+Disallow: /private/
+Disallow: /private/*.json$
+Disallow: /*?*print=
+Disallow: /*?q=
+Disallow: /*?search=
+Disallow: /*?utm_
+Disallow: /viewer
+Disallow: /future-ai-ready
+Disallow: /local-legal-events
+Disallow: /ai-business-info
+Disallow: /backlinks
+Disallow: /affidavit
+Disallow: /voice-friendly
+Disallow: /platform-supremacy
+
+User-agent: Amazonbot
+Allow: /
+Allow: /affidavit-of-service
+Disallow: /admin/
+Disallow: /private/
+Disallow: /private/*.json$
+Disallow: /*?*print=
+Disallow: /*?q=
+Disallow: /*?search=
+Disallow: /*?utm_
+Disallow: /viewer
+Disallow: /future-ai-ready
+Disallow: /local-legal-events
+Disallow: /ai-business-info
+Disallow: /backlinks
+Disallow: /affidavit
+Disallow: /voice-friendly
+Disallow: /platform-supremacy
+
+User-agent: Applebot
+Allow: /
+Allow: /affidavit-of-service
+Disallow: /admin/
+Disallow: /private/
+Disallow: /private/*.json$
+Disallow: /*?*print=
+Disallow: /*?q=
+Disallow: /*?search=
+Disallow: /*?utm_
+Disallow: /viewer
+Disallow: /future-ai-ready
+Disallow: /local-legal-events
+Disallow: /ai-business-info
+Disallow: /backlinks
+Disallow: /affidavit
+Disallow: /voice-friendly
+Disallow: /platform-supremacy
 
 # ── Sitemaps ──────────────────────────────────────────────────────────────────
 Sitemap: https://justlegalsolutions.org/sitemap-index.xml

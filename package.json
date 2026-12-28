@@ -110,5 +110,12 @@
     "happy-dom": "^21.0.4",
     "lovable-tagger": "^1.1.8",
     "pdf-lib": "^1.17.1"
-  }
+  },
+  "browserslist": [
+    "chrome >= 100",
+    "safari >= 15",
+    "firefox >= 100",
+    "edge >= 100",
+    "not dead"
+  ]
 }

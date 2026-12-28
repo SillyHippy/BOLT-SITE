@@ -76,7 +76,7 @@ const knowledgeGraph = {
             "itemOffered": {
               "@type": "Service",
               "name": "Standard Process Serving",
-              "description": "Professional legal document service within 5-7 business days"
+              "description": "Professional legal document service within 5-10 business days"
             },
             "price": PRICING.standard,
             "priceCurrency": "USD",
@@ -97,7 +97,7 @@ const knowledgeGraph = {
             "itemOffered": {
               "@type": "Service",
               "name": "Same-Day Process Serving",
-              "description": "Urgent legal document service within 24 hours"
+              "description": "Urgent legal document service within 4-8 hours"
             },
             "price": PRICING.sameDay,
             "priceCurrency": "USD"
@@ -143,7 +143,7 @@ const knowledgeGraph = {
     // Entity relationships for AI understanding
     {
       "@type": "Service",
-      "@id": "https://justlegalsolutions.org/services/process-serving",
+      "@id": "https://justlegalsolutions.org/process-serving",
       "name": "Process Serving",
       "provider": { "@id": "https://justlegalsolutions.org/#organization" },
       "serviceType": "Legal Document Service",

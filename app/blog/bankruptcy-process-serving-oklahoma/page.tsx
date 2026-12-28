@@ -82,7 +82,7 @@ const faqs = [
   },
   {
     question: 'How much does it cost to hire a bankruptcy process server in Oklahoma?',
-    answer: 'At Just Legal Solutions, our bankruptcy process serving rates are: Standard Service (first attempt within 3-5 business days) at $90, Rush Service (first attempt within 24-48 hours) at $180, and Same-Day Service (immediate attempt) at $295. These rates include up to three attempts at different times, notarized proof of service or affidavit, electronic status updates, and GPS-verified service documentation. Bankruptcy service often requires multiple recipients to be served, and we provide volume discounts for serving multiple parties in the same case. All services are performed by licensed process servers (Licensed) familiar with FRBP 7004 and Oklahoma\'s three bankruptcy district requirements.',
+    answer: 'At Just Legal Solutions, our bankruptcy process serving rates are: Standard Service (first attempt within 5-10 business days) at $90, Rush Service (first attempt within 1-3 business days) at $130, Same-Day Service (within 4-8 hours) at $180, and Same-Day Service (immediate attempt) at $295. These rates include up to three attempts at different times, notarized proof of service or affidavit, electronic status updates, and GPS-verified service documentation. Bankruptcy service often requires multiple recipients to be served, and we provide volume discounts for serving multiple parties in the same case. All services are performed by licensed process servers (Licensed) familiar with FRBP 7004 and Oklahoma\'s three bankruptcy district requirements.',
   },
 ];
 

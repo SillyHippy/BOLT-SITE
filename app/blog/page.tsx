@@ -224,9 +224,39 @@ async function getLatestReleasedPosts(limit = 6): Promise<ReleasedPost[]> {
   }
 }
 
+async function getAllBlogPosts(): Promise<{ slug: string; title: string }[]> {
+  // Build-time directory scan of app/blog/<slug>/page.tsx so every published
+  // post is reachable from the index, not just the curated 44. Falls back to
+  // an empty list (section hides) if the scan ever fails, so the build holds.
+  try {
+    const blogDir = path.join(process.cwd(), 'app', 'blog');
+    const entries = await fsPromises.readdir(blogDir, { withFileTypes: true });
+    const posts: { slug: string; title: string }[] = [];
+    for (const entry of entries) {
+      if (!entry.isDirectory() || entry.name === 'category' || entry.name.startsWith('[')) continue;
+      let title = entry.name.replace(/-/g, ' ');
+      try {
+        const src = await fsPromises.readFile(path.join(blogDir, entry.name, 'page.tsx'), 'utf8');
+        const m = src.match(/title:\s*(['"])(.+?)\1/);
+        if (m) {
+          title = m[2]
+            .replace(/\\u([0-9a-fA-F]{4})/g, (_, h) => String.fromCharCode(parseInt(h, 16)))
+            .replace(/\\(['"\\])/g, '$1');
+        }
+      } catch {
+        // keep slug-derived title
+      }
+      posts.push({ slug: entry.name, title });
+    }
+    return posts.sort((a, b) => a.title.localeCompare(b.title));
+  } catch {
+    return [];
+  }
+}
+
 export default async function BlogIndex() {
-  const totalArticles = categories.reduce((total, cat) => total + cat.posts.length, 0);
   const latestReleasedPosts = await getLatestReleasedPosts();
+  const allPosts = await getAllBlogPosts();
 
   return (
     <>
@@ -275,7 +305,7 @@ export default async function BlogIndex() {
           <div className="flex flex-wrap gap-4 mt-10">
             <div className="bg-white/10 backdrop-blur-sm px-5 py-2.5 rounded-full flex items-center gap-2">
               <BookOpen className="w-4 h-4 text-blue-200" />
-              <span className="text-white font-medium text-sm">{totalArticles} In-Depth Articles</span>
+              <span className="text-white font-medium text-sm">{allPosts.length} Blog Articles</span>
             </div>
             <div className="bg-white/10 backdrop-blur-sm px-5 py-2.5 rounded-full flex items-center gap-2">
               <Star className="w-4 h-4 text-yellow-400 fill-yellow-400" />
@@ -424,6 +454,32 @@ export default async function BlogIndex() {
               </section>
             );
           })}
+
+          {/* All Posts — full A-Z index of every published article */}
+          {allPosts.length > 0 && (
+            <section id="all-posts" className="mb-20">
+              <div className="mb-6">
+                <h2 className="text-2xl md:text-3xl font-bold text-gray-900">All Posts</h2>
+                <p className="text-gray-500 mt-0.5">
+                  Every article we have published, A to Z — {allPosts.length} and counting.
+                </p>
+              </div>
+              <div className="rounded-2xl border border-slate-200 bg-white p-6 md:p-8 shadow-sm">
+                <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-3">
+                  {allPosts.map((post) => (
+                    <li key={post.slug}>
+                      <Link
+                        href={`/blog/${post.slug}`}
+                        className="text-sm text-blue-700 hover:underline"
+                      >
+                        {post.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </section>
+          )}
 
           {/* CTA Section */}
           <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-blue-700 rounded-2xl p-10 md:p-16 text-center overflow-hidden">

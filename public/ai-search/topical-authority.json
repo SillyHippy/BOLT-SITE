@@ -9,7 +9,7 @@
       "content": [
         "/oklahoma-process-server-laws",
         "/blog/process-serving-cost-guide-oklahoma",
-        "/oklahoma-process-server-faq-2025"
+        "/oklahoma-process-server-faq"
       ]
     },
     {
@@ -18,7 +18,7 @@
       "content": [
         "/process-server-tulsa-guide",
         "/tulsa-process-server",
-        "/service-areas/tulsa"
+        "/tulsa-process-server"
       ]
     },
     {
@@ -26,7 +26,7 @@
       "authority": "expert",
       "content": [
         "/ai-skip-tracing-guide-oklahoma",
-        "/skip-tracing-tulsa"
+        "/blog/skip-tracing-oklahoma-guide"
       ]
     },
     {
@@ -56,5 +56,5 @@
       "relationship": "serves"
     }
   ],
-  "lastUpdated": "2026-12-27T16:05:53.329Z"
+  "lastUpdated": "2026-12-28T01:25:42.826Z"
 }

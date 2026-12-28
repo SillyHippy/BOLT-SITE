@@ -126,7 +126,7 @@ const topicalAuthority = {
       "content": [
         "/oklahoma-process-server-laws",
         "/blog/process-serving-cost-guide-oklahoma",
-        "/oklahoma-process-server-faq-2025"
+        "/oklahoma-process-server-faq"
       ]
     },
     {
@@ -135,7 +135,7 @@ const topicalAuthority = {
       "content": [
         "/process-server-tulsa-guide",
         "/tulsa-process-server",
-        "/service-areas/tulsa"
+        "/tulsa-process-server"
       ]
     },
     {
@@ -143,7 +143,7 @@ const topicalAuthority = {
       "authority": "expert",
       "content": [
         "/ai-skip-tracing-guide-oklahoma",
-        "/skip-tracing-tulsa"
+        "/blog/skip-tracing-oklahoma-guide"
       ]
     },
     {

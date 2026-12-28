@@ -65,7 +65,7 @@ const catoosaFAQs = [
   },
   {
     question: "How long does it take to serve papers in Catoosa?",
-    answer: "Standard service in Catoosa typically takes 3-5 business days. We also offer expedited rush service (24-48 hours) and same-day emergency service for urgent situations."
+    answer: "Standard service in Catoosa typically takes 5-10 business days. We also offer expedited rush service (1-3 business days) and same-day emergency service for urgent situations."
   },
   {
     question: "Where are court documents filed for Catoosa?",

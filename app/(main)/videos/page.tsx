@@ -1,8 +1,7 @@
 import { Metadata } from 'next';
-import Script from 'next/script';
 import Link from 'next/link';
 import UnifiedSchema from '@/components/UnifiedSchema';
-import { allVideos, featuredVideos, fullVideos, seoShorts, Video, videoCategories, videosByCategoryMap } from '@/lib/video-data';
+import { allVideos, featuredVideos, fullVideos, seoShorts, Video, videoCategories, videosByCategoryMap, slugifyVideoTitle } from '@/lib/video-data';
 import { LiteYouTubeEmbed } from '@/components/lite-youtube-embed';
 
 export const metadata: Metadata = {
@@ -45,6 +44,7 @@ export const metadata: Metadata = {
 const videoGraph = allVideos.map((v) => ({
   '@type': 'VideoObject',
   name: v.title,
+  url: `https://justlegalsolutions.org/videos/${slugifyVideoTitle(v.title)}`,
   description: v.description,
   thumbnailUrl: `https://img.youtube.com/vi/${v.videoId}/hqdefault.jpg`,
   uploadDate: `${v.datePublished}T08:00:00-05:00`,
@@ -72,13 +72,11 @@ export default function VideosPage() {
   return (
     <>
       {/* VideoObject schema for all videos */}
-      <Script
+      <script
         id="video-object-schema"
         type="application/ld+json"
-        strategy="afterInteractive"
-      >
-        {JSON.stringify({ '@context': 'https://schema.org', '@graph': videoGraph })}
-      </Script>
+        dangerouslySetInnerHTML={{ __html: JSON.stringify({ '@context': 'https://schema.org', '@graph': videoGraph }) }}
+      />
 
       {/* ── Hero ── */}
       <section className="relative bg-gradient-to-br from-blue-900 via-blue-800 to-blue-700 pt-28 pb-16 overflow-hidden">
@@ -239,7 +237,11 @@ function VideoCard({ video }: { video: Video }) {
         <span className={`inline-block text-xs font-semibold px-2 py-1 rounded mb-2 w-fit ${categoryColors[video.category] || 'bg-gray-100 text-gray-600'}`}>
           {video.category}
         </span>
-        <h3 className="text-sm font-bold text-gray-900 leading-snug mb-2 line-clamp-2">{video.title}</h3>
+        <h3 className="text-sm font-bold text-gray-900 leading-snug mb-2 line-clamp-2">
+          <Link href={`/videos/${slugifyVideoTitle(video.title)}`} className="hover:text-blue-700 transition-colors">
+            {video.title}
+          </Link>
+        </h3>
         <p className="text-xs text-gray-500 leading-relaxed mb-4 flex-1 line-clamp-3">{video.description}</p>
         <div className="flex items-center justify-between mt-auto pt-3 border-t border-gray-50">
           <span className="text-xs text-gray-400">
@@ -274,7 +276,9 @@ function ShortCard({ video }: { video: Video }) {
       </div>
 
       <div className="p-3 flex flex-col flex-1">
-        <p className="text-xs font-semibold text-gray-800 leading-snug line-clamp-2 mb-2">{video.title}</p>
+        <Link href={`/videos/${slugifyVideoTitle(video.title)}`} className="text-xs font-semibold text-gray-800 leading-snug line-clamp-2 mb-2 hover:text-blue-700 transition-colors">
+          {video.title}
+        </Link>
         {video.relatedPage && (
           <Link
             href={video.relatedPage}

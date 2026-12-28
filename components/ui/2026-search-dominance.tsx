@@ -10,79 +10,20 @@ interface SearchDominanceProps {
 }
 
 export default function SearchDominance2026({
-  pageTitle,
   primaryKeywords,
   location,
   businessType,
   skipSchema = false
 }: SearchDominanceProps) {
-  const currentDate = new Date().toISOString();
-  
   // Skip schema if UnifiedSchema is already present to prevent duplicates
   if (skipSchema) {
     return null;
   }
-  
+
   // Enhanced schema for 2026 search dominance
   const dominanceSchema = {
     '@context': 'https://schema.org',
     '@graph': [
-      {
-        '@type': 'WebPage',
-        '@id': `https://justlegalsolutions.org#webpage`,
-        'url': 'https://justlegalsolutions.org',
-        'name': pageTitle,
-        'isPartOf': {
-          '@id': 'https://justlegalsolutions.org#website'
-        },
-        'datePublished': currentDate,
-        'dateModified': currentDate,
-        'description': `Professional ${businessType} in ${location}. Top-rated service for ${primaryKeywords.join(', ').toLowerCase()}.`,
-        
-        // Enhanced for AI and voice search
-        'speakable': {
-          '@type': 'SpeakableSpecification',
-          'cssSelector': ['h1', 'h2', '.voice-optimized', '.primary-answer']
-        },
-        
-        // Breadcrumb optimization
-        'breadcrumb': {
-          '@type': 'BreadcrumbList',
-          'itemListElement': [
-            {
-              '@type': 'ListItem',
-              'position': 1,
-              'name': 'Home',
-              'item': 'https://justlegalsolutions.org'
-            },
-            {
-              '@type': 'ListItem', 
-              'position': 2,
-              'name': pageTitle,
-              'item': 'https://justlegalsolutions.org' + (typeof window !== 'undefined' ? window.location.pathname : '')
-            }
-          ]
-        },
-        
-        // Content quality signals
-        'mainEntity': {
-          '@type': 'LocalBusiness',
-          '@id': 'https://justlegalsolutions.org/#organization',
-          'name': 'Just Legal Solutions',
-          'description': `Oklahoma's #1 ${businessType} serving ${location} with professional excellence.`,
-          'address': {
-            '@type': 'PostalAddress',
-            'streetAddress': '564 E 138th PL',
-            'addressLocality': 'Glenpool',
-            'addressRegion': 'OK',
-            'postalCode': '74033',
-            'addressCountry': 'US'
-          },
-          'telephone': '(539) 367-6832',
-          'url': 'https://justlegalsolutions.org'
-        }
-      },
-      
       // Enhanced website schema
       {
         '@type': 'WebSite',

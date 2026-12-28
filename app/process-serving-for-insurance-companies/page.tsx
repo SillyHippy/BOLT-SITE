@@ -88,7 +88,7 @@ const faqs = [
   },
   {
     question: "What turnaround times can insurance companies expect for service of process?",
-    answer: "Standard service assignments are typically completed within 3-5 business days. Rush and same-day service is available for urgent litigation matters — including time-sensitive insurance defense filings, injunctions, and temporary restraining orders. For high-volume insurance accounts, we prioritize your assignments to minimize docket delays. Contact us to discuss specific turnaround requirements for your litigation matters.",
+    answer: "Standard service assignments are typically completed within 5-10 business days. Rush and same-day service is available for urgent litigation matters — including time-sensitive insurance defense filings, injunctions, and temporary restraining orders. For high-volume insurance accounts, we prioritize your assignments to minimize docket delays. Contact us to discuss specific turnaround requirements for your litigation matters.",
   },
   {
     question: "Do you provide consolidated invoicing for insurance company accounts?",

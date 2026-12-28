@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 const faqs = [
     { question: "What's the difference between a legal courier and a process server?", answer: "A process server delivers legal documents to parties in a lawsuit as required by law (service of process). A legal courier handles non-service document tasks: filing documents with the court, picking up file-stamped copies, transporting documents between law offices, delivering documents to court reporters, and other logistics. Just Legal Solutions provides both services — see our process serving page for formal service of process." },
     { question: "Can you file documents at the courthouse for me?", answer: "Yes. We pick up your documents from your office (or receive them electronically), file them at the appropriate Oklahoma district court clerk's office, and return file-stamped copies to you. We handle filings at Tulsa County Courthouse, Oklahoma County Courthouse, and courts across all 77 counties." },
-    { question: "How much does legal courier service cost?", answer: "Legal courier services start at $40 for standard same-county pickups and deliveries. Courthouse filing runs $35-$50 depending on complexity (filing fees are separate and charged at cost). Custom routes and multi-stop deliveries are quoted based on distance and number of stops. Call (539) 367-6832 for a custom quote." },
+    { question: "How much does legal courier service cost?", answer: "Legal courier services use the same tier ladder as our process serving: single attempt $40, Standard $90 (up to 3 attempts, 5-10 business days), Rush $130 (1-3 business days), Same-Day $180 (4-8 hours), and Triple-Attempt $255 (first attempt within 48 hours). Courthouse filing is $35 plus court costs for in-person Tulsa County filing, for process-service clients only and agreed with your service. Filing fees are charged at cost and eFiling is free on request. Call (539) 367-6832 for a custom quote." },
     { question: "Do you handle confidential documents?", answer: "Yes. All documents are handled under strict chain-of-custody protocols. We track pickup time, transport method, and delivery confirmation for every item. Our couriers are bonded and trained in handling confidential legal materials. We can provide signed chain-of-custody logs for sensitive matters." },
 ];
 
@@ -106,35 +106,67 @@ export default function CourierServicesPage() {
 
                     <section className="mb-12">
                         <h2 className="text-3xl font-bold text-gray-900 mb-6">Pricing</h2>
-                        <div className="grid md:grid-cols-3 gap-6">
+                        <p className="text-gray-600 mb-6">Courier work uses the same tier ladder as our process serving, so the rate you see on the pricing page is the rate you get.</p>
+                        <div className="grid md:grid-cols-2 gap-6">
                             <div className="bg-white border-2 border-gray-200 p-6 rounded-lg text-center">
-                                <h3 className="text-lg font-bold mb-2">Standard Delivery</h3>
+                                <h3 className="text-lg font-bold mb-2">Single Attempt</h3>
                                 <div className="text-4xl font-bold text-teal-600 mb-2">$40</div>
-                                <div className="text-sm text-gray-500 mb-4">Same-county</div>
+                                <div className="text-sm text-gray-500 mb-4">One stop</div>
+                                <ul className="text-sm text-gray-600 space-y-1 text-left">
+                                    <li>&#x2713; One pickup and delivery run</li>
+                                    <li>&#x2713; Chain-of-custody log</li>
+                                    <li>&#x2713; Delivery confirmation</li>
+                                </ul>
+                            </div>
+                            <div className="bg-white border-2 border-teal-300 p-6 rounded-lg text-center shadow-lg">
+                                <div className="bg-teal-600 text-white text-xs font-bold px-3 py-1 rounded-full inline-block mb-2">MOST POPULAR</div>
+                                <h3 className="text-lg font-bold mb-2">Standard Delivery</h3>
+                                <div className="text-4xl font-bold text-teal-600 mb-2">$90</div>
+                                <div className="text-sm text-gray-500 mb-4">Up to 3 attempts, 5-10 business days</div>
                                 <ul className="text-sm text-gray-600 space-y-1 text-left">
                                     <li>&#x2713; Pickup &amp; delivery</li>
                                     <li>&#x2713; Chain-of-custody log</li>
                                     <li>&#x2713; Delivery confirmation</li>
                                 </ul>
                             </div>
-                            <div className="bg-white border-2 border-teal-300 p-6 rounded-lg text-center shadow-lg">
-                                <h3 className="text-lg font-bold mb-2">Courthouse Filing</h3>
-                                <div className="text-4xl font-bold text-teal-600 mb-2">$35-$50</div>
-                                <div className="text-sm text-gray-500 mb-4">Filing fees separate</div>
+                            <div className="bg-white border-2 border-blue-200 p-6 rounded-lg text-center">
+                                <h3 className="text-lg font-bold mb-2">Rush</h3>
+                                <div className="text-4xl font-bold text-blue-600 mb-2">$130</div>
+                                <div className="text-sm text-gray-500 mb-4">1-3 business days</div>
                                 <ul className="text-sm text-gray-600 space-y-1 text-left">
-                                    <li>&#x2713; Document filing</li>
-                                    <li>&#x2713; File-stamped copies</li>
-                                    <li>&#x2713; Same-day return</li>
+                                    <li>&#x2713; Moves to front of queue</li>
+                                    <li>&#x2713; Live updates</li>
+                                    <li>&#x2713; File-stamped copy return</li>
                                 </ul>
                             </div>
                             <div className="bg-white border-2 border-orange-300 p-6 rounded-lg text-center shadow-lg">
-                                <h3 className="text-lg font-bold mb-2">Rush Same-Day</h3>
-                                <div className="text-4xl font-bold text-orange-600 mb-2">$75+</div>
-                                <div className="text-sm text-gray-500 mb-4">Priority dispatch</div>
+                                <h3 className="text-lg font-bold mb-2">Same-Day</h3>
+                                <div className="text-4xl font-bold text-orange-600 mb-2">$180</div>
+                                <div className="text-sm text-gray-500 mb-4">4-8 hours</div>
                                 <ul className="text-sm text-gray-600 space-y-1 text-left">
-                                    <li>&#x2713; Priority courier</li>
+                                    <li>&#x2713; Same-day dispatch</li>
                                     <li>&#x2713; Live updates</li>
                                     <li>&#x2713; Multi-stop available</li>
+                                </ul>
+                            </div>
+                            <div className="bg-white border-2 border-purple-200 p-6 rounded-lg text-center">
+                                <h3 className="text-lg font-bold mb-2">Triple-Attempt</h3>
+                                <div className="text-4xl font-bold text-purple-600 mb-2">$255</div>
+                                <div className="text-sm text-gray-500 mb-4">First attempt within 48 hours</div>
+                                <ul className="text-sm text-gray-600 space-y-1 text-left">
+                                    <li>&#x2713; Three attempts</li>
+                                    <li>&#x2713; Best for hard-to-reach recipients</li>
+                                    <li>&#x2713; Full documentation</li>
+                                </ul>
+                            </div>
+                            <div className="bg-white border-2 border-gray-300 p-6 rounded-lg text-center">
+                                <h3 className="text-lg font-bold mb-2">Courthouse Filing</h3>
+                                <div className="text-4xl font-bold text-teal-600 mb-2">$35 + court costs</div>
+                                <div className="text-sm text-gray-500 mb-4">In-person Tulsa County, process-service clients only</div>
+                                <ul className="text-sm text-gray-600 space-y-1 text-left">
+                                    <li>&#x2713; Document filing</li>
+                                    <li>&#x2713; File-stamped copies</li>
+                                    <li>&#x2713; eFiling free on request</li>
                                 </ul>
                             </div>
                         </div>

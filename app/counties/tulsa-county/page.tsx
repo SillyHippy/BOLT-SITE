@@ -64,7 +64,7 @@ const tulsaCountyFAQs = [
   },
   {
     question: "How long does service take in Tulsa County?",
-    answer: "Standard service takes 3-5 business days anywhere in Tulsa County. Rush service is completed within 24 hours, and same-day emergency service is available for urgent situations."
+    answer: "Standard service takes 5-10 business days anywhere in Tulsa County. Rush service takes 1-3 business days, and same-day service (4-8 hours) is available for urgent situations."
   },
   {
     question: "Are you licensed to serve process throughout Tulsa County?",
@@ -1575,7 +1575,7 @@ export default function TulsaCountyProcessServer() {
                 </p>
                 <div className="flex flex-col sm:flex-row gap-4 justify-center">
                   <a 
-                    href="tel:(539)367-6832" 
+                    href="tel:+15393676832"
                     className="inline-flex items-center justify-center px-6 py-3 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors"
                   >
                     <Phone className="w-5 h-5 mr-2" />

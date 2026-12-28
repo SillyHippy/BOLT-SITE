@@ -78,7 +78,7 @@ const brokenArrowFAQs = [
   },
   {
     question: "What is your turnaround time for standard service in Broken Arrow?",
-    answer: "Standard service in Broken Arrow is typically attempted within 24-48 hours and completed within 3-5 business days. We also offer same-day and emergency rush services for urgent matters."
+    answer: "Standard service in Broken Arrow is Standard service (up to 3 attempts) takes 5-10 business days. We also offer same-day and emergency rush services for urgent matters."
   },
   {
     question: "Can you serve papers to someone at their job in Broken Arrow?",

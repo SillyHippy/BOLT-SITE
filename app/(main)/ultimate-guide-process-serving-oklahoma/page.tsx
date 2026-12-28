@@ -1,7 +1,7 @@
 import { promises as fs } from 'fs';
 import path from 'path';
 import { Metadata } from 'next';
-import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Card, CardContent, CardHeader } from '@/components/ui/card';
 import { Alert, AlertDescription, AlertTitle } from '@/components/ui/alert';
 import { Terminal, Book, Users, Briefcase, Award, Scale, Map, Video, User, AlertTriangle, CheckCircle, FileText, Clock } from 'lucide-react';
 import Link from 'next/link';
@@ -98,7 +98,7 @@ const pageFaqs = [
   },
   {
     "question": "How much does process serving cost in Oklahoma?",
-    "answer": "Oklahoma process serving costs range from $79-$125 for standard service (5-7 days), $120-$160 for rush service (1-2 days), and $180-$255 for same-day service. Additional fees may apply for mileage beyond 40 miles ($0.70/mile), multiple attempts ($25 each), and skip tracing ($130-$250)."
+    "answer": "Just Legal Solutions starting rates: single-attempt posting $40, standard service (up to 3 attempts, 5-10 business days) $90, rush $130 (1-3 business days), same-day $180 (4-8 hours), triple-attempt $255, and after-hours rush $295 (2-hour response). Skip tracing starts at $50 and stakeouts start at $90/hour. Every job is priced individually, so your written quote reflects distance, attempts, defendants, and difficulty."
   },
   {
     "question": "Do I have to accept papers from a process server in Oklahoma?",
@@ -110,11 +110,11 @@ const pageFaqs = [
   },
   {
     "question": "What is the fastest way to get legal documents served in Oklahoma?",
-    "answer": "The <strong>fastest method is personal service</strong> by a licensed professional process server. <strong>Same-day service</strong> is available for rush orders in metro areas like Tulsa and Oklahoma City, typically completed within 4-8 hours for $150-$225. Final or permanent protective orders can often be served within 2-4 hours of receipt (note: emergency protective orders are served by law enforcement per 22 O.S. § 60.4, not private servers). Standard timelines: 24-48 hours in urban areas, 3-5 business days in rural areas, and 1-2 weeks for cases requiring skip tracing or multiple attempts. Factors affecting speed include accuracy of recipient's address, availability of the person being served, geographic location (urban vs. rural), time of day service is attempted, and <strong>professional process servers typically complete service in days versus weeks for sheriff's departments</strong>. <strong>For process servers:</strong> Supplement income through gig platforms like ABC Legal, ServeNow, and Proof, which provide contractor work and mobile apps for job management."
+    "answer": "The <strong>fastest method is personal service</strong> by a licensed professional process server. <strong>Same-day service</strong> is available for rush orders in metro areas like Tulsa and Oklahoma City, typically completed within 4-8 hours ($180). Final or permanent protective orders can often be served within 2-4 hours of receipt (note: emergency protective orders are served by law enforcement per 22 O.S. § 60.4, not private servers). Standard timelines: standard service runs 5-10 business days statewide, and rush runs 1-3 business days. Factors affecting speed include accuracy of recipient's address, availability of the person being served, geographic location (urban vs. rural), time of day service is attempted, and <strong>professional process servers typically complete service in days versus weeks for sheriff's departments</strong>. <strong>For process servers:</strong> Supplement income through gig platforms like ABC Legal, ServeNow, and Proof, which provide contractor work and mobile apps for job management."
   },
   {
     "question": "What happens if someone cannot be located for service?",
-    "answer": "Professional process servers offer skip tracing services ($100-$250) using legal investigation methods including database searches, public records, and field investigation. Success rates are high with proper initial information."
+    "answer": "Professional process servers offer skip tracing services (starting at $50) using legal investigation methods including database searches, public records, and field investigation. Success rates are high with proper initial information."
   },
   {
     "question": "How long do defendants have to respond after being served in Oklahoma?",
@@ -122,7 +122,7 @@ const pageFaqs = [
   },
   {
     "question": "What counties do you serve in Oklahoma?",
-    "answer": "We serve all 77 Oklahoma counties with same-day service available in the Tulsa metro area and standard 24-48 hour service statewide. Our licensed professionals have local knowledge of court procedures throughout Oklahoma."
+    "answer": "We serve all 77 Oklahoma counties with same-day service available in the Tulsa metro area and standard service statewide (5-10 business days). Our licensed professionals have local knowledge of court procedures throughout Oklahoma."
   },
   {
     "question": "What types of legal documents can be served?",
@@ -134,11 +134,11 @@ const pageFaqs = [
   },
   {
     "question": "How much does it cost to hire a process server in Oklahoma?",
-    "answer": "Oklahoma process server fees typically range from <strong>$80-$225 per service</strong>, depending on several factors. <strong>Standard Service Fees:</strong> Standard personal service (~$100), Same-day/rush service ($150-$225), Multiple attempts required ($50-$100), Skip tracing services ($100-$300), and Mileage charges ($0.50-$1.00 per mile outside city limits). Additional costs may include court filing fees, certified mail costs for substituted service, and publication fees (if required). <strong>Oklahoma does not regulate process server fees</strong>, so prices vary by provider."
+    "answer": "Oklahoma does not regulate process server fees, so prices vary by provider. Just Legal Solutions publishes its starting rates: single-attempt posting $40, standard service (up to 3 attempts, 5-10 business days) $90, rush $130 (1-3 business days), same-day $180 (4-8 hours), triple-attempt $255, and after-hours rush $295 (2-hour response). Skip tracing starts at $50. Your written quote reflects distance, attempts, number of defendants, and difficulty. Additional costs may include court filing fees, certified mail costs for substituted service, and publication fees (if required)."
   },
   {
     "question": "Can process servers serve papers on Sundays or holidays in Oklahoma?",
-    "answer": "<strong>Yes, process servers can serve legal documents on Sundays and holidays in Oklahoma</strong> unless specifically prohibited by the court order. However, there are important considerations: <strong>As a professional standard</strong>, service is typically attempted between 6:00 AM and 10:00 PM to respect reasonable hours (this is not a statutory requirement but a practice norm), some counties may have local restrictions, and time-sensitive orders (such as final protective orders) can be served any time with court authorization. <strong>Sunday and holiday service typically costs 50% more</strong> than standard rates due to the inconvenience to the process server."
+    "answer": "<strong>Yes, process servers can serve legal documents on Sundays and holidays in Oklahoma</strong> unless specifically prohibited by the court order. However, there are important considerations: <strong>As a professional standard</strong>, service is typically attempted between 6:00 AM and 10:00 PM to respect reasonable hours (this is not a statutory requirement but a practice norm), some counties may have local restrictions, and time-sensitive orders (such as final protective orders) can be served any time with court authorization. <strong>Sunday and holiday service falls under after-hours rush, which starts at $295</strong> with a 2-hour response."
   },
   {
     "question": "What professional associations should Oklahoma process servers join?",
@@ -201,7 +201,7 @@ export default function UltimateGuidePage() {
                 <h2 className="text-xl font-bold mb-3">Quick Facts</h2>
                 <ul className="text-sm space-y-1">
                   <li>• Licensed & Bonded in All 77 Oklahoma Counties</li>
-                  <li>• Same-Day Service Available ($180-$255)</li>
+                  <li>• Same-Day Service Available ($180)</li>
                   <li>• ⭐⭐⭐⭐⭐ 4.9/5 Star Customer Rating</li>
                   <li>• Free Consultation Available 24/7</li>
                 </ul>
@@ -215,7 +215,7 @@ export default function UltimateGuidePage() {
           {/* 2026 Quick Reference Box */}
           <Card className="mb-8 bg-gradient-to-r from-green-50 to-blue-50 border-2 border-blue-300">
             <CardHeader>
-              <CardTitle className="flex items-center text-blue-900"><Terminal className="mr-2 h-6 w-6" />2026 Quick Facts for Oklahoma Process Servers</CardTitle>
+              <h2 className="flex items-center text-blue-900"><Terminal className="mr-2 h-6 w-6" />2026 Quick Facts for Oklahoma Process Servers</h2>
             </CardHeader>
             <CardContent>
               <div className="overflow-x-auto">
@@ -264,7 +264,7 @@ export default function UltimateGuidePage() {
           {/* Table of Contents */}
           <Card className="mb-8">
             <CardHeader>
-              <CardTitle className="flex items-center"><Book className="mr-2 h-6 w-6" />Complete Guide Navigation</CardTitle>
+              <h2 className="flex items-center"><Book className="mr-2 h-6 w-6" />Complete Guide Navigation</h2>
             </CardHeader>
             <CardContent>
               <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
@@ -306,7 +306,7 @@ export default function UltimateGuidePage() {
           {/* Quick Start Guide - For First-Time Users */}
           <Card className="mb-8 border-2 border-green-400 bg-gradient-to-r from-green-50 to-emerald-50" id="quick-start">
             <CardHeader>
-              <CardTitle className="flex items-center text-green-900"><CheckCircle className="mr-2 h-6 w-6" />Quick Start: How to Get Legal Documents Served (5 Simple Steps)</CardTitle>
+              <h2 className="flex items-center text-green-900"><CheckCircle className="mr-2 h-6 w-6" />Quick Start: How to Get Legal Documents Served (5 Simple Steps)</h2>
             </CardHeader>
             <CardContent>
               <p className="mb-6 text-gray-700">
@@ -359,7 +359,7 @@ export default function UltimateGuidePage() {
           {/* What is Process Serving */}
           <Card className="mb-8" id="what-is-process-serving">
             <CardHeader>
-              <CardTitle className="flex items-center"><Scale className="mr-2 h-6 w-6" />What is Process Serving in Oklahoma?</CardTitle>
+              <h2 className="flex items-center"><Scale className="mr-2 h-6 w-6" />What is Process Serving in Oklahoma?</h2>
             </CardHeader>
             <CardContent>
               <p className="text-lg mb-4">
@@ -401,7 +401,7 @@ export default function UltimateGuidePage() {
           {/* Licensing Requirements */}
           <Card className="mb-8" id="licensing-requirements">
             <CardHeader>
-              <CardTitle className="flex items-center"><Award className="mr-2 h-6 w-6" />Oklahoma Process Server Licensing Requirements</CardTitle>
+              <h2 className="flex items-center"><Award className="mr-2 h-6 w-6" />Oklahoma Process Server Licensing Requirements</h2>
             </CardHeader>
             <CardContent>
               <p className="mb-4">
@@ -463,7 +463,7 @@ export default function UltimateGuidePage() {
           {/* Become a Process Server - Visual Step-by-Step */}
           <Card className="mb-8 border-2 border-purple-300 bg-gradient-to-r from-purple-50 to-indigo-50" id="become-process-server">
             <CardHeader>
-              <CardTitle className="flex items-center text-purple-900"><Award className="mr-2 h-6 w-6" />How to Become a Licensed Process Server in Oklahoma (Step-by-Step)</CardTitle>
+              <h2 className="flex items-center text-purple-900"><Award className="mr-2 h-6 w-6" />How to Become a Licensed Process Server in Oklahoma (Step-by-Step)</h2>
             </CardHeader>
             <CardContent>
               <p className="mb-6 text-gray-700">
@@ -568,7 +568,7 @@ export default function UltimateGuidePage() {
           {/* Step-by-Step Procedures */}
           <Card className="mb-8" id="step-by-step-procedures">
             <CardHeader>
-              <CardTitle className="flex items-center"><Briefcase className="mr-2 h-6 w-6" />Step-by-Step Process Serving Procedures</CardTitle>
+              <h2 className="flex items-center"><Briefcase className="mr-2 h-6 w-6" />Step-by-Step Process Serving Procedures</h2>
             </CardHeader>
             <CardContent>
               <p className="mb-6">
@@ -633,11 +633,11 @@ export default function UltimateGuidePage() {
           {/* Fees and Pricing */}
           <Card className="mb-8" id="fees-and-pricing">
             <CardHeader>
-              <CardTitle className="flex items-center"><Terminal className="mr-2 h-6 w-6" />Oklahoma Process Server Fees and Pricing</CardTitle>
+              <h2 className="flex items-center"><Terminal className="mr-2 h-6 w-6" />Oklahoma Process Server Fees and Pricing</h2>
             </CardHeader>
             <CardContent>
               <p className="mb-6">
-                Understanding process server costs helps clients budget appropriately and ensures fair compensation for professional services. These are <strong>general pricing ranges across Oklahoma</strong>. Every case is unique, so pricing may vary based on service type, urgency, location, and complexity.
+                Understanding process server costs helps clients budget appropriately. These are Just Legal Solutions starting rates, not fixed prices. Every job is priced individually, so your written quote reflects service type, urgency, location, and complexity.
               </p>
 
               <div className="overflow-x-auto mb-6">
@@ -646,33 +646,51 @@ export default function UltimateGuidePage() {
                     <tr className="bg-gray-50">
                       <th className="border border-gray-300 p-3 text-left">Service Type</th>
                       <th className="border border-gray-300 p-3 text-left">Timeline</th>
-                      <th className="border border-gray-300 p-3 text-left">Price Range</th>
+                      <th className="border border-gray-300 p-3 text-left">Starts At</th>
                       <th className="border border-gray-300 p-3 text-left">Includes</th>
                     </tr>
                   </thead>
                   <tbody>
                     <tr>
-                      <td className="border border-gray-300 p-3"><strong>Standard Service</strong></td>
-                      <td className="border border-gray-300 p-3">5-7 business days</td>
-                      <td className="border border-gray-300 p-3">$79 - $125</td>
-                      <td className="border border-gray-300 p-3">Up to 3 attempts, basic mileage</td>
+                      <td className="border border-gray-300 p-3"><strong>Single-Attempt Posting</strong></td>
+                      <td className="border border-gray-300 p-3">1-3 business days</td>
+                      <td className="border border-gray-300 p-3">$40</td>
+                      <td className="border border-gray-300 p-3">Eviction notices and simple postings</td>
                     </tr>
                     <tr className="bg-gray-50">
-                      <td className="border border-gray-300 p-3"><strong>Rush Service</strong></td>
-                      <td className="border border-gray-300 p-3">1-2 business days</td>
-                      <td className="border border-gray-300 p-3">$120 - $160</td>
-                      <td className="border border-gray-300 p-3">Priority handling, expedited service</td>
+                      <td className="border border-gray-300 p-3"><strong>Standard Service</strong></td>
+                      <td className="border border-gray-300 p-3">5-10 business days</td>
+                      <td className="border border-gray-300 p-3">$90</td>
+                      <td className="border border-gray-300 p-3">Up to 3 attempts (4 where the state requires)</td>
                     </tr>
                     <tr>
-                      <td className="border border-gray-300 p-3"><strong>Same-Day Service</strong></td>
-                      <td className="border border-gray-300 p-3">Within 4-8 hours</td>
-                      <td className="border border-gray-300 p-3">$180 - $255</td>
-                      <td className="border border-gray-300 p-3">Immediate priority, same-day completion</td>
+                      <td className="border border-gray-300 p-3"><strong>Rush Service</strong></td>
+                      <td className="border border-gray-300 p-3">1-3 business days</td>
+                      <td className="border border-gray-300 p-3">$130</td>
+                      <td className="border border-gray-300 p-3">Priority queue handling</td>
                     </tr>
                     <tr className="bg-gray-50">
+                      <td className="border border-gray-300 p-3"><strong>Same-Day Service</strong></td>
+                      <td className="border border-gray-300 p-3">4-8 hours</td>
+                      <td className="border border-gray-300 p-3">$180</td>
+                      <td className="border border-gray-300 p-3">Immediate priority, same-day completion</td>
+                    </tr>
+                    <tr>
+                      <td className="border border-gray-300 p-3"><strong>Triple-Attempt</strong></td>
+                      <td className="border border-gray-300 p-3">Up to 3 business days</td>
+                      <td className="border border-gray-300 p-3">$255</td>
+                      <td className="border border-gray-300 p-3">Known evasive defendants</td>
+                    </tr>
+                    <tr className="bg-gray-50">
+                      <td className="border border-gray-300 p-3"><strong>After-Hours Rush</strong></td>
+                      <td className="border border-gray-300 p-3">2-hour response</td>
+                      <td className="border border-gray-300 p-3">$295</td>
+                      <td className="border border-gray-300 p-3">Nights, weekends, emergencies</td>
+                    </tr>
+                    <tr>
                       <td className="border border-gray-300 p-3"><strong>Stakeout Service</strong></td>
                       <td className="border border-gray-300 p-3">Extended monitoring</td>
-                      <td className="border border-gray-300 p-3">$75 - $130/hour</td>
+                      <td className="border border-gray-300 p-3">$90/hour</td>
                       <td className="border border-gray-300 p-3">Surveillance, multiple attempt coordination</td>
                     </tr>
                   </tbody>
@@ -683,22 +701,22 @@ export default function UltimateGuidePage() {
                 <div className="bg-blue-50 p-4 rounded-lg">
                   <h4 className="font-bold text-blue-800 mb-3">Additional Service Fees</h4>
                   <ul className="text-sm space-y-1">
-                    <li>• <strong>Mileage:</strong> $0.70 per mile beyond 40 miles</li>
-                    <li>• <strong>Skip tracing:</strong> $100 - $250 depending on complexity</li>
-                    <li>• <strong>Weekend/holiday service:</strong> Additional 50% surcharge</li>
-                    <li>• <strong>Multiple defendants:</strong> First defendant full price, second defendant 50% off if at the same location</li>
+                    <li>• <strong>Distance:</strong> Rural counties far from our base may add a small travel charge, named in your written quote before we start</li>
+                    <li>• <strong>Skip tracing:</strong> Starts at $50</li>
+                    <li>• <strong>After-hours / weekend service:</strong> Starts at $295 with a 2-hour response</li>
+                    <li>• <strong>Multiple defendants:</strong> Each defendant is its own service; two defendants at one address costs less than two across town</li>
                   </ul>
                 </div>
                 
                 <div className="bg-green-50 p-4 rounded-lg">
-                  <h4 className="font-bold text-green-800 mb-3">Volume Discounts for Law Firms</h4>
+                  <h4 className="font-bold text-green-800 mb-3">Volume Programs for Law Firms</h4>
                   <ul className="text-sm space-y-1">
-                    <li>• <strong>10-25 services/month:</strong> 10% discount</li>
-                    <li>• <strong>26-50 services/month:</strong> 15% discount</li>
-                    <li>• <strong>51+ services/month:</strong> 20% discount</li>
-                    <li>• <strong>Enterprise accounts:</strong> Custom pricing available</li>
-                    <li>• <strong>Retainer programs:</strong> Up to 15% bonus credit</li>
+                    <li>• <strong>Batched jobs:</strong> When 20 or more jobs route together in one area, an additional job there runs around $50</li>
+                    <li>• <strong>Steady monthly volume:</strong> Tiered rates based on volume and consistency</li>
+                    <li>• <strong>Consolidated invoicing:</strong> One invoice per cycle, Net-15 for qualifying firms</li>
+                    <li>• <strong>Dedicated account manager</strong> and priority scheduling</li>
                   </ul>
+                  <p className="text-sm mt-3">See <Link href="/volume-pricing" className="text-green-700 hover:underline font-semibold">volume pricing</Link> for firm and lender programs.</p>
                 </div>
               </div>
 
@@ -736,7 +754,7 @@ export default function UltimateGuidePage() {
           {/* Enhanced Professional Authority */}
           <Card className="mb-8" id="professional-credentials">
             <CardHeader>
-              <CardTitle className="flex items-center"><Award className="mr-2 h-6 w-6" />Professional Credentials & Success Metrics</CardTitle>
+              <h2 className="flex items-center"><Award className="mr-2 h-6 w-6" />Professional Credentials & Success Metrics</h2>
             </CardHeader>
             <CardContent>
               <div className="grid lg:grid-cols-3 gap-6 mb-6">
@@ -797,7 +815,7 @@ export default function UltimateGuidePage() {
           {/* Technology & Innovation Section */}
           <Card className="mb-8" id="technology-innovation">
             <CardHeader>
-              <CardTitle className="flex items-center"><Terminal className="mr-2 h-6 w-6" />Technology & Innovation in Process Serving</CardTitle>
+              <h2 className="flex items-center"><Terminal className="mr-2 h-6 w-6" />Technology & Innovation in Process Serving</h2>
             </CardHeader>
             <CardContent>
               <p className="mb-6">
@@ -876,7 +894,7 @@ export default function UltimateGuidePage() {
           {/* Client Testimonials & Case Studies */}
           <Card className="mb-8" id="client-testimonials">
             <CardHeader>
-              <CardTitle className="flex items-center"><Users className="mr-2 h-6 w-6" />Client Success Stories & Testimonials</CardTitle>
+              <h2 className="flex items-center"><Users className="mr-2 h-6 w-6" />Client Success Stories & Testimonials</h2>
             </CardHeader>
             <CardContent>
               <div className="grid lg:grid-cols-2 gap-6 mb-6">
@@ -957,7 +975,7 @@ export default function UltimateGuidePage() {
           {/* Oklahoma County-Specific Information */}
           <Card className="mb-8" id="county-specific-info">
             <CardHeader>
-              <CardTitle className="flex items-center"><Map className="mr-2 h-6 w-6" />Oklahoma County-Specific Process Serving Information</CardTitle>
+              <h2 className="flex items-center"><Map className="mr-2 h-6 w-6" />Oklahoma County-Specific Process Serving Information</h2>
             </CardHeader>
             <CardContent>
               <p className="mb-6">
@@ -974,7 +992,7 @@ export default function UltimateGuidePage() {
                       <ul className="text-xs space-y-1 mt-1">
                         <li>• Same-day service available</li>
                         <li>• <strong>Electronic filing accepted</strong></li>
-                        <li>• Average service time: 24-48 hours</li>
+                        <li>• Standard service: 5-10 business days</li>
                       </ul>
                     </div>
                     <div>
@@ -1066,7 +1084,7 @@ export default function UltimateGuidePage() {
           </Card>
 
           <Card className="mb-8">
-            <CardHeader><CardTitle className="flex items-center"><Scale className="mr-2 h-6 w-6" />Key Oklahoma Statutes for Process Serving</CardTitle></CardHeader>
+            <CardHeader><h2 className="flex items-center"><Scale className="mr-2 h-6 w-6" />Key Oklahoma Statutes for Process Serving</h2></CardHeader>
             <CardContent>
               <p>Oklahoma&apos;s rules for civil procedure directly govern the service of process. Understanding these statutes is critical for ensuring service is valid. For a complete guide, see our <Link href="/oklahoma-process-server-laws" className="text-blue-600 hover:underline font-semibold">Oklahoma Process Server Laws</Link> page. Here are the most important ones:</p>
               <ul className="list-disc pl-5 my-4">
@@ -1086,7 +1104,7 @@ export default function UltimateGuidePage() {
           {/* Joseph's Personal Story */}
           <Card className="mb-8 bg-gradient-to-r from-gray-50 to-gray-100">
             <CardHeader>
-              <CardTitle className="flex items-center"><User className="mr-2 h-6 w-6" />Meet Joseph Iannazzi - Founder & CEO</CardTitle>
+              <h2 className="flex items-center"><User className="mr-2 h-6 w-6" />Meet Joseph Iannazzi - Founder & CEO</h2>
             </CardHeader>
             <CardContent>
               <div className="grid md:grid-cols-2 gap-6">
@@ -1116,7 +1134,7 @@ export default function UltimateGuidePage() {
           {/* Professional Memberships & Industry Recognition */}
           <Card className="mb-8">
             <CardHeader>
-              <CardTitle className="flex items-center"><Award className="mr-2 h-6 w-6" />Professional Memberships & Industry Recognition</CardTitle>
+              <h2 className="flex items-center"><Award className="mr-2 h-6 w-6" />Professional Memberships & Industry Recognition</h2>
             </CardHeader>
             <CardContent>
               <div className="grid lg:grid-cols-3 gap-6">
@@ -1147,7 +1165,7 @@ export default function UltimateGuidePage() {
           {/* Tulsa County Expertise */}
           <Card className="mb-8">
             <CardHeader>
-              <CardTitle className="flex items-center"><Map className="mr-2 h-6 w-6" />Tulsa County Process Serving Experts</CardTitle>
+              <h2 className="flex items-center"><Map className="mr-2 h-6 w-6" />Tulsa County Process Serving Experts</h2>
             </CardHeader>
             <CardContent>
               <p className="mb-4">
@@ -1184,7 +1202,7 @@ export default function UltimateGuidePage() {
           </Card>
 
           <Card className="mb-8">
-            <CardHeader><CardTitle className="flex items-center"><Briefcase className="mr-2 h-6 w-6" />Types of Documents We Serve</CardTitle></CardHeader>
+            <CardHeader><h2 className="flex items-center"><Briefcase className="mr-2 h-6 w-6" />Types of Documents We Serve</h2></CardHeader>
             <CardContent>
               <p>Our expertise covers all forms of legal document delivery, including:</p>
               <ul className="list-disc pl-5 my-4">
@@ -1200,7 +1218,7 @@ export default function UltimateGuidePage() {
           {/* Common Service Challenges */}
           <Card className="mb-8" id="service-challenges">
             <CardHeader>
-              <CardTitle className="flex items-center"><AlertTriangle className="mr-2 h-6 w-6" />Common Process Serving Challenges & Professional Solutions</CardTitle>
+              <h2 className="flex items-center"><AlertTriangle className="mr-2 h-6 w-6" />Common Process Serving Challenges & Professional Solutions</h2>
             </CardHeader>
             <CardContent>
               <p className="mb-6">
@@ -1265,7 +1283,7 @@ export default function UltimateGuidePage() {
           </Card>
           
           <Card className="mb-8">
-            <CardHeader><CardTitle className="flex items-center"><Award className="mr-2 h-6 w-6" />Expert Insights From Our Blog</CardTitle></CardHeader>
+            <CardHeader><h2 className="flex items-center"><Award className="mr-2 h-6 w-6" />Expert Insights From Our Blog</h2></CardHeader>
             <CardContent>
               <p>For a deeper dive into specific topics, read our expert articles on Medium:</p>
               <ul className="list-disc pl-5 my-4">
@@ -1282,7 +1300,7 @@ export default function UltimateGuidePage() {
           {/* Methods of Service in Oklahoma */}
           <Card className="mb-8" id="service-methods">
             <CardHeader>
-              <CardTitle className="flex items-center"><Scale className="mr-2 h-6 w-6" />Methods of Service in Oklahoma</CardTitle>
+              <h2 className="flex items-center"><Scale className="mr-2 h-6 w-6" />Methods of Service in Oklahoma</h2>
             </CardHeader>
             <CardContent>
               <p className="mb-6">
@@ -1419,7 +1437,7 @@ export default function UltimateGuidePage() {
                         <ul className="text-sm space-y-1">
                           <li>• COVID-19 accelerated electronic options</li>
                           <li>• Varies by county and judge preference</li>
-                          <li>• May become more prevalent in 2025+</li>
+                          <li>• May become more prevalent</li>
                           <li>• <strong>Always verify court acceptance first</strong></li>
                         </ul>
                       </div>
@@ -1433,7 +1451,7 @@ export default function UltimateGuidePage() {
           {/* Coverage Areas */}
           <Card className="mb-8" id="coverage-areas">
             <CardHeader>
-              <CardTitle className="flex items-center"><Map className="mr-2 h-6 w-6" />Service Coverage Areas in Oklahoma</CardTitle>
+              <h2 className="flex items-center"><Map className="mr-2 h-6 w-6" />Service Coverage Areas in Oklahoma</h2>
             </CardHeader>
             <CardContent>
               <p className="mb-6">
@@ -1478,7 +1496,7 @@ export default function UltimateGuidePage() {
                   <h4 className="font-bold text-yellow-800 mb-3">Service Considerations</h4>
                   <ul className="text-sm space-y-2">
                     <li><strong>Urban Areas:</strong> Same-day service available in Oklahoma City and Tulsa metros</li>
-                    <li><strong>Rural Areas:</strong> Standard 3-5 day timeline with mileage fees beyond 40 miles</li>
+                    <li><strong>Rural Areas:</strong> Standard service runs 5-10 business days; far counties may add a small distance charge, named in your written quote</li>
                     <li><strong>Special Locations:</strong> Military installations (Fort Sill, Tinker AFB), tribal jurisdictions, university towns</li>
                     <li><strong>Border Communities:</strong> Texas and Arkansas state line areas</li>
                   </ul>
@@ -1502,7 +1520,7 @@ export default function UltimateGuidePage() {
           {/* Document Types */}
           <Card className="mb-8" id="document-types">
             <CardHeader>
-              <CardTitle className="flex items-center"><Briefcase className="mr-2 h-6 w-6" />Types of Documents Served in Oklahoma</CardTitle>
+              <h2 className="flex items-center"><Briefcase className="mr-2 h-6 w-6" />Types of Documents Served in Oklahoma</h2>
             </CardHeader>
             <CardContent>
               <p className="mb-6">
@@ -1583,7 +1601,7 @@ export default function UltimateGuidePage() {
           {/* Bond Requirements */}
           <Card className="mb-8" id="bond-requirements">
             <CardHeader>
-              <CardTitle className="flex items-center"><Award className="mr-2 h-6 w-6" />Oklahoma Process Server Bond Requirements</CardTitle>
+              <h2 className="flex items-center"><Award className="mr-2 h-6 w-6" />Oklahoma Process Server Bond Requirements</h2>
             </CardHeader>
             <CardContent>
               <p className="mb-6">
@@ -1644,7 +1662,7 @@ export default function UltimateGuidePage() {
           {/* Professional Associations */}
           <Card className="mb-8" id="professional-associations">
             <CardHeader>
-              <CardTitle className="flex items-center"><Users className="mr-2 h-6 w-6" />Professional Associations</CardTitle>
+              <h2 className="flex items-center"><Users className="mr-2 h-6 w-6" />Professional Associations</h2>
             </CardHeader>
             <CardContent>
               <p className="mb-6">
@@ -1720,7 +1738,7 @@ export default function UltimateGuidePage() {
           {/* Service Timeline */}
           <Card className="mb-8" id="timeline">
             <CardHeader>
-              <CardTitle className="flex items-center"><Terminal className="mr-2 h-6 w-6" />Oklahoma Process Serving Timeline</CardTitle>
+              <h2 className="flex items-center"><Terminal className="mr-2 h-6 w-6" />Oklahoma Process Serving Timeline</h2>
             </CardHeader>
             <CardContent>
               <p className="mb-6">
@@ -1734,7 +1752,7 @@ export default function UltimateGuidePage() {
                     <li>• <strong>Day 1:</strong> Document receipt and initial case review</li>
                     <li>• <strong>Day 1-2:</strong> Address verification and service planning</li>
                     <li>• <strong>Day 2-5:</strong> Service attempts (up to 3 standard attempts)</li>
-                    <li>• <strong>Day 5-7:</strong> Affidavit completion and filing</li>
+                    <li>• <strong>Days 5-10:</strong> Affidavit completion and filing</li>
                   </ul>
                 </div>
 
@@ -1742,9 +1760,9 @@ export default function UltimateGuidePage() {
                   <h4 className="font-bold text-green-800 mb-3">Rush & Same-Day Service</h4>
                   <ul className="text-sm space-y-2">
                     <li>• <strong>Same-Day:</strong> 4-8 hours from receipt to completion</li>
-                    <li>• <strong>Rush (24-48 hours):</strong> Priority queue processing</li>
+                    <li>• <strong>Rush (1-3 business days):</strong> Priority queue processing</li>
                     <li>• <strong>Emergency Orders:</strong> 2-4 hours for final/permanent protective orders (EPOs are served by law enforcement per 22 O.S. § 60.4)</li>
-                    <li>• <strong>Weekend/Holiday:</strong> Available with 50% surcharge</li>
+                    <li>• <strong>Weekend/Holiday:</strong> After-hours rush starts at $295</li>
                     <li>• <strong>Success Rate:</strong> Very high completion rate for same-day requests when address is accurate</li>
                   </ul>
                   <p className="text-sm mt-3">Need immediate service? Visit our <Link href="/urgent-process-server" className="text-green-700 hover:underline font-semibold">urgent process server page</Link> for emergency and rush legal document delivery.</p>
@@ -1780,7 +1798,7 @@ export default function UltimateGuidePage() {
           {/* Choosing the Best Server */}
           <Card className="mb-8" id="choosing-best-server">
             <CardHeader>
-              <CardTitle className="flex items-center"><Users className="mr-2 h-6 w-6" />How to Choose the Best Process Server in Oklahoma</CardTitle>
+              <h2 className="flex items-center"><Users className="mr-2 h-6 w-6" />How to Choose the Best Process Server in Oklahoma</h2>
             </CardHeader>
             <CardContent>
               <p className="mb-6">
@@ -1882,7 +1900,7 @@ export default function UltimateGuidePage() {
           {/* Gig Platforms Section */}
           <Card className="mb-8" id="gig-platforms">
             <CardHeader>
-              <CardTitle className="flex items-center"><Terminal className="mr-2 h-6 w-6" />Supplemental Income Through Gig Platforms</CardTitle>
+              <h2 className="flex items-center"><Terminal className="mr-2 h-6 w-6" />Supplemental Income Through Gig Platforms</h2>
             </CardHeader>
             <CardContent>
               <p className="mb-6">
@@ -1998,7 +2016,7 @@ export default function UltimateGuidePage() {
           {/* Recent Law Changes */}
           <Card className="mb-8" id="recent-changes">
             <CardHeader>
-              <CardTitle className="flex items-center"><Scale className="mr-2 h-6 w-6" />Recent Changes in Oklahoma Process Serving Laws</CardTitle>
+              <h2 className="flex items-center"><Scale className="mr-2 h-6 w-6" />Recent Changes in Oklahoma Process Serving Laws</h2>
             </CardHeader>
             <CardContent>
               <p className="mb-6">
@@ -2074,7 +2092,7 @@ export default function UltimateGuidePage() {
           {/* Common Mistakes */}
           <Card className="mb-8" id="common-mistakes">
             <CardHeader>
-              <CardTitle className="flex items-center"><Alert className="mr-2 h-6 w-6" />Common Process Serving Mistakes to Avoid</CardTitle>
+              <h2 className="flex items-center"><Alert className="mr-2 h-6 w-6" />Common Process Serving Mistakes to Avoid</h2>
             </CardHeader>
             <CardContent>
               <p className="mb-6">
@@ -2185,7 +2203,7 @@ export default function UltimateGuidePage() {
 
           {/* Key Statutes */}
           <Card className="mb-8">
-            <CardHeader><CardTitle className="flex items-center"><Scale className="mr-2 h-6 w-6" />Key Oklahoma Statutes for Process Serving</CardTitle></CardHeader>
+            <CardHeader><h2 className="flex items-center"><Scale className="mr-2 h-6 w-6" />Key Oklahoma Statutes for Process Serving</h2></CardHeader>
             <CardContent>
               <p>Oklahoma&apos;s rules for civil procedure directly govern the service of process. Understanding these statutes is critical for ensuring service is valid. Here are the most important ones:</p>
               <ul className="list-disc pl-5 my-4">
@@ -2203,7 +2221,7 @@ export default function UltimateGuidePage() {
           </Card>
           
           <Card className="mb-8">
-            <CardHeader><CardTitle className="flex items-center"><Award className="mr-2 h-6 w-6" />Expert Insights From Our Blog</CardTitle></CardHeader>
+            <CardHeader><h2 className="flex items-center"><Award className="mr-2 h-6 w-6" />Expert Insights From Our Blog</h2></CardHeader>
             <CardContent>
               <p>For a deeper dive into specific topics, read our expert articles on Medium:</p>
               <ul className="list-disc pl-5 my-4">
@@ -2220,7 +2238,7 @@ export default function UltimateGuidePage() {
           {/* Contact Section */}
           <Card className="mb-8 bg-gradient-to-r from-blue-600 to-blue-800 text-white">
             <CardHeader>
-              <CardTitle className="text-white text-2xl">Ready to Get Started?</CardTitle>
+              <h2 className="text-white text-2xl">Ready to Get Started?</h2>
             </CardHeader>
             <CardContent>
               <div className="grid md:grid-cols-2 gap-6">
@@ -2258,10 +2276,10 @@ export default function UltimateGuidePage() {
           
           <Card className="mb-8" id="faq-section">
             <CardHeader>
-              <CardTitle className="flex items-center">
+              <h2 className="flex items-center">
                 <Book className="mr-2 h-6 w-6" />
                 Frequently Asked Questions
-              </CardTitle>
+              </h2>
             </CardHeader>
             <CardContent>
               <div className="space-y-3">

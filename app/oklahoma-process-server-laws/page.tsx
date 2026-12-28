@@ -223,6 +223,7 @@ export default function OklahomaProcessServerLaws() {
                   <li><Link href="/tulsa-process-server" className="text-blue-600 hover:underline">Tulsa Process Server</Link> — Same-day service throughout Tulsa County.</li>
                   <li><Link href="/service-areas" className="text-blue-600 hover:underline">Oklahoma Service Areas</Link> — All 77 counties with upfront pricing.</li>
                   <li><Link href="/oklahoma-electronic-service-guide" className="text-blue-600 hover:underline">Electronic Service Guide</Link> — When email or e-filing is permitted under 12 O.S. § 2004.5.</li>
+                  <li><Link href="/oklahoma-process-serving-laws-simplified" className="text-blue-600 hover:underline">Oklahoma Process Serving Laws, Simplified</Link> — The short, plain-English version of the rules on this page.</li>
                 </ul>
               </div>
 

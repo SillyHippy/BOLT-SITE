@@ -1,6 +1,5 @@
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
-import Script from 'next/script';
 import Link from 'next/link';
 import Image from 'next/image';
 import {
@@ -329,18 +328,16 @@ export default async function VideoPage({ params }: { params: Promise<{ slug: st
   return (
     <>
       {/* Primary Video Object Schema */}
-      <Script
+      <script
         id="video-object-enhanced"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(videoObjectSchema) }}
       />
 
       {/* FAQ Schema for AI & Voice Search */}
-      <Script
+      <script
         id="faq-schema-video"
         type="application/ld+json"
-        strategy="afterInteractive"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
 

@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
+import UnifiedSchema from '@/components/UnifiedSchema';
 
 export const metadata: Metadata = {
   title: 'Official Oklahoma Notary Resources',
@@ -19,6 +20,19 @@ const official = [
 
 export default function NotaryToolsPage() {
   return <main className="mx-auto max-w-4xl px-4 py-12 text-slate-900">
+    <UnifiedSchema
+      pageType="generic"
+      pageTitle="Official Oklahoma Notary Resources | Just Legal Solutions"
+      pageDescription="Official Oklahoma Secretary of State notary guide, FAQ, application, bond, and remote-online rules."
+      pageUrl="https://justlegalsolutions.org/notary-tools"
+      siteName="Just Legal Solutions"
+      reviewCount={170}
+      breadcrumbs={[
+        { name: 'Home', url: '/' },
+        { name: 'Notary', url: '/notary' },
+        { name: 'Notary Tools', url: '/notary-tools' },
+      ]}
+    />
     <h1 className="text-3xl font-bold">Official Oklahoma Notary Resources</h1>
     <p className="mt-4">Start with the Secretary of State publications. Traditional in-person journal keeping is recommended, not generally mandatory. Remote online notarization has separate journal and audiovisual-record requirements. Check the current rules for your act.</p>
     <ul className="mt-8 space-y-3">{official.map(([title,href,description]) => <li key={href} className="rounded-xl border border-slate-200 p-4"><a href={href} target="_blank" rel="nofollow noopener noreferrer" className="inline-flex min-h-[44px] items-center font-semibold text-blue-800 underline">{title}</a><p className="text-sm text-slate-600">{description}</p></li>)}</ul>

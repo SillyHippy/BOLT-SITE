@@ -1006,7 +1006,7 @@ export default function ProcessServerBusinessStartupGuide() {
                   <TableBody>
                     <TableRow>
                       <TableCell className="font-medium">Standard Service</TableCell>
-                      <TableCell>First attempt within 3-5 business days</TableCell>
+                      <TableCell>First attempt within 5-10 business days</TableCell>
                       <TableCell className="text-right">$50 - $85</TableCell>
                     </TableRow>
                     <TableRow>

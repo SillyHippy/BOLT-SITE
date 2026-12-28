@@ -31,7 +31,7 @@ export const metadata: Metadata = {
       alt: 'Just Legal Solutions blog — Oklahoma process serving and legal support',
     }],
     title: 'How to Serve a Restraining Order in Oklahoma | Complete Guide',
-    description: 'Expert guide to serving TROs and VPOs in Oklahoma. 24-48 hour service, GPS tracking, and compliance with 22 O.S. § 60.4.',
+    description: 'Expert guide to serving TROs and VPOs in Oklahoma. Rush (1-3 business days) and same-day (4-8 hours) service, GPS tracking, and compliance with 22 O.S. § 60.4.',
     type: 'article',
     publishedTime: '2024-01-15T00:00:00Z',
     modifiedTime: '2024-01-15T00:00:00Z',
@@ -82,7 +82,7 @@ const faqs = [
   },
   {
     question: 'How much does it cost to serve a protective order in Oklahoma?',
-    answer: 'Under 22 O.S. § 60.2(C)(1), no filing fee, service fee, or court costs are charged to the plaintiff at the time of filing a protective order petition. However, if the court grants the order, it may assess costs against the defendant. For private process server services, fees typically range from $75-$150 for standard service and $150-$265 for rush or same-day service. Many servers offer GPS tracking, multiple attempts, and detailed affidavits as part of their service packages.',
+    answer: 'Under 22 O.S. § 60.2(C)(1), no filing fee, service fee, or court costs are charged to the plaintiff at the time of filing a protective order petition. However, if the court grants the order, it may assess costs against the defendant. For private process server services, Just Legal Solutions charges $40 for a single attempt, $90 for standard service (up to 3 attempts, 5-10 business days), $130 for rush service (1-3 business days), and $180 for same-day service (4-8 hours). GPS tracking, multiple attempts, and detailed affidavits are part of the service.',
   },
 ];
 
@@ -96,10 +96,9 @@ export default function BlogPost() {
           "name": "How to Serve a Restraining Order in Oklahoma",
           "description": "Complete guide to serving protective orders and restraining orders in Oklahoma. Covers emergency orders, personal service requirements, and proof of service.",
           "totalTime": "PT24H",
-          "estimatedCost": { "@type": "MonetaryAmount", "currency": "USD", "value": "60" },
           "step": [
             { "@type": "HowToStep", "name": "Obtain the Signed Order from the Court", "text": "Once a judge signs a Protective Order (emergency or final), obtain certified copies from the district court clerk to serve." },
-            { "@type": "HowToStep", "name": "Contact a Licensed Process Server Immediately", "text": "Protective orders must be personally served � substituted service is NOT allowed in Oklahoma on protective orders. Call Just Legal Solutions at (539) 367-6832 for emergency same-day service." },
+            { "@type": "HowToStep", "name": "Contact a Licensed Process Server Immediately", "text": "Protective orders must be personally served — substituted service is NOT allowed in Oklahoma on protective orders. Call Just Legal Solutions at (539) 367-6832 for emergency same-day service." },
             { "@type": "HowToStep", "name": "Server Locates and Serves the Respondent", "text": "The process server locates the respondent and personally hands them the order. Cannot be left with another person. GPS and photo documented." },
             { "@type": "HowToStep", "name": "Notify Law Enforcement", "text": "After service, the server returns the affidavit to you. File a copy with local law enforcement so they have record of the active order." },
             { "@type": "HowToStep", "name": "File the Return of Service with the Court", "text": "File the notarized affidavit with the district court within the required timeframe (typically same-day or next business day)." }
@@ -110,7 +109,7 @@ export default function BlogPost() {
         <UnifiedSchema
           pageType="article"
           title="How to Serve a Restraining Order in Oklahoma | Complete Guide"
-          description="Expert guide to serving TROs and VPOs in Oklahoma. 24-48 hour service, GPS tracking, and compliance with 22 O.S. § 60.4."
+          description="Expert guide to serving TROs and VPOs in Oklahoma. Rush (1-3 business days) and same-day (4-8 hours) service, GPS tracking, and compliance with 22 O.S. § 60.4."
           url="https://justlegalsolutions.org/blog/how-to-serve-restraining-order-oklahoma/"
           datePublished="2026-05-23"
           dateModified="2026-05-23"
@@ -476,7 +475,7 @@ export default function BlogPost() {
 
           {/* Section 5 */}
           <h2 id="timeline-urgency" className="text-2xl font-bold text-gray-900 mt-12 mb-6">
-            Timeline Urgency: Understanding the 24-48 Hour Window
+            Timeline Urgency: The 24-Hour Statutory Window
           </h2>
 
           <p>
@@ -529,7 +528,7 @@ export default function BlogPost() {
               <Link href="/same-day-process-server/" className="underline font-medium">
                 Just Legal Solutions offers rush service
               </Link>{' '}
-              with 24-48 hour completion times and same-day options for emergency situations. Our GPS-tracked service
+              with rush service completed in 1-3 business days and same-day options (4-8 hours) for emergency situations. Our GPS-tracked service
               provides real-time updates so you know exactly when service is completed.
             </p>
           </div>
@@ -783,11 +782,11 @@ export default function BlogPost() {
             <ul className="space-y-2 mb-6">
               <li className="flex items-center gap-2">
                 <CheckCircle className="w-5 h-5 text-blue-200" />
-                Rush Service (24-48 hours): $180
+                Rush Service (1-3 business days): $130
               </li>
               <li className="flex items-center gap-2">
                 <CheckCircle className="w-5 h-5 text-blue-200" />
-                Same-Day Service: $295
+                Same-Day Service (4-8 hours): $180
               </li>
               <li className="flex items-center gap-2">
                 <CheckCircle className="w-5 h-5 text-blue-200" />
@@ -913,7 +912,7 @@ export default function BlogPost() {
             </Link>
             <Link href="/pricing" className="group block p-5 bg-gradient-to-br from-blue-50 to-white rounded-xl border border-blue-100 hover:border-blue-300 hover:shadow-[0_0_15px_rgba(59,130,246,0.15)] transition-all duration-300">
               <span className="font-semibold text-blue-900 group-hover:text-blue-700 transition-colors">Process Server Pricing in Oklahoma</span>
-              <p className="text-sm text-gray-600 mt-1">Transparent pricing starting at $90, with distance charges quoted upfront.</p>
+              <p className="text-sm text-gray-600 mt-1">Transparent pricing from $40, with distance charges quoted upfront.</p>
             </Link>
             <Link href="/oklahoma-process-server-faq" className="group block p-5 bg-gradient-to-br from-blue-50 to-white rounded-xl border border-blue-100 hover:border-blue-300 hover:shadow-[0_0_15px_rgba(59,130,246,0.15)] transition-all duration-300">
               <span className="font-semibold text-blue-900 group-hover:text-blue-700 transition-colors">Oklahoma Process Server FAQ</span>

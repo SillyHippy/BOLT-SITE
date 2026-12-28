@@ -91,7 +91,7 @@ export default function TulsaProcessServerPage() {
         "name": "How quickly can your Broken Arrow process server or Tulsa process server deliver legal documents?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Our standard delivery for a Tulsa process server is typically within 3-5 business days, well within the 180-day statutory deadline for service under 12 O.S. § 2004. However, we understand some legal matters are time-sensitive. We offer rush and same-day service for urgent deliveries in both Tulsa and Broken Arrow. Our process servers in Tulsa are committed to providing the fastest and most reliable service possible. If you need an urgent Process Server for Tulsa County, contact us immediately."
+          "text": "Our standard delivery for a Tulsa process server is typically within 5-10 business days, well within the 180-day statutory deadline for service under 12 O.S. § 2004. However, we understand some legal matters are time-sensitive. We offer rush (1-3 business days) and same-day (4-8 hours) service for urgent deliveries in both Tulsa and Broken Arrow. Our process servers in Tulsa are committed to providing the fastest and most reliable service possible. If you need an urgent Process Server for Tulsa County, contact us immediately."
         }
       },
       {
@@ -845,7 +845,7 @@ export default function TulsaProcessServerPage() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <a
-                  href="tel:(539)367-6832"
+                  href="tel:+15393676832"
                   className="inline-flex items-center justify-center px-6 py-3 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition-colors"
                 >
                   <svg className="w-5 h-5 mr-2" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true">

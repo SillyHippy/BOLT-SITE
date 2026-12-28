@@ -33,7 +33,7 @@ export const metadata: Metadata = {
 const guides = [
   { href: '/learn/service-by-publication', title: 'Service by Publication Guide', desc: 'Complete step-by-step guide to Oklahoma service by publication, including due diligence requirements and timeline.', category: 'Procedure' },
   { href: '/learn/hb1162-safety-compliance', title: 'HB 1162 Safety & Compliance', desc: 'Process server safety requirements, background checks, and on-the-job protocols under Oklahoma law.', category: 'Safety' },
-  { href: '/learn/electronic-filing-service', title: 'Electronic Filing & E-Service', desc: '2024 guide to Oklahoma e-filing pilot and electronic service rules under 12 O.S. § 2004.5.', category: 'Technology' },
+  { href: '/learn/electronic-filing-service', title: 'Electronic Filing & E-Service', desc: 'Guide to Oklahoma e-filing pilot and electronic service rules under 12 O.S. § 2004.5.', category: 'Technology' },
   { href: '/learn/uidda-subpoena-domestication', title: 'UIDDA Subpoena Domestication', desc: 'How to domesticate out-of-state subpoenas in Oklahoma under the Uniform Interstate Depositions and Discovery Act.', category: 'Procedure' },
   { href: '/learn/special-population-service', title: 'Special Population Service', desc: 'Serving process on military members (SCRA), incarcerated individuals, minors, and tribal members in Oklahoma.', category: 'Specialized' },
   { href: '/learn/vpo-protective-order-service', title: 'VPO / Protective Order Service', desc: 'How protective orders are served in Oklahoma, including 24-hour priority service requirements.', category: 'Family Law' },

@@ -422,7 +422,7 @@ export default function WeekendAfterHoursNotaryPage() {
                       +50-100%
                     </td>
                     <td className="border border-gray-200 p-3">
-                      $75-our competitive rate+
+                      our competitive rate
                     </td>
                   </tr>
                   <tr>

@@ -36,7 +36,7 @@ const socialActivity = {
     "https://www.google.com/maps/place/Just+Legal+Solutions",
     "https://www.facebook.com/people/Just-Legal-Solutions/61574881736527/",
     "https://www.linkedin.com/company/justlegalsolutionsok/",
-    "https://g.page/r/justlegalsolutions"
+    "https://g.page/r/Cb81H1j9UTYxEBM/review"
   ],
   
   // Social engagement signals
@@ -47,8 +47,7 @@ const socialActivity = {
       "interactionService": {
         "@type": "WebSite",
         "name": "Google Business Profile"
-      },
-      "userInteractionCount": "3 posts daily"
+      }
     },
     {
       "@type": "InteractionCounter", 
@@ -56,8 +55,7 @@ const socialActivity = {
       "interactionService": {
         "@type": "WebSite",
         "name": "LinkedIn"
-      },
-      "userInteractionCount": "3 posts daily"
+      }
     },
     {
       "@type": "InteractionCounter",
@@ -65,8 +63,7 @@ const socialActivity = {
       "interactionService": {
         "@type": "WebSite",
         "name": "Facebook"
-      },
-      "userInteractionCount": "3 posts daily"
+      }
     }
   ],
 
@@ -98,7 +95,7 @@ Last Updated: ${now.toLocaleDateString('en-US', { weekday: 'long', year: 'numeri
 ACTIVE SOCIAL PLATFORMS:
 
 Google Business Profile (Primary)
-- URL: https://g.page/r/justlegalsolutions  
+- URL: https://g.page/r/Cb81H1j9UTYxEBM/review  
 - Posting: 3x daily
 - Reviews: 170+ verified reviews
 - Status: Verified Business
@@ -142,11 +139,10 @@ if (fs.existsSync(aiTxtPath)) {
   let content = fs.readFileSync(aiTxtPath, 'utf8');
   if (!content.includes('## Social Media')) {
     content += `
-## Social Media (Active - 3 posts daily each)
-google_business: https://g.page/r/justlegalsolutions
+## Social Media
+google_business: https://g.page/r/Cb81H1j9UTYxEBM/review
 facebook: https://www.facebook.com/people/Just-Legal-Solutions/61574881736527/
 linkedin: https://www.linkedin.com/company/justlegalsolutionsok/
-posting_frequency: 3x daily per platform
 `;
     fs.writeFileSync(aiTxtPath, content);
     console.log('✅ Updated: .well-known/ai.txt with social links');

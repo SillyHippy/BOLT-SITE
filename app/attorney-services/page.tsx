@@ -229,7 +229,7 @@ const faqSchema = {
       name: 'How quickly can you serve legal documents for attorneys?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'We offer three service levels to meet attorney deadlines: Standard service completes within 3-5 business days, Rush service provides 24-48 hour delivery for urgent matters, and Same-Day service handles emergency situations with immediate dispatch. For critical court deadlines, we recommend Rush or Same-Day service to ensure adequate time for filing proof of service.',
+        text: 'We offer three service levels to meet attorney deadlines: Standard service completes within 5-10 business days, Rush service provides 1-3 business day delivery for urgent matters, and Same-Day service handles emergency situations with immediate dispatch. For critical court deadlines, we recommend Rush or Same-Day service to ensure adequate time for filing proof of service.',
       },
     },
     {
@@ -734,7 +734,7 @@ export default function AttorneyServicesPage() {
               <div className="bg-white p-8 rounded-xl shadow-md text-center">
                 <h3 className="text-xl font-bold text-gray-900 mb-2">Standard Service</h3>
                 <div className="text-4xl font-bold text-blue-600 mb-4">$90</div>
-                <p className="text-gray-600 mb-6">3-5 business days</p>
+                <p className="text-gray-600 mb-6">5-10 business days</p>
                 <ul className="text-left text-gray-700 space-y-3 mb-8">
                   <li className="flex items-center">
                     <svg className="w-5 h-5 text-green-500 mr-2" fill="currentColor" viewBox="0 0 20 20">

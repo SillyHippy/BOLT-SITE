@@ -303,7 +303,7 @@ export default function BlogPost() {
           <p className="leading-relaxed mb-6">Interstate service costs more than in-state service due to coordination complexity and the out-of-state server's fees. At Just Legal Solutions, our interstate service pricing is transparent, with the full cost quoted upfront. Here is what typically drives cost:</p>
 
           <ul className="list-disc pl-6 space-y-2 mb-6">
-            <li><strong>Out-of-state server fee:</strong> Varies by state and location, typically $75-our triple-attempt rate</li>
+            <li><strong>Out-of-state server fee:</strong> Varies by state and location, typically $130-$255 depending on the state and server</li>
             <li><strong>Coordination fee:</strong> Our fee for managing the logistics, document transfer, and proof formatting</li>
             <li><strong>Rush premium:</strong> Additional cost for expedited interstate service (available in most states)</li>
             <li><strong>Rural surcharge:</strong> Some remote locations may carry additional travel fees</li>

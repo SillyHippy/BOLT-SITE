@@ -699,11 +699,11 @@ export default function PDFToolsPage() {
                 Contact Us
               </Link>
               <a
-                href="tel:+19187098060"
+                href="tel:+15393676832"
                 className="inline-flex items-center gap-2 bg-blue-500/30 backdrop-blur-sm text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-500/50 transition-colors border border-white/20"
               >
                 <Phone className="w-5 h-5" />
-                (918) 709-8060
+                (539) 367-6832
               </a>
             </div>
           </div>

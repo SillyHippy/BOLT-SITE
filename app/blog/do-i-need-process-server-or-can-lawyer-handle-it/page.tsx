@@ -387,7 +387,7 @@ export default function DoINeedProcessServerPage() {
               often shares the same drawbacks as attorney service. Paralegals
               are not trained in process serving techniques, lack the
               specialized tools and technology, and their time is still
-              valuable — typically billed at $75-our same-day rate per hour. When you factor
+              valuable — typically billed at our standard hourly rate. When you factor
               in the time spent traveling, waiting, documenting, and filing,
               the cost often approaches or exceeds that of a professional
               process server.

@@ -1,4 +1,3 @@
-import Script from 'next/script';
 import { formatSchemaDate, SITE_CONTENT_REVIEW_DATE } from '@/lib/content-freshness';
 
 interface WebsiteSchemaProps {
@@ -17,6 +16,7 @@ export default function WebsiteSchema({
   const websiteSchema = {
     "@context": "https://schema.org",
     "@type": "WebSite",
+    "@id": "https://justlegalsolutions.org/#website",
     "name": name,
     "alternateName": "JLS Process Server",
     "url": url,
@@ -152,7 +152,7 @@ export default function WebsiteSchema({
   };
 
   return (
-    <Script
+    <script
       id="website-schema"
       type="application/ld+json"
       dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}

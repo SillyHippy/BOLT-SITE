@@ -97,6 +97,86 @@
         "@type": "Answer",
         "text": "Residential substituted service under § 2004(C)(1) generally does not require court approval where permitted. Service by publication under § 2004(C)(3) requires court approval and proof of due diligence. Posting or nail-and-mail outside authorized contexts may require court authorization."
       }
+    },
+    {
+      "@type": "Question",
+      "name": "Do you serve papers on weekends or holidays?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, Just Legal Solutions provides weekend and holiday service with 24/7 emergency availability."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What counties do you cover in Oklahoma?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We cover all 77 Oklahoma counties with primary focus on Tulsa, Wagoner, Creek, Rogers, and Osage counties."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Are your process servers licensed and bonded?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, all Just Legal Solutions process servers are licensed, bonded, and insured in compliance with Oklahoma state requirements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I track my process serving order?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We provide GPS-verified service with digital updates, proof of service, and affidavit delivery via email."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I serve an eviction notice in Oklahoma?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Just Legal Solutions offers eviction notice posting service at $40 for a single attempt, and standard process serving at $90. Same-day service is available for urgent situations. Call (539) 367-6832."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if the person I'm trying to serve is hiding or avoiding me?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Just Legal Solutions offers skip tracing services starting at $50 to locate people who are avoiding service. They use database searches and investigation to find difficult-to-locate individuals."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can you serve papers in Broken Arrow, Sapulpa, or Oklahoma City?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, Just Legal Solutions serves all 77 Oklahoma counties including Broken Arrow, Sapulpa, Owasso, Bixby, Oklahoma City, Norman, and all surrounding areas."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I get papers served today?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes, Just Legal Solutions offers same-day process serving. For emergencies, after-hours rush is $295 with a 2-hour response. Call (539) 367-6832."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is an Affidavit of Service?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "An Affidavit of Service is sworn proof that papers were properly served, including date, time, location, and method. Just Legal Solutions provides GPS-verified affidavits accepted by all Oklahoma courts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the Oklahoma service-of-process deadline?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Under 12 O.S. § 2004(I), service must generally be completed within 180 days of filing the petition, or the case may be dismissed without prejudice."
+      }
     }
   ]
 }

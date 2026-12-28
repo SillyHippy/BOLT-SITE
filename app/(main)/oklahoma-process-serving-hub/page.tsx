@@ -38,7 +38,7 @@ const tools = [
 const guides = [
   { href: '/learn/service-by-publication', title: 'Service by Publication Guide', desc: 'Step-by-step guide to Oklahoma service by publication.' },
   { href: '/learn/hb1162-safety-compliance', title: 'HB 1162 Safety Guide', desc: 'Process server safety requirements under Oklahoma law.' },
-  { href: '/learn/electronic-filing-service', title: 'Electronic Filing & E-Service', desc: '2024 guide to Oklahoma e-filing and electronic service rules.' },
+  { href: '/learn/electronic-filing-service', title: 'Electronic Filing & E-Service', desc: 'Guide to Oklahoma e-filing and electronic service rules.' },
   { href: '/learn/uidda-subpoena-domestication', title: 'UIDDA Subpoena Domestication', desc: 'How to domesticate out-of-state subpoenas in Oklahoma.' },
   { href: '/learn/special-population-service', title: 'Special Population Service', desc: 'Serving military, incarcerated, minors & tribal members.' },
   { href: '/learn/vpo-protective-order-service', title: 'VPO Service Guide', desc: 'How protective orders are served in Oklahoma.' },
@@ -111,6 +111,39 @@ export default function OklahomaProcessServingHubPage() {
               <p className="text-2xl md:text-3xl font-bold text-navy">100%</p>
               <p className="text-sm text-text-muted">Free to Use</p>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Intro */}
+      <section className="py-10 md:py-12 bg-white">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="max-w-3xl">
+            <h2 className="text-2xl md:text-3xl font-bold text-navy mb-4">Start Here</h2>
+            <p className="text-gray-700 leading-relaxed mb-6">
+              This hub gathers the free process serving tools and guides Just Legal Solutions built
+              for Oklahoma courts. Use the Service Deadline Calculator to track 180-day and 20-day
+              deadlines with court holidays factored in. The Service Method Wizard asks five
+              questions and points you to the right way to serve your papers. The Witness Fee
+              Calculator covers subpoena fees and mileage, and the E-Service Validity Checker tells
+              you when email service is allowed for your case type.
+            </p>
+            <p className="text-gray-700 leading-relaxed mb-6">
+              Planning service by publication? The Publication Timeline Calculator lays out the
+              schedule and the costs. If you are wondering whether you can serve your own papers,
+              there is a tool for that too. Each guide below explains the rules in plain English,
+              from e-filing to protective orders to serving someone in jail. Nothing here needs an
+              account or a fee. And if you would rather hand the job to a licensed server, the
+              contact links at the bottom get you a quote the same day.
+            </p>
+            <ul className="text-sm text-gray-600 space-y-1">
+              <li>• <Link href="/oklahoma-tools/service-deadline-calculator" className="text-blue-700 hover:underline">Service Deadline Calculator</Link>: every Oklahoma service deadline in one place.</li>
+              <li>• <Link href="/oklahoma-tools/service-method-wizard" className="text-blue-700 hover:underline">Service Method Wizard</Link>: five questions, one clear method recommendation.</li>
+              <li>• <Link href="/oklahoma-tools/subpoena-witness-fee-calculator" className="text-blue-700 hover:underline">Witness Fee Calculator</Link>: subpoena fees and mileage for Oklahoma witnesses.</li>
+              <li>• <Link href="/oklahoma-tools/e-service-validity-checker" className="text-blue-700 hover:underline">E-Service Validity Checker</Link>: know before you hit send.</li>
+              <li>• <Link href="/oklahoma-tools/publication-timeline-calculator" className="text-blue-700 hover:underline">Publication Timeline Calculator</Link>: plan publication runs and judge approvals.</li>
+              <li>• <Link href="/oklahoma-tools/can-i-serve-my-own-papers" className="text-blue-700 hover:underline">Can I Serve My Own Papers?</Link>: the short answer with the statute behind it.</li>
+            </ul>
           </div>
         </div>
       </section>

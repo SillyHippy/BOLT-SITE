@@ -137,7 +137,7 @@ export default function LawFirmServicesPage() {
         "image": "https://justlegalsolutions.org/images/jls-logo.webp",
         "telephone": "+15393676832",
         "email": "info@JustLegalSolutions.org",
-        "priceRange": "$18-$105",
+        "priceRange": "$40-$295",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "564 E 138th PL",
@@ -163,23 +163,23 @@ export default function LawFirmServicesPage() {
             {
               "@type": "Offer",
               "name": "Standard Process Serving",
-              "price": "30.00",
+              "price": "90.00",
               "priceCurrency": "USD",
-              "description": "3-5 business day service for Oklahoma law firms"
+              "description": "5-10 business day service with up to 3 attempts for Oklahoma law firms"
             },
             {
               "@type": "Offer",
               "name": "Rush Process Serving",
-              "price": "75.00",
+              "price": "130.00",
               "priceCurrency": "USD",
-              "description": "24-48 hour priority service for Oklahoma law firms"
+              "description": "1-3 business day priority service for Oklahoma law firms"
             },
             {
               "@type": "Offer",
-              "name": "Same-Day Emergency",
-              "price": "150.00",
+              "name": "Same-Day Service",
+              "price": "180.00",
               "priceCurrency": "USD",
-              "description": "2-4 hour emergency service for Oklahoma law firms"
+              "description": "4-8 hour same-day service for Oklahoma law firms"
             }
           ]
         }
@@ -337,7 +337,7 @@ export default function LawFirmServicesPage() {
               <div className="border-b pb-6">
                 <h3 className="font-bold text-lg mb-2">What if a defendant is difficult to locate?</h3>
                 <p className="text-gray-600">
-                  Our skip tracing service starts at $25 and can locate hard-to-find individuals using multiple databases and investigative techniques. If we can&apos;t locate them after exhaustive research, you only pay a reduced $15 research fee—not the full skip tracing charge.
+                  Our skip tracing service starts at $50 and uses multiple databases and investigative techniques to locate hard-to-find individuals. Complex investigations are individually quoted before any work begins.
                 </p>
               </div>
               <div className="border-b pb-6">
@@ -349,7 +349,7 @@ export default function LawFirmServicesPage() {
               <div className="border-b pb-6">
                 <h3 className="font-bold text-lg mb-2">How fast can you serve in an emergency?</h3>
                 <p className="text-gray-600">
-                  Our same-day emergency service targets service within 2–4 hours in the Tulsa metro area. For urgent statewide needs, we coordinate immediate dispatch. Call (539) 367-6832 for emergencies.
+                  Our same-day service targets service within 4-8 hours in the Tulsa metro area. For urgent statewide needs, we coordinate immediate dispatch. Call (539) 367-6832 for emergencies.
                 </p>
               </div>
               <div className="pb-6">

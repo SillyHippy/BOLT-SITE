@@ -108,7 +108,7 @@ function getRecommendation(answers: Record<number, string>): Recommendation {
       statute: '12 O.S. § 2004(A)',
       statuteUrl: 'https://www.oscn.net/forms/view.php?type=statute&num=2004&title=12',
       pros: ['Higher success rate than publication', 'Maintains personal service advantages'],
-      cons: ['Requires additional skip trace fee (+$75)', 'Adds time to the process', 'Not guaranteed to locate the person'],
+      cons: ['Requires additional skip trace fee (starts at $50)', 'Adds time to the process', 'Not guaranteed to locate the person'],
     };
   }
 

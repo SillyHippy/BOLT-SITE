@@ -9,7 +9,7 @@ const canonicalUrl = 'https://justlegalsolutions.org/process-serving-statistics-
 export const metadata: Metadata = {
   title: 'Oklahoma Process Serving Statistics 2026 | Data, Trends & Analysis',
   description:
-    'Original 2026 Oklahoma process serving statistics: average costs, success rates, turnaround times, Tulsa County filings, all 77 counties, and statewide data based on industry data and Oklahoma court records.',
+    'Original 2026 Oklahoma process serving statistics: what service costs, success rates, turnaround times, Tulsa County filings, all 77 counties, and statewide data based on industry data and Oklahoma court records.',
   keywords:
     'Oklahoma process serving statistics 2026, Tulsa County process server data, Oklahoma civil filings, process serving success rates, process serving costs Oklahoma, 77 counties Oklahoma process server, Oklahoma court records, process serving industry data 2026',
   authors: [{ name: 'Just Legal Solutions Team' }],
@@ -49,9 +49,9 @@ export const metadata: Metadata = {
     'article:modified_time': '2026-07-09',
     'ai-content-type': 'statistics',
     'ai-summary':
-      'Oklahoma process serving statistics 2026: Average costs range $35-$400 by service type (routine $35-$75, rush $100-$175, same-day $150-$265, stake-out $200-$300, publication $250-$400). Success rates: personal ~85%, substituted ~78%, publication ~45%, certified mail ~70%. Turnaround: routine 3-5 business days, rush 24-48 hours, rural counties 5-10 business days. Tulsa County ~45,000 civil filings/year, ~12,000 requiring service. Statewide ~180,000 civil filings/year, ~55,000 serves annually across 77 counties. Estimates based on industry data and Oklahoma court records.',
+      'Oklahoma process serving statistics 2026: Just Legal Solutions rates are $40 single-attempt, $90 standard (up to 3 attempts, 5-10 business days), $130 rush (1-3 business days), $180 same-day (4-8 hours), and $295 after-hours (2-hour response). Success rates: personal ~85%, substituted ~78%, publication ~45%, certified mail ~70% (industry estimates). Tulsa County ~45,000 civil filings/year, ~12,000 requiring service. Statewide ~180,000 civil filings/year, ~55,000 serves annually across 77 counties. Estimates based on industry data and Oklahoma court records.',
     'ai-key-facts':
-      '77 Oklahoma counties; routine $40-$75; rush $130-$175; same-day $180-$295; personal service success ~85%; Tulsa County ~45,000 civil filings/year; statewide ~180,000 civil filings/year; ~55,000 serves annually; routine 3-5 business days; rush 24-48 hours; (539) 367-6832',
+      '77 Oklahoma counties; single-attempt $40; standard $90 (up to 3 attempts); rush $130; same-day $180; personal service success ~85% (industry estimate); Tulsa County ~45,000 civil filings/year; statewide ~180,000 civil filings/year; ~55,000 serves annually; standard 5-10 business days; rush 1-3 business days; (539) 367-6832',
   },
 };
 
@@ -65,7 +65,7 @@ const faqItems = [
   {
     question: 'How much does process serving cost in Oklahoma in 2026?',
     answer:
-      'Based on industry data and Oklahoma court records, Oklahoma process serving costs in 2026 range from $35-$75 for routine service, $100-$175 for rush (48-hour) service, $150-$265 for same-day service, $200-$300 for stake-out service, and $250-$400 for service by publication. Costs vary by county, urgency, and defendant difficulty.',
+      'Just Legal Solutions process serving rates in 2026 start at $40 for a single attempt and $90 for standard service (up to 3 attempts, 5-10 business days). Rush service is $130 (1-3 business days), same-day is $180 (4-8 hours), and after-hours is $295 (2-hour response). Costs vary by county, urgency, and defendant difficulty.',
   },
   {
     question: 'What is the success rate of process serving in Oklahoma?',
@@ -75,7 +75,7 @@ const faqItems = [
   {
     question: 'How long does process serving take in Oklahoma?',
     answer:
-      'Average turnaround times in Oklahoma are 3-5 business days for routine service, 24-48 hours for rush service, same day for same-day service, and 5-10 business days for rural counties. Statutory deadlines for serving a summons are governed by 12 O.S. § 2004(I).',
+      'Typical turnaround times in Oklahoma are 5-10 business days for standard service, 1-3 business days for rush service, 4-8 hours for same-day service, and longer for rural counties. Statutory deadlines for serving a summons are governed by 12 O.S. § 2004(I).',
   },
   {
     question: 'How many civil filings are there in Tulsa County each year?',
@@ -94,13 +94,13 @@ const faqItems = [
   },
 ];
 
-// Cost by service type — estimates based on industry data and Oklahoma court records
+// Just Legal Solutions rates — process serving and courier share one tier ladder
 const costByServiceType = [
-  { type: 'Routine', cost: '$35 - $75' },
-  { type: 'Rush (48 hr)', cost: '$130 - $175' },
-  { type: 'Same-day', cost: '$180 - $295' },
-  { type: 'Stake-out', cost: '$200 - $300' },
-  { type: 'Service by publication', cost: '$250 - $400' },
+  { type: 'Single-attempt', cost: '$40' },
+  { type: 'Standard (up to 3 attempts)', cost: '$90' },
+  { type: 'Rush (1-3 business days)', cost: '$130' },
+  { type: 'Same-day (4-8 hours)', cost: '$180' },
+  { type: 'After-hours (2-hour response)', cost: '$295' },
 ];
 
 // Success rates — industry estimates, not official state statistics
@@ -111,12 +111,12 @@ const successRates = [
   { type: 'Certified mail', rate: '~70%' },
 ];
 
-// Turnaround times — estimates based on industry data
+// Turnaround times — JLS tiers (estimates based on industry data)
 const turnaroundTimes = [
-  { type: 'Routine', time: '3-5 business days' },
-  { type: 'Rush', time: '24-48 hours' },
-  { type: 'Same-day', time: 'Same day' },
-  { type: 'Rural counties', time: '5-10 business days' },
+  { type: 'Standard', time: '5-10 business days' },
+  { type: 'Rush', time: '1-3 business days' },
+  { type: 'Same-day', time: '4-8 hours' },
+  { type: 'Rural counties', time: 'Varies, often longer' },
 ];
 
 // Tulsa County filing statistics — estimates
@@ -143,10 +143,9 @@ const documentTypes = [
   { type: 'Other', share: '8%' },
 ];
 
-// Cost comparison — estimates, comparison illustrative only
+// Cost comparison — comparison illustrative only; sheriff fees are set by statute
 const costComparison = [
-  { provider: 'Just Legal Solutions', routine: '$40-$75', rush: '$130-$175', sameDay: '$180-$295' },
-  { provider: 'ABC Legal (national)', routine: '$85-$125', rush: '$180-$200', sameDay: '$200-$300' },
+  { provider: 'Just Legal Solutions', routine: '$40 single-attempt / $90 standard', rush: '$130', sameDay: '$180 (after-hours $295)' },
   { provider: 'County Sheriff', routine: '$35-$50', rush: 'Limited', sameDay: 'Not offered' },
 ];
 
@@ -277,10 +276,11 @@ export default function OklahomaProcessServingStatistics2026() {
             <div className="bg-green-50 border-2 border-green-300 p-4 rounded-lg mb-6 not-prose">
               <h2 className="text-lg font-bold text-green-900 mb-2">Quick Answer</h2>
               <p className="text-gray-800 text-base">
-                In 2026, Oklahoma process serving costs <strong>$35-$400</strong> by service type
-                (routine <strong>$40-$75</strong>, rush <strong>$130-$175</strong>, same-day{' '}
-                <strong>$180-$295</strong>, stake-out <strong>$200-$300</strong>, publication{' '}
-                <strong>$250-$400</strong>). Average success rates are approximately{' '}
+                In 2026, Just Legal Solutions process serving starts at <strong>$40</strong> for a
+                single attempt and <strong>$90</strong> for standard service (up to 3 attempts,
+                5-10 business days), with <strong>$130</strong> rush (1-3 business days),{' '}
+                <strong>$180</strong> same-day (4-8 hours), and <strong>$295</strong> after-hours
+                (2-hour response). Estimated success rates are approximately{' '}
                 <strong>85%</strong> for personal service, <strong>78%</strong> for substituted
                 service, <strong>45%</strong> for service by publication, and <strong>70%</strong>{' '}
                 for certified mail. Oklahoma has <strong>77 counties</strong>, with an estimated{' '}
@@ -302,11 +302,11 @@ export default function OklahomaProcessServingStatistics2026() {
 
             {/* Average Costs by Service Type */}
             <h2 id="costs" className="scroll-mt-24">
-              Average Cost of Process Serving in Oklahoma by Service Type (2026)
+              What Process Serving Costs in Oklahoma: Just Legal Solutions Rates (2026)
             </h2>
             <p className="text-sm text-gray-500 italic">
-              Estimates based on industry data and Oklahoma court records. Actual costs vary by
-              county, defendant difficulty, and provider.
+              These are Just Legal Solutions rates. Actual costs vary by county, defendant
+              difficulty, and provider. See the pricing page for the full ladder.
             </p>
             <div className="overflow-x-auto not-prose my-4">
               <table className="min-w-full border border-gray-200">
@@ -316,7 +316,7 @@ export default function OklahomaProcessServingStatistics2026() {
                       Service Type
                     </th>
                     <th className="border border-gray-200 px-4 py-3 text-left text-sm font-semibold">
-                      Average Cost (USD)
+                      Rate (USD)
                     </th>
                   </tr>
                 </thead>

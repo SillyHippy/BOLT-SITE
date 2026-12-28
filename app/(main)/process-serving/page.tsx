@@ -77,7 +77,7 @@ const serviceFaqs = [
     },
     {
         question: "How much does process serving cost in Oklahoma?",
-        answer: "Process serving costs in Oklahoma vary by speed and complexity. Just Legal Solutions charges: Single attempts starting at $40, Standard service at $90 (5-7 business days, up to 3 attempts), Rush service at $130, Same-day rush service at $180 (4-8 hours), and 2-hour emergency service at $295. Mileage is included within Tulsa County; additional travel fees may apply for addresses outside the county. Skip tracing is available starting at $50 if the defendant's address is unknown."
+        answer: "Process serving costs in Oklahoma vary by speed and complexity. Just Legal Solutions charges: Single attempts starting at $40, Standard service at $90 (5-10 business days, up to 3 attempts), Rush service at $130, Same-day rush service at $180 (4-8 hours), and 2-hour emergency service at $295. Mileage is included within Tulsa County; additional travel fees may apply for addresses outside the county. Skip tracing is available starting at $50 if the defendant's address is unknown."
     },
     {
         question: "Do I need a licensed process server in Oklahoma?",
@@ -101,7 +101,7 @@ const serviceFaqs = [
     },
     {
         question: "How long does process serving take in Oklahoma?",
-        answer: "Timeframes depend on the service tier you select. Standard service takes 5-7 business days (up to 3 attempts). Rush service is completed within 1-3 business days. Same-day rush means the documents are served within 4-8 hours. Our 2-hour emergency service dispatches immediately. Factors that can extend timelines include evasive defendants, incorrect addresses, or gated community access. We provide real-time updates throughout the process."
+        answer: "Timeframes depend on the service tier you select. Standard service takes 5-10 business days (up to 3 attempts). Rush service is completed within 1-3 business days. Same-day rush means the documents are served within 4-8 hours. Our 2-hour emergency service dispatches immediately. Factors that can extend timelines include evasive defendants, incorrect addresses, or gated community access. We provide real-time updates throughout the process."
     },
 ];
 
@@ -220,7 +220,7 @@ export default function ProcessServingPage() {
                             <div className="bg-slate-50 border border-slate-200 rounded-lg p-5">
                                 <h3 className="font-bold text-slate-900 mb-2">How fast can papers be served?</h3>
                                 <p className="text-sm text-slate-700">
-                                    Standard service is typically 5-7 business days, rush is 1-3 business days, same-day is usually 4-8 hours, and emergency service can dispatch in about 2 hours depending on location and timing.
+                                    Standard service is typically 5-10 business days, rush is 1-3 business days, same-day is usually 4-8 hours, and emergency service can dispatch in about 2 hours depending on location and timing.
                                 </p>
                             </div>
                             <div className="bg-slate-50 border border-slate-200 rounded-lg p-5">
@@ -833,6 +833,14 @@ export default function ProcessServingPage() {
                             <Link href="/mobile-notary" className="block p-4 bg-violet-50 rounded-lg hover:bg-violet-100 transition-colors">
                                 <h3 className="font-semibold text-violet-800">Mobile Notary Tulsa</h3>
                                 <p className="text-sm text-gray-600 mt-1">Affidavit notarization and loan signings</p>
+                            </Link>
+                            <Link href="/jail-notary" className="block p-4 bg-amber-50 rounded-lg hover:bg-amber-100 transition-colors">
+                                <h3 className="font-semibold text-amber-800">Jail Notary</h3>
+                                <p className="text-sm text-gray-600 mt-1">Notarizing documents for detained signers</p>
+                            </Link>
+                            <Link href="/process-server-vs-certified-mail" className="block p-4 bg-teal-50 rounded-lg hover:bg-teal-100 transition-colors">
+                                <h3 className="font-semibold text-teal-800">Process Server vs Certified Mail</h3>
+                                <p className="text-sm text-gray-600 mt-1">Which delivery method holds up in court</p>
                             </Link>
                         </div>
                     </section>

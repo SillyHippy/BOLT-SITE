@@ -44,6 +44,9 @@ if (fs.existsSync(aiSearchDir)) {
   for (const f of fs.readdirSync(aiSearchDir).sort()) {
     const p = path.join(aiSearchDir, f);
     if (!fs.statSync(p).isFile()) continue;
+    // /ai-search/ is already listed above; skip its index.html twin so we
+    // don't emit a duplicate /ai-search/index.html entry.
+    if (f === 'index.html') continue;
     const loc = `${DOMAIN}/ai-search/${f}`;
     if (seen.has(loc)) continue;
     seen.add(loc);

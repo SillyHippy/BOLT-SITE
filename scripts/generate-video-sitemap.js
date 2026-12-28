@@ -84,6 +84,7 @@ try {
 
     sitemapXml += `  <url>
     <loc>${locUrl}</loc>
+    <lastmod>${video.datePublished}</lastmod>
     <video:video>
       <video:thumbnail_loc>https://img.youtube.com/vi/${video.videoId}/hqdefault.jpg</video:thumbnail_loc>
       <video:title>${video.title}</video:title>

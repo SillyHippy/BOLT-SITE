@@ -56,7 +56,7 @@ export function getStartingPrice(id: string): number | undefined {
 
 export const STARTING_PRICES: readonly StartingPrice[] = [
   { id: 'single-attempt', label: 'Single-Attempt Posting', startsAt: getBasePrice('single-attempt')!, note: '1-3 business days' },
-  { id: 'standard', label: 'Standard Service', startsAt: getBasePrice('standard')!, note: 'up to 3 attempts, 5-10 business days' },
+  { id: 'standard', label: 'Standard Service', startsAt: getBasePrice('standard')!, note: 'up to 3 attempts (4 where the state requires for due diligence), 5-10 business days' },
   { id: 'rush', label: 'Rush Service', startsAt: getBasePrice('rush')!, note: '1-3 business days' },
   { id: 'same-day', label: 'Same-Day Service', startsAt: getBasePrice('same-day')!, note: 'within 4-8 hours' },
   {

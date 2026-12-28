@@ -39,7 +39,7 @@ export const metadata: Metadata = {
 const faqs = [
     { question: "What is skip tracing?", answer: "Skip tracing is the process of locating a person who has 'skipped' or whose current address is unknown. Just Legal Solutions uses database searches, public records, social media investigation, and field work to locate individuals throughout Oklahoma for legal proceedings." },
     { question: "When do I need skip tracing?", answer: "You need skip tracing when: the defendant moved from their last known address, the address on file is invalid, previous service attempts failed, you only have a name but no current address, or the individual is actively evading service. Courts typically require proof of diligent efforts before approving service by publication." },
-    { question: "How much does skip tracing cost?", answer: "Basic database search starts at $50 (results in 24-48 hours). Advanced investigation with social media and field work is $130+. Skip trace bundled with process serving starts at $80. Call (539) 367-6832 for a custom quote." },
+    { question: "How much does skip tracing cost?", answer: "Skip tracing starts at $50 for a basic database search (results in 24-48 hours). Complex investigations with social media and field work are individually quoted before work begins. Call (539) 367-6832 for a custom quote." },
     { question: "How long does skip tracing take?", answer: "Basic database skip traces return results within 24-48 hours. Complex investigations involving field work may take 3-7 business days. Rush skip tracing is available for urgent legal matters." },
     { question: "What information do I need to provide?", answer: "At minimum, the person's full legal name. Helpful additional details: date of birth, last known address, old phone numbers, employer information, vehicle details, names of known associates, and social media handles." },
     { question: "Is skip tracing legal in Oklahoma?", answer: "Yes. Skip tracing for legitimate legal purposes—locating individuals for service of process, debt collection, or legal proceedings—is legal in Oklahoma. We conduct all investigations within federal and Oklahoma state law." },
@@ -109,7 +109,7 @@ export default function SkipTracingPage() {
                     <div id="when-do-you-need-skip-tracing" className="bg-purple-50 border-l-4 border-purple-600 p-6 rounded-r-lg mb-10">
                         <h2 className="text-xl md:text-2xl font-bold text-gray-900 mb-3">When do you need skip tracing for process serving?</h2>
                         <p className="text-gray-800 leading-relaxed">
-                            <strong>You need skip tracing when the person to be served has moved, the address on file is wrong, prior service attempts failed, or a court requires proof of diligent search before service by publication.</strong> Just Legal Solutions combines licensed process serving (12 O.S. § 158.1) with database, social, and field investigation — starting at $50, with optional bundled serve from $80.{' '}
+                            <strong>You need skip tracing when the person to be served has moved, the address on file is wrong, prior service attempts failed, or a court requires proof of diligent search before service by publication.</strong> Just Legal Solutions combines licensed process serving (12 O.S. § 158.1) with database, social, and field investigation, starting at $50. Complex investigations are individually quoted.{' '}
                             <Link href="/blog/skip-tracing-oklahoma-guide" className="text-purple-800 font-semibold underline">Skip tracing guide</Link>
                             {' · '}
                             <Link href="/process-serving" className="text-purple-800 font-semibold underline">Process serving</Link>
@@ -147,7 +147,7 @@ export default function SkipTracingPage() {
 
                     <section className="mb-12">
                         <h2 className="text-3xl font-bold text-gray-900 mb-6">Skip Tracing Pricing</h2>
-                        <div className="grid md:grid-cols-3 gap-6">
+                        <div className="grid md:grid-cols-2 gap-6">
                             <div className="bg-white border-2 border-gray-200 p-6 rounded-lg text-center">
                                 <h3 className="text-lg font-bold mb-2">Basic Database Search</h3>
                                 <div className="text-4xl font-bold text-purple-600 mb-2">$50</div>
@@ -158,20 +158,11 @@ export default function SkipTracingPage() {
                             </div>
                             <div className="bg-white border-2 border-purple-300 p-6 rounded-lg text-center shadow-lg">
                                 <div className="bg-purple-600 text-white text-xs font-bold px-3 py-1 rounded-full inline-block mb-2">COMPREHENSIVE</div>
-                                <h3 className="text-lg font-bold mb-2">Advanced Investigation</h3>
-                                <div className="text-4xl font-bold text-purple-600 mb-2">$100+</div>
+                                <h3 className="text-lg font-bold mb-2">Complex Investigation</h3>
+                                <div className="text-4xl font-bold text-purple-600 mb-2">Quoted</div>
                                 <div className="text-sm text-gray-500 mb-4">3&ndash;7 business days</div>
                                 <ul className="text-sm text-gray-600 space-y-1 text-left">
                                     <li>&#x2713; Everything in Basic</li><li>&#x2713; Social media investigation</li><li>&#x2713; Employment verification</li><li>&#x2713; Field verification visit</li>
-                                </ul>
-                            </div>
-                            <div className="bg-white border-2 border-orange-300 p-6 rounded-lg text-center shadow-lg">
-                                <div className="bg-orange-500 text-white text-xs font-bold px-3 py-1 rounded-full inline-block mb-2">BUNDLE</div>
-                                <h3 className="text-lg font-bold mb-2">Skip Trace + Service</h3>
-                                <div className="text-4xl font-bold text-orange-600 mb-2">$80+</div>
-                                <div className="text-sm text-gray-500 mb-4">Locate &amp; serve</div>
-                                <ul className="text-sm text-gray-600 space-y-1 text-left">
-                                    <li>&#x2713; Basic skip trace</li><li>&#x2713; Standard process serving</li><li>&#x2713; Up to 3 attempts</li><li>&#x2713; Notarized affidavit</li>
                                 </ul>
                             </div>
                         </div>

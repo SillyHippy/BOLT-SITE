@@ -423,6 +423,7 @@ const ResourcesPage = () => {
             <Link href="/attorney-services" className="bg-white p-3 rounded-lg text-blue-700 font-medium hover:bg-blue-100 transition text-center">Attorney Services</Link>
             <Link href="/for-landlords" className="bg-white p-3 rounded-lg text-blue-700 font-medium hover:bg-blue-100 transition text-center">For Landlords</Link>
             <Link href="/counties" className="bg-white p-3 rounded-lg text-blue-700 font-medium hover:bg-blue-100 transition text-center">County Coverage</Link>
+            <Link href="/process-serving-statistics-oklahoma" className="bg-white p-3 rounded-lg text-blue-700 font-medium hover:bg-blue-100 transition text-center">Oklahoma Process Serving Statistics</Link>
           </div>
         </section>
 

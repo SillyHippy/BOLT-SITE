@@ -448,27 +448,39 @@ const UnifiedSchema: React.FC<UnifiedSchemaProps> = (props) => {
     })),
   } : null;
 
+  // Offers: a priceRange string like "$40-$295" is invalid as a single Offer
+  // price. Emit an AggregateOffer (two numbers) or a numeric Offer (one number).
+  const priceNumbers = serviceDetails?.price ? (serviceDetails.price.match(/\d+(?:\.\d+)?/g) || []) : [];
+  const serviceOffers = priceNumbers.length >= 2 ? {
+    '@type': 'AggregateOffer',
+    lowPrice: priceNumbers[0],
+    highPrice: priceNumbers[1],
+    priceCurrency: 'USD',
+    seller: {
+      '@id': 'https://justlegalsolutions.org/#organization'
+    }
+  } : priceNumbers.length === 1 ? {
+    '@type': 'Offer',
+    price: priceNumbers[0],
+    priceCurrency: 'USD',
+    seller: {
+      '@id': 'https://justlegalsolutions.org/#organization'
+    }
+  } : null;
+
   // Service schema
   const serviceSchema = serviceDetails ? {
     '@type': 'Service',
     '@id': `${url}#service`,
     name: serviceDetails.name,
     description: serviceDetails.description,
-    url: 'https://justlegalsolutions.org/services',
+    url: url,
     image: 'https://justlegalsolutions.org/images/jls-logo.webp',
     provider: {
       '@id': 'https://justlegalsolutions.org/#organization'
     },
-    ...(serviceDetails.price && {
-      offers: {
-        '@type': 'Offer',
-        price: serviceDetails.price,
-        priceCurrency: 'USD',
-        image: 'https://justlegalsolutions.org/images/jls-logo.webp',
-        seller: {
-          '@id': 'https://justlegalsolutions.org/#organization'
-        }
-      }
+    ...(serviceOffers && {
+      offers: serviceOffers
     }),
     ...(serviceDetails.areaServed && {
       areaServed: serviceDetails.areaServed.map(area => ({
@@ -697,71 +709,6 @@ const UnifiedSchema: React.FC<UnifiedSchemaProps> = (props) => {
       }
     ];
 
-    // Add special offers for competitive advantage (only for location/home pages)
-    if (pageType === 'location' || pageType === 'home') {
-      organizationSchema.makesOffer = [
-        {
-          '@type': 'Offer',
-          'name': 'Legal Document Posting',
-          'description': 'Professional posting services for legal documents at courthouses',
-          'price': '35',
-          'priceCurrency': 'USD',
-          'image': 'https://justlegalsolutions.org/images/jls-logo.webp',
-          'availability': 'https://schema.org/InStock',
-          'seller': {
-            '@id': 'https://justlegalsolutions.org/#organization'
-          }
-        },
-        {
-          '@type': 'Offer',
-          'name': 'Standard Process Serving',
-          'description': 'Professional legal document delivery within 5-7 business days',
-          'price': '60',
-          'priceCurrency': 'USD',
-          'image': 'https://justlegalsolutions.org/images/jls-logo.webp',
-          'availability': 'https://schema.org/InStock',
-          'seller': {
-            '@id': 'https://justlegalsolutions.org/#organization'
-          }
-        },
-        {
-          '@type': 'Offer',
-          'name': 'Rush Process Serving',
-          'description': 'Expedited legal document delivery within 1-3 business days',
-          'price': '100',
-          'priceCurrency': 'USD',
-          'image': 'https://justlegalsolutions.org/images/jls-logo.webp',
-          'availability': 'https://schema.org/InStock',
-          'seller': {
-            '@id': 'https://justlegalsolutions.org/#organization'
-          }
-        },
-        {
-          '@type': 'Offer',
-          'name': 'Same-Day Rush Process Serving',
-          'description': 'Legal document delivery within 24 hours',
-          'price': '150',
-          'priceCurrency': 'USD',
-          'image': 'https://justlegalsolutions.org/images/jls-logo.webp',
-          'availability': 'https://schema.org/InStock',
-          'seller': {
-            '@id': 'https://justlegalsolutions.org/#organization'
-          }
-        },
-        {
-          '@type': 'Offer',
-          'name': 'After-Hours Rush Process Serving',
-          'description': 'Critical legal document delivery outside business hours with 2-hour response',
-          'price': '265',
-          'priceCurrency': 'USD',
-          'image': 'https://justlegalsolutions.org/images/jls-logo.webp',
-          'availability': 'https://schema.org/InStock',
-          'seller': {
-            '@id': 'https://justlegalsolutions.org/#organization'
-          }
-        }
-      ];
-    }
   }
 
   // Add reviews if provided
@@ -777,8 +724,7 @@ const UnifiedSchema: React.FC<UnifiedSchemaProps> = (props) => {
         'ratingValue': review.ratingValue,
         'bestRating': '5'
       },
-      'reviewBody': review.reviewBody,
-      'datePublished': '2025-12-20'
+      'reviewBody': review.reviewBody
     }));
   }
 

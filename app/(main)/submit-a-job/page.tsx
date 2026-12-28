@@ -22,6 +22,11 @@ export const metadata: Metadata = {
     siteName: 'Just Legal Solutions',
     locale: 'en_US',
     type: 'website',
+    images: [{ url: 'https://justlegalsolutions.org/og-image.webp', width: 1200, height: 630, alt: 'Just Legal Solutions' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    images: ['https://justlegalsolutions.org/og-image.webp'],
   },
   alternates: { canonical: 'https://justlegalsolutions.org/submit-a-job' },
   other: {

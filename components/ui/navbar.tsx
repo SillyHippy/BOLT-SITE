@@ -87,6 +87,9 @@ export function Navbar() {
             <Link href="/service-areas" className={navLinkClass(!!pathname?.startsWith('/service-areas'))} aria-current={pathname?.startsWith('/service-areas') ? 'page' : undefined} prefetch={false}>
               Service Areas
             </Link>
+            <Link href="/counties" className={navLinkClass(!!pathname?.startsWith('/counties'))} aria-current={pathname?.startsWith('/counties') ? 'page' : undefined} prefetch={false}>
+              Counties
+            </Link>
             <Link href="/volume-pricing" className={navLinkClass(pathname === '/volume-pricing')} aria-current={pathname === '/volume-pricing' ? 'page' : undefined} prefetch={false}>
               Volume Pricing
             </Link>
@@ -102,6 +105,9 @@ export function Navbar() {
             </Link>
             <Link href="/payments" className={navLinkClass(pathname === '/payments')} aria-current={pathname === '/payments' ? 'page' : undefined} prefetch={false}>
               Payments
+            </Link>
+            <Link href="/blog" className={navLinkClass(!!pathname?.startsWith('/blog'))} aria-current={pathname?.startsWith('/blog') ? 'page' : undefined} prefetch={false}>
+              Blog
             </Link>
           </div>
 
@@ -215,6 +221,15 @@ export function Navbar() {
               Service Areas
             </Link>
             <Link
+              href="/counties"
+              className={mobileNavLinkClass(!!pathname?.startsWith('/counties'))}
+              onClick={() => setIsMobileMenuOpen(false)}
+              aria-current={pathname?.startsWith('/counties') ? 'page' : undefined}
+              prefetch={false}
+            >
+              Counties
+            </Link>
+            <Link
               href="/volume-pricing"
               className={mobileNavLinkClass(pathname === '/volume-pricing')}
               onClick={() => setIsMobileMenuOpen(false)}
@@ -247,6 +262,15 @@ export function Navbar() {
               prefetch={false}
             >
               Payments
+            </Link>
+            <Link
+              href="/blog"
+              className={mobileNavLinkClass(!!pathname?.startsWith('/blog'))}
+              onClick={() => setIsMobileMenuOpen(false)}
+              aria-current={pathname?.startsWith('/blog') ? 'page' : undefined}
+              prefetch={false}
+            >
+              Blog
             </Link>
             <button
               type="button"

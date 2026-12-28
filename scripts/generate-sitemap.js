@@ -438,8 +438,14 @@ function generateSitemap() {
       normalizedPath === '/' ? path.join(APP_DIR, 'page.tsx') : null,
       normalizedPath === '' ? path.join(APP_DIR, '(main)', 'page.tsx') : null,
       normalizedPath === '' ? path.join(APP_DIR, 'page.tsx') : null,
-      normalizedPath ? path.join(APP_DIR, '(main)', normalizedPath.replace(/^\//, ''), 'page.tsx') : null,
-      normalizedPath ? path.join(APP_DIR, normalizedPath.replace(/^\//, ''), 'page.tsx') : null,
+      normalizedPath ? path.join(APP_DIR, '(main)', normalizedPath.replace(/^\/+/, ''), 'page.tsx') : null,
+      normalizedPath ? path.join(APP_DIR, normalizedPath.replace(/^\/+/, ''), 'page.tsx') : null,
+      // Dynamic routes (Next.js bracket folders) that back generated URLs.
+      // Checked after the concrete candidates so real page dirs win first.
+      /^\/videos\/[^/]+$/.test(normalizedPath) ? path.join(APP_DIR, '(main)', 'videos', '[slug]', 'page.tsx') : null,
+      /^\/counties\/[^/]+$/.test(normalizedPath) ? path.join(APP_DIR, 'counties', '[slug]', 'page.tsx') : null,
+      /^\/service-areas\/[^/]+$/.test(normalizedPath) ? path.join(APP_DIR, 'service-areas', '[slug]', 'page.tsx') : null,
+      /^\/blog\/category\/[^/]+$/.test(normalizedPath) ? path.join(APP_DIR, 'blog', 'category', '[slug]', 'page.tsx') : null,
     ].filter(Boolean);
 
     for (const candidate of candidates) {

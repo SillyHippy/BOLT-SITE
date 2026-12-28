@@ -278,6 +278,16 @@ const majorCities = [
   { name: "Stilwell", county: "Adair", population: "4,081", link: "/service-areas/stilwell" },
 ];
 
+const moreCities = [
+  { name: "Anadarko", county: "Caddo", link: "/service-areas/anadarko" },
+  { name: "Antlers", county: "Pushmataha", link: "/service-areas/antlers" },
+  { name: "Blanchard", county: "McClain", link: "/service-areas/blanchard" },
+  { name: "Del City", county: "Oklahoma", link: "/service-areas/del-city" },
+  { name: "Kiefer", county: "Creek", link: "/service-areas/kiefer" },
+  { name: "Marietta", county: "Love", link: "/service-areas/marietta" },
+  { name: "Mounds", county: "Creek", link: "/service-areas/mounds" },
+];
+
 export default async function ServiceAreasHub() {
   return (
     <>
@@ -536,6 +546,34 @@ export default async function ServiceAreasHub() {
               <p className="text-gray-600">
                 Plus Oklahoma City, Norman, Edmond, Lawton, Enid, Stillwater, and dozens of smaller communities, rural areas, and unincorporated locations throughout all 77 Oklahoma counties.
               </p>
+            </div>
+          </div>
+        </section>
+
+        {/* More Communities We Serve */}
+        <section className="py-16 bg-white border-t border-gray-100">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="text-3xl font-bold text-center text-gray-900 mb-4">
+              More Oklahoma Towns We Serve
+            </h2>
+            <p className="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
+              Smaller communities get the same licensed, GPS-tracked service as the metro areas.
+            </p>
+            <div className="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+              {moreCities.map((city, index) => (
+                <div key={index} className="bg-gray-50 p-4 rounded-lg hover:bg-blue-50 transition-colors">
+                  <div className="flex items-center justify-between mb-2">
+                    <h3 className="font-bold text-gray-900">{city.name}</h3>
+                    <span className="text-xs text-gray-500">{city.county} Co.</span>
+                  </div>
+                  <Link 
+                    href={city.link}
+                    className="text-blue-600 hover:text-blue-800 text-sm font-medium"
+                  >
+                    View Details →
+                  </Link>
+                </div>
+              ))}
             </div>
           </div>
         </section>

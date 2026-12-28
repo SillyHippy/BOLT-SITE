@@ -30,11 +30,11 @@ export const FAQ_HUB_CATEGORIES: FaqCategory[] = [
       },
       {
         question: 'How much does process serving cost in Oklahoma in 2026?',
-        answer: 'Private process serving costs vary based on urgency and complexity: Standard Service $85 - $125 (5-7 business days), Rush Service $150 - $200 (Same/next day), Stakeout Service $75/hour (Extended monitoring), Skip Tracing $50 - $150 (1-5 business days), Additional Attempts $25 each (As needed). Volume discounts available for law firms. Clear upfront quoting. Consultations for complex service requirements.',
+        answer: 'Private process serving costs vary based on urgency and complexity: Single-Attempt $40, Standard $90 (up to 3 attempts, 5-10 business days), Rush $130 (1-3 business days), Same-Day $180 (4-8 hours), Stakeout $90/hour (Extended monitoring), Skip Tracing starts at $50 (1-5 business days). Volume discounts available for law firms. Clear upfront quoting. Consultations for complex service requirements.',
       },
       {
         question: 'How long does process serving take in Oklahoma?',
-        answer: 'Service timeframes depend on the type of service requested. While Oklahoma law does not mandate a specific minimum number of attempts, professional standards typically involve multiple efforts: Standard Service: 5-7 business days (multiple attempts as per business practice). Rush Service: Same-day or next-day completion. Difficult Serves: May require alternative strategies or stakeouts. Statutory deadlines for service (e.g., 180 days for summons) are governed by 12 O.S. § 2004(I).',
+        answer: 'Service timeframes depend on the type of service requested. While Oklahoma law does not mandate a specific minimum number of attempts, professional standards typically involve multiple efforts: Standard Service: 5-10 business days with up to 3 attempts. Rush Service: 1-3 business days, with same-day dispatch within 4-8 hours. Difficult Serves: May require alternative strategies or stakeouts. Statutory deadlines for service (e.g., 180 days for summons) are governed by 12 O.S. § 2004(I).',
       },
       {
         question: 'What documents can Oklahoma process servers deliver?',
@@ -102,7 +102,7 @@ export const FAQ_HUB_CATEGORIES: FaqCategory[] = [
       },
       {
         question: 'Can you do same-day service in Tulsa?',
-        answer: 'Yes. Same-day service starts at $150 and is one of the most-requested tiers in the Tulsa metro. We also offer after-hours rush starting at $265 for 2-hour response time outside normal business hours.',
+        answer: 'Yes. Same-day service is $180 with 4-8 hour dispatch and is one of the most-requested tiers in the Tulsa metro. We also offer after-hours rush at $295 for a 2-hour response time outside normal business hours.',
       },
       {
         question: 'Do you serve all 77 Oklahoma counties?',
@@ -110,11 +110,11 @@ export const FAQ_HUB_CATEGORIES: FaqCategory[] = [
       },
       {
         question: 'Do you serve after-hours, on weekends, and on holidays?',
-        answer: 'Yes. Oklahoma law does not restrict the days or times that service can occur, and many evasive defendants are only home in the evening or on weekends. Our after-hours rush tier starts at $265 and our same-day tier at $150 both include weekend and holiday windows when needed.',
+        answer: 'Yes. Oklahoma law does not restrict the days or times that service can occur, and many evasive defendants are only home in the evening or on weekends. Our after-hours rush tier is $295 and our same-day tier is $180; both include weekend and holiday windows when needed.',
       },
       {
         question: 'What does process serving cost?',
-        answer: 'Service starts at $35 for a single-attempt posting and $60 for standard service with up to three attempts. Rush starts at $100, same-day at $150, triple-attempt at $200, and after-hours rush at $265. Final price depends on distance and complexity. See the full breakdown at https://justlegalsolutions.org/pricing.',
+        answer: 'Service starts at $40 for a single-attempt posting and $90 for standard service with up to three attempts. Rush is $130, same-day is $180, triple-attempt is $255, and after-hours rush is $295. Final price depends on distance and complexity. See the full breakdown at https://justlegalsolutions.org/pricing.',
       },
       {
         question: 'What is included in the base price?',
@@ -122,7 +122,7 @@ export const FAQ_HUB_CATEGORIES: FaqCategory[] = [
       },
       {
         question: 'Do you charge per attempt or per case?',
-        answer: 'Both options exist. Single-attempt posting is per attempt and starts at $35. Standard service is a flat $60 starting price that includes up to three attempts. Triple-attempt service starts at $200 for evasive respondents who need spread-out attempts on different days and times.',
+        answer: 'Both options exist. Single-attempt posting is per attempt and starts at $40. Standard service is a flat $90 starting price that includes up to three attempts. Triple-attempt service starts at $255 for evasive respondents who need spread-out attempts on different days and times.',
       },
       {
         question: 'Do you accept credit cards?',
@@ -238,7 +238,7 @@ export const FAQ_HUB_CATEGORIES: FaqCategory[] = [
       },
       {
         question: 'How much does notarization cost in Oklahoma?',
-        answer: 'Maximum fees are set by Oklahoma law (49 O.S. § 5): Traditional notarization: $5.00 per act maximum. Remote Online Notarization: $25.00 per act maximum. Absentee ballot affidavits: FREE (required by law). Our in-office service starts at $20. Mobile notary: $5/act + travel fee (varies by distance). A platform fee may apply for RON sessions.',
+        answer: 'Maximum fees are set by Oklahoma law (49 O.S. § 5): Traditional notarization: $5.00 per act maximum. Remote Online Notarization: $25.00 per act maximum. Absentee ballot affidavits: FREE (required by law). Our in-office service starts at $20. Mobile notary / RON: $25/act (travel fee may apply). A platform fee may apply for RON sessions.',
       },
       {
         question: 'What\'s a "notarial act"?',
@@ -382,23 +382,23 @@ export const FAQ_HUB_CATEGORIES: FaqCategory[] = [
     faqs: [
       {
         question: 'How much do process servers charge per serve?',
-        answer: 'Process servers in Oklahoma charge starting at $35 for a single attempt. Pricing varies by urgency and complexity: standard service is $60-$125, same-day rush service is $150-$200, and 2-hour emergency service is $265. Rural areas may add 10-15% for travel. All prices from Just Legal Solutions include GPS verification and a notarized affidavit of service.',
+        answer: 'Process servers in Oklahoma charge starting at $40 for a single attempt. Pricing varies by urgency and complexity: standard service is $90 (up to 3 attempts, 5-10 business days), rush service is $130 (1-3 business days), same-day service is $180 (4-8 hours), and 2-hour after-hours rush service is $295. Rural areas may add 10-15% for travel. All prices from Just Legal Solutions include GPS verification and a notarized affidavit of service.',
       },
       {
         question: 'How much does a process server cost in Oklahoma?',
-        answer: 'Oklahoma process server costs start as low as $35 for a single attempt in the Tulsa metro area. More complex serves and standard service range from $60-$125 (5-7 business days) and rush/same-day service costs $150-$200. Rural areas may cost 10-15% more due to travel time. All prices include GPS verification, up to 3 service attempts, and notarized affidavit of service.',
+        answer: 'Oklahoma process server costs start as low as $40 for a single attempt in the Tulsa metro area. Standard service is $90 (up to 3 attempts, 5-10 business days), rush service is $130 (1-3 business days), and same-day service is $180 (4-8 hours). Rural areas may cost more due to travel time. All prices include GPS verification, up to 3 service attempts, and notarized affidavit of service.',
       },
       {
         question: 'What factors affect process serving costs in Oklahoma?',
-        answer: 'Pricing varies based on location (urban vs rural), urgency (standard vs rush), difficulty of service, and additional services like skip tracing ($50-$150) or stakeouts ($75/hour). Metro areas like Tulsa and Oklahoma City are typically less expensive than rural counties.',
+        answer: 'Pricing varies based on location (urban vs rural), urgency (standard vs rush), difficulty of service, and additional services like skip tracing (starts at $50) or stakeouts ($90/hour). Metro areas like Tulsa and Oklahoma City are typically less expensive than rural counties.',
       },
       {
         question: 'Are there hidden fees in process serving?',
-        answer: 'No. Our transparent pricing includes all standard fees: up to 3 service attempts, GPS verification, and notarized affidavit of service. Additional costs only apply for extra services explicitly requested, such as additional attempts beyond the initial three ($25 each) or specialized skip tracing.',
+        answer: 'No. Our transparent pricing includes all standard fees: up to 3 service attempts, GPS verification, and notarized affidavit of service. Additional costs only apply for extra services explicitly requested, such as specialized skip tracing or stakeout time.',
       },
       {
         question: 'How do Oklahoma process serving costs compare nationally?',
-        answer: 'Oklahoma process serving rates are generally 20-30% below national averages while maintaining superior service quality through advanced technology like GPS verification and experienced, licensed servers. The national average is approximately $100-$150, while Oklahoma standard service starts at just $85.',
+        answer: 'Oklahoma process serving rates are generally 20-30% below national averages while maintaining superior service quality through advanced technology like GPS verification and experienced, licensed servers. Just Legal Solutions standard service is $90 with up to 3 attempts in 5-10 business days, which compares favorably to national norms.',
       },
       {
         question: 'Do you offer volume discounts for law firms?',
@@ -406,7 +406,7 @@ export const FAQ_HUB_CATEGORIES: FaqCategory[] = [
       },
       {
         question: 'What is included in the standard process serving price?',
-        answer: 'Standard process serving ($85-$125) includes: up to 3 service attempts, GPS-verified location tracking, same-day status updates via client portal, notarized affidavit of service, and document filing assistance. Service is completed within 5-7 business days.',
+        answer: 'Standard process serving ($90) includes: up to 3 service attempts, GPS-verified location tracking, same-day status updates via client portal, notarized affidavit of service, and document filing assistance. Service is completed within 5-10 business days.',
       },
     ],
   },

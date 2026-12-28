@@ -92,7 +92,7 @@ const faqs = [
   {
     question: "Can you skip-trace a defendant who has skipped bond?",
     answer:
-      "Yes. Our skip-tracing division uses proprietary legal databases (TLOxp, IRB Search, LexisNexis Accurint) plus open-source intelligence and social-media analysis to locate skipped defendants. Standard skip trace is $75; rush skip trace (24-hour turnaround) is $125. We produce a locate report with last-known address, phone numbers, employment, and associated parties. When you combine skip trace with follow-up service, we bundle pricing so you pay less than booking the two services separately.",
+      "Yes. Our skip-tracing division uses proprietary legal databases (TLOxp, IRB Search, LexisNexis Accurint) plus open-source intelligence and social-media analysis to locate skipped defendants. Skip tracing starts at $50; complex locates are individually quoted. We produce a locate report with last-known address, phone numbers, employment, and associated parties. When you combine skip trace with follow-up service, we bundle pricing so you pay less than booking the two services separately.",
   },
   {
     question: "What paperwork does a bail bondsman typically need served?",
@@ -102,7 +102,7 @@ const faqs = [
   {
     question: "How fast can you turn around a bail-related service?",
     answer:
-      "Same-day in the Tulsa metro if received before 2:00 PM. Rush (1-2 business days) statewide. Standard (3-5 business days) is rarely the right speed for forfeiture-timeline work — most bail agency requests get scheduled as rush or same-day by default. For agencies on volume pricing, we reserve capacity on weekdays to ensure priority dispatch.",
+      "Same-day in the Tulsa metro if received before 2:00 PM. Rush (1-3 business days) statewide. Standard (5-10 business days) is rarely the right speed for forfeiture-timeline work — most bail agency requests get scheduled as rush or same-day by default. For agencies on volume pricing, we reserve capacity on weekdays to ensure priority dispatch.",
   },
   {
     question: "What counties do you cover for bail bondsmen?",
@@ -447,7 +447,7 @@ export default function BailBondsmenProcessServingPage() {
               {
                 icon: Search,
                 title: 'Defendant Skip Tracing',
-                body: 'Locate skipped defendants using TLOxp, Accurint, and OSINT. Standard $75 · Rush 24-hour $125. Pair with service for bundled pricing.',
+                body: 'Locate skipped defendants using TLOxp, Accurint, and OSINT. Skip tracing starts at $50. Pair with service for bundled pricing.',
               },
               {
                 icon: Users,

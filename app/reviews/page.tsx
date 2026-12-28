@@ -52,7 +52,6 @@ function generateSchema(reviews: typeof allReviews) {
     hasPart: reviews.map(r => ({
       '@type': 'Review',
       author: { '@type': 'Person', name: r.name },
-      datePublished: r.date,
       reviewRating: { '@type': 'Rating', ratingValue: r.rating, bestRating: 5, worstRating: 1 },
       reviewBody: r.text,
     })),

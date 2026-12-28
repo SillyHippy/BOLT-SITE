@@ -77,7 +77,7 @@ const faqSchema = {
       "name": "How long does process serving take in Oklahoma?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Standard process serving in Oklahoma typically takes 5-7 business days. While law does not mandate a specific number of attempts, reputable companies like Just Legal Solutions typically include multiple attempts as a best practice."
+        "text": "Standard process serving in Oklahoma typically takes 5-10 business days. While law does not mandate a specific number of attempts, Just Legal Solutions includes up to 3 attempts in standard service."
       }
     },
     {
@@ -164,8 +164,8 @@ const localBusinessSchema = {
     { "@type": "City", "name": "Sand Springs" },
     { "@type": "City", "name": "Sapulpa" }
   ],
-  "priceRange": "$$",
-  "openingHours": "Mo-Su 06:00-22:00"
+  "priceRange": "$40-$295",
+  "openingHours": "Mo-Su 00:00-23:59"
 };
 
 // FAQ Data organized by category
@@ -242,8 +242,8 @@ const faqCategories = [
         question: "How long does process serving take in Oklahoma?",
         answer: "Service timeframes depend on the type of service requested. While Oklahoma law does not mandate a specific minimum number of attempts, professional standards typically involve multiple efforts:",
         details: [
-          "Standard Service: 5-7 business days (multiple attempts as per business practice)",
-          "Rush Service: Same-day or next-day completion",
+          "Standard Service: 5-10 business days (up to 3 attempts included)",
+          "Rush Service: 1-3 business days, with same-day service at 4-8 hours",
           "Difficult Serves: May require alternative strategies or stakeouts"
         ],
         note: "Statutory deadlines for service (e.g., 180 days for summons) are governed by 12 O.S. § 2004(I)."
@@ -444,7 +444,7 @@ export default function OklahomaProcessServerFAQ2026() {
               <div className="bg-white/10 backdrop-blur-md p-5 rounded-xl border border-white/20 mb-8 max-w-2xl text-left">
                 <h2 className="text-lg font-bold text-white mb-2 flex items-center"><span className="mr-2">⚡</span> Quick Answer summary</h2>
                 <p className="text-blue-50 text-base">
-                  <strong>Process serving in Oklahoma in 2026 costs $40 to $295</strong> depending on urgency. Standard service takes 5-7 business days, while rush options take 2-8 hours. All process servers must be licensed and bonded.
+                  <strong>Process serving in Oklahoma in 2026 costs $40 to $295</strong> depending on urgency. Standard service takes 5-10 business days, rush service takes 1-3 business days, and same-day service takes 4-8 hours. All process servers must be licensed and bonded.
                 </p>
               </div>
               
@@ -705,7 +705,7 @@ export default function OklahomaProcessServerFAQ2026() {
                   <div className="grid grid-cols-2 gap-4 mb-6">
                     <div className="flex items-center gap-2">
                       <CheckCircle className="w-5 h-5 text-green-300" />
-                      <span>95.3% success rate</span>
+                      <span>4.9 stars across 170+ verified reviews</span>
                     </div>
                     <div className="flex items-center gap-2">
                       <CheckCircle className="w-5 h-5 text-green-300" />

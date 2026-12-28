@@ -65,7 +65,7 @@ const nowataFAQs = [
   },
   {
     question: "How quickly can you serve papers in Nowata?",
-    answer: "Standard service in Nowata typically takes 3-5 business days. For time-sensitive matters we offer rush service (24-48 hours) and same-day emergency delivery. Rural addresses outside Nowata city limits may require additional time due to distance and access."
+    answer: "Standard service in Nowata typically takes 5-10 business days. For time-sensitive matters we offer rush service (1-3 business days) and same-day emergency delivery. Rural addresses outside Nowata city limits may require additional time due to distance and access."
   },
   {
     question: "Which courthouse handles Nowata legal filings?",

@@ -90,7 +90,7 @@ const faqs = [
   {
     question: 'How much does it cost to serve a subpoena in Oklahoma?',
     answer:
-      "Our subpoena service starts at $90 for standard service (3-5 business days) and $130 for rush service (1-2 business days). Same-day and after-hours service is available starting at $180 depending on location. Additional fees apply for subpoenas requiring long-distance travel outside our primary Tulsa-metro coverage area, plus the statutory witness fee tendered at service. All pricing is posted on our /pricing page.",
+      "Our subpoena service starts at $90 for standard service (up to 3 attempts, 5-10 business days) and $130 for rush service (1-3 business days). Same-day service is $180 (4-8 hours) and after-hours service is $295 (2-hour response). Additional fees apply for subpoenas requiring long-distance travel outside our primary Tulsa-metro coverage area, plus the statutory witness fee tendered at service. All pricing is posted on our /pricing page.",
   },
   {
     question: 'Can you serve a subpoena duces tecum on a hospital or corporation?',
@@ -100,7 +100,7 @@ const faqs = [
   {
     question: 'What happens if a witness avoids service?',
     answer:
-      "Evasion is common, especially with hostile witnesses. Our process servers document each attempt with timestamps, GPS coordinates, and photographic evidence. After three documented good-faith attempts at the most recent known address, your attorney can move for alternative service methods. We also offer skip tracing (starting at $75) to locate a witness whose address is stale or unknown, and we pair skip tracing with a follow-up service attempt at no extra coordination charge.",
+      "Evasion is common, especially with hostile witnesses. Our process servers document each attempt with timestamps, GPS coordinates, and photographic evidence. After three documented good-faith attempts at the most recent known address, your attorney can move for alternative service methods. We also offer skip tracing (starting at $50) to locate a witness whose address is stale or unknown, and we pair skip tracing with a follow-up service attempt at no extra coordination charge.",
   },
   {
     question: 'What is the difference between a deposition subpoena and a trial subpoena?',
@@ -115,7 +115,7 @@ const faqs = [
   {
     question: 'How fast can you serve my Oklahoma subpoena?',
     answer:
-      "Same-day service is available in the Tulsa metro if the subpoena is received before 2:00 PM on a business day. Rush service (1-2 business days) is available statewide. Standard service is completed within 3-5 business days. For trial subpoenas with short fuse deadlines, call (539) 367-6832 directly — we will coordinate an immediate same-day attempt when the schedule allows.",
+      "Same-day service is available in the Tulsa metro if the subpoena is received before 2:00 PM on a business day. Rush service (1-3 business days) is available statewide. Standard service is completed within 5-10 business days. For trial subpoenas with short fuse deadlines, call (539) 367-6832 directly — we will coordinate an immediate same-day attempt when the schedule allows.",
   },
 ];
 

@@ -22,6 +22,11 @@ export const metadata: Metadata = {
     siteName: 'Just Legal Solutions',
     locale: 'en_US',
     type: 'website',
+    images: [{ url: 'https://justlegalsolutions.org/og-image.webp', width: 1200, height: 630, alt: 'Just Legal Solutions' }],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    images: ['https://justlegalsolutions.org/og-image.webp'],
   },
   alternates: { canonical: 'https://justlegalsolutions.org/volume-pricing' },
   other: {
@@ -55,6 +60,21 @@ const faqs = [
   {
     question: 'What happens if our volume drops?',
     answer: 'Rates are reviewed together. We do not surprise-bill — if volume changes materially, we talk about it before the next cycle.',
+  },
+];
+
+const batchingFaqs = [
+  {
+    question: 'What does an additional job cost when jobs batch?',
+    answer: 'When 20 or more jobs land in the same area, the later jobs route together with no repeated drive time, so an additional job there runs around $50. A single job alone in that area is full price. The batching effect is real, but it only applies when the jobs actually route together.',
+  },
+  {
+    question: 'Do batched jobs get lower priority or worse work?',
+    answer: 'No. Every job in the batch gets the same GPS-documented attempts, photo evidence, and notarized affidavit as a full-price solo job. Batching saves on drive time, not on the work per serve.',
+  },
+  {
+    question: 'I only have a few jobs a month. Can I still save?',
+    answer: 'Sometimes. If your handful of jobs land in the same apartment complex or ZIP route, they batch like anything else and each additional one costs less. Jobs spread across the metro are each priced on their own merits. Call (539) 367-6832 and we will tell you honestly which kind you have.',
   },
 ];
 
@@ -161,6 +181,22 @@ export default function VolumePricingPage() {
         </div>
       </section>
 
+      {/* Batching example */}
+      <section className="py-14 bg-slate-50 border-y border-slate-200">
+        <div className="container mx-auto px-4 max-w-4xl">
+          <h2 className="text-3xl font-bold text-gray-900 mb-6">Batching: Why Additional Jobs Cost Around $50</h2>
+          <p className="text-gray-700 mb-4">
+            A single job carries the full drive to the door. When your jobs land in one area, the drive is already paid for. Say 20 or more serves land in the same apartment complex, the same ZIP route, or the same courthouse run. The first job is full price and the later jobs route together, so an additional job there runs around $50.
+          </p>
+          <p className="text-gray-700 mb-4">
+            The same math works for lenders and property managers with portfolios. Ten foreclosure serves across ten scattered counties are ten drives. Ten serves in one ZIP code are one drive and nine cheap follow-ons. Where your jobs land matters more than how many you have.
+          </p>
+          <p className="text-gray-700">
+            Send us the addresses and we will tell you which ones batch before you commit. Nothing is bundled that does not actually route together.
+          </p>
+        </div>
+      </section>
+
       {/* Programs */}
       <section className="py-14 bg-slate-50 border-y border-slate-200">
         <div className="container mx-auto px-4 max-w-5xl">
@@ -233,6 +269,14 @@ export default function VolumePricingPage() {
           <div className="space-y-4">
             {faqs.map((faq, i) => (
               <div key={i} className="bg-slate-50 border border-slate-200 rounded-lg p-5">
+                <h3 className="text-lg font-semibold text-gray-900 mb-2">{faq.question}</h3>
+                <p className="text-gray-700">{faq.answer}</p>
+              </div>
+            ))}
+          </div>
+          <div className="space-y-4 mt-8">
+            {batchingFaqs.map((faq, i) => (
+              <div key={`b-${i}`} className="bg-slate-50 border border-slate-200 rounded-lg p-5">
                 <h3 className="text-lg font-semibold text-gray-900 mb-2">{faq.question}</h3>
                 <p className="text-gray-700">{faq.answer}</p>
               </div>

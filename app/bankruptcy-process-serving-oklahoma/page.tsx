@@ -604,7 +604,7 @@ export default function BankruptcyProcessServingPage() {
               <div className="bg-white p-8 rounded-xl shadow-md text-center">
                 <h3 className="text-xl font-bold text-gray-900 mb-2">Standard Service</h3>
                 <div className="text-4xl font-bold text-blue-600 mb-4">$90</div>
-                <p className="text-gray-600 mb-6">3-5 business days</p>
+                <p className="text-gray-600 mb-6">5-10 business days</p>
                 <ul className="text-left text-gray-700 space-y-3 mb-8">
                   <li className="flex items-center">
                     <svg className="w-5 h-5 text-green-500 mr-2" fill="currentColor" viewBox="0 0 20 20">

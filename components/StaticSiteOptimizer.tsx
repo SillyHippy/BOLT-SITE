@@ -20,22 +20,6 @@ export default function StaticSiteOptimizer() {
       })
     }
 
-    // Prefetch critical pages for faster navigation
-    const prefetchCriticalPages = () => {
-      const criticalPages = [
-        '/pricing',
-        '/contact',
-        '/service-areas'
-      ]
-      
-      criticalPages.forEach(page => {
-        const link = document.createElement('link')
-        link.rel = 'prefetch'
-        link.href = page
-        document.head.appendChild(link)
-      })
-    }
-
     // Optimize third-party scripts
     const optimizeThirdPartyScripts = () => {
       // Delay non-critical scripts
@@ -60,7 +44,6 @@ export default function StaticSiteOptimizer() {
 
     // Run optimizations
     optimizeImages()
-    prefetchCriticalPages()
     optimizeThirdPartyScripts()
     reduceLayoutShift()
 
