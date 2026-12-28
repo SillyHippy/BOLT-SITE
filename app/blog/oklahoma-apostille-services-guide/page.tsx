@@ -398,6 +398,17 @@ export default function BlogPost() {
             transactions often operate on tight timelines, and we work
             diligently to meet your deadlines.
           </p>
+          <p className="mb-4">
+            For the current walk-in hours, the exact state fee, and mail-in
+            timing in one place, see our{' '}
+            <Link
+              href="/blog/apostille-document-authentication-services-oklahoma"
+              className="text-blue-600 hover:underline"
+            >
+              apostille and document authentication guide
+            </Link>
+            .
+          </p>
         </section>
 
         {/* Section 7: Cost */}

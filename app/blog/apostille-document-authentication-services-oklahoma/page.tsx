@@ -257,6 +257,17 @@ export default function BlogPost() {
           <p>
             Now let&apos;s walk through the actual process of getting an apostille in Oklahoma. If you follow these steps carefully and double-check your documents before submission, you can avoid the common mistakes that cause delays and rejections.
           </p>
+          <p>
+            If you want the full walkthrough with document review and tracking
+            included, our{' '}
+            <Link
+              href="/blog/oklahoma-apostille-services-guide"
+              className="text-blue-600 hover:underline"
+            >
+              Oklahoma apostille services guide
+            </Link>
+            {' '}covers the complete process from start to finish.
+          </p>
 
           <h3>Step 1 — Verify Your Document Type</h3>
           <p>

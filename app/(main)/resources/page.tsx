@@ -97,7 +97,7 @@ const ResourcesPage = () => {
     },
     {
       title: "Serving an Eviction Notice in Oklahoma",
-      url: "/seo/eviction-notice-process-server",
+      url: "/eviction-notice-service",
       preview: "How eviction notices are properly served in Oklahoma—including notice-to-quit timelines, landlord requirements, and why professional service creates court-admissible proof of delivery."
     },
     {

@@ -199,7 +199,7 @@ export default function LegalPostingProcessServer() {
             <section className="bg-indigo-50 p-8 rounded-lg shadow-md mb-12">
               <h3 className="text-2xl font-bold text-indigo-800 mb-6">Related Services</h3>
               <ul className="list-disc list-inside text-indigo-700 space-y-2">
-                <li><Link href="/seo/eviction-notice-process-server" className="underline">Eviction Notice Process Server</Link> &mdash; Same-day eviction notice delivery in Tulsa County</li>
+                <li><Link href="/eviction-notice-service" className="underline">Eviction Notice Process Server</Link> &mdash; Same-day eviction notice delivery in Tulsa County</li>
                 <li><Link href="/oklahoma-process-server-laws" className="underline">Oklahoma Process Server Laws</Link> &mdash; Complete guide to 12 O.S. &sect; 2004 service requirements</li>
                 <li><Link href="/service-areas/broken-arrow" className="underline">Broken Arrow Process Server</Link></li>
                 <li><Link href="/service-areas/glenpool" className="underline">Glenpool Process Server</Link></li>

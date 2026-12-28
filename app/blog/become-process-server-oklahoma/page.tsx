@@ -322,6 +322,7 @@ export default function BecomeProcessServerOklahoma2026() {
 
             <h3>Timeline</h3>
             <p>The entire licensing process typically takes <strong>4 to 6 weeks</strong> from application submission to license issuance, primarily due to the publication notice requirement.</p>
+            <p>A couple of details worth knowing along the way: the background check includes fingerprinting submitted through the Oklahoma State Bureau of Investigation (OSBI) and usually takes one to three weeks on its own. And once you are licensed, growing the business is mostly about relationships. Attend local bar association events, keep a Google Business Profile with fresh client reviews, join the National Association of Professional Process Servers (NAPPS) for training and networking, and use process serving software like ServeManager to keep case files and proof of service organized.</p>
 
             <h2>Training and Education Options</h2>
             <p>Unlike many other states, <strong>Oklahoma does not require formal training or education</strong> to become a process server. There is no state-mandated certification course, no examination, and no minimum training hours.</p>

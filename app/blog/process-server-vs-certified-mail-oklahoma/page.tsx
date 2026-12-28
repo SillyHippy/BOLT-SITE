@@ -334,6 +334,22 @@ export default function BlogPost() {
             service method will comply with Oklahoma law and withstand scrutiny
             if challenged.
           </p>
+          <p className="mb-4">
+            A few statutory details decide when mail service actually works.
+            Under <strong>12 O.S. § 2004(C)(2)(c)</strong>, a default judgment
+            on mail service requires either a signed return receipt showing
+            acceptance or a returned envelope showing refusal. A refusal counts
+            as service on the date of refusal, but before applying for default
+            you must mail a first-class copy of the summons and petition at
+            least 10 days earlier, warning that the case will proceed. Mail
+            returned as unclaimed is not refusal and is not valid service; it
+            sits at the post office for 15 days before coming back. The mailing
+            itself must be certified with return receipt requested and delivery
+            restricted to the addressee. Under <strong>12 O.S. §
+            2004.3</strong>, FedEx or UPS can substitute for certified mail if
+            they produce a signed receipt showing who received the documents,
+            when, and where.
+          </p>
         </section>
 
         {/* SECTION 7: Combination Approaches */}
@@ -376,7 +392,7 @@ export default function BlogPost() {
           <ul className="list-disc pl-6 space-y-2 text-gray-700">
             <li>
               <Link
-                href="/blog/process-server-vs-sheriff-oklahoma"
+                href="/blog/sheriff-vs-private-process-server-oklahoma"
                 className="text-blue-600 hover:underline"
               >
                 Process Server vs Sheriff: Who Should Serve Your Papers in
@@ -385,7 +401,7 @@ export default function BlogPost() {
             </li>
             <li>
               <Link
-                href="/blog/standard-vs-rush-vs-same-day-process-serving"
+                href="/blog/rush-same-day-process-serving-importance"
                 className="text-blue-600 hover:underline"
               >
                 Standard vs Rush vs Same-Day Process Serving: What to Choose

@@ -58,7 +58,7 @@ const howToSteps = [
     {
         name: 'File FED Action',
         text: 'If the tenant does not comply, file a Forcible Entry and Detainer action at the district court.',
-        url: '/seo/eviction-notice-process-server',
+        url: '/process-serving',
     },
     {
         name: 'Serve FED Summons',
@@ -117,8 +117,8 @@ export default function EvictionNoticeServicePage() {
                                 This page is focused on <strong>statewide eviction notice delivery service</strong>. For legal education and procedural detail, use the supporting guides.
                             </p>
                             <div className="grid md:grid-cols-3 gap-3 text-sm">
-                                <Link href="/seo/eviction-notice-process-server" className="rounded-lg border border-slate-300 bg-white px-3 py-2 font-semibold text-slate-800 hover:bg-slate-100 transition">
-                                    Tulsa Service Page (same-day/rush delivery)
+                                <Link href="/tulsa-process-server" className="rounded-lg border border-slate-300 bg-white px-3 py-2 font-semibold text-slate-800 hover:bg-slate-100 transition">
+                                    Tulsa County Process Server (same-day/rush delivery)
                                 </Link>
                                 <Link href="/blog/how-to-serve-eviction-notices-in-oklahoma" className="rounded-lg border border-slate-300 bg-white px-3 py-2 font-semibold text-slate-800 hover:bg-slate-100 transition">
                                     How-To Guide (service method compliance)
@@ -198,6 +198,21 @@ export default function EvictionNoticeServicePage() {
                                 <h3 className="font-bold mb-2">&#x2713; Legal Compliance</h3>
                                 <p className="text-sm text-gray-700">Licensed servers ensure notice is delivered per Oklahoma law, preventing dismissal on procedural grounds.</p>
                             </div>
+                        </div>
+                    </section>
+
+                    <section className="mb-12">
+                        <h2 className="text-3xl font-bold text-gray-900 mb-6">Serving Tulsa County</h2>
+                        <div className="bg-blue-50 border-2 border-blue-200 p-6 rounded-lg">
+                            <p className="text-gray-700 mb-4">
+                                Eviction notices are a regular part of our Tulsa County work. We serve rental houses, apartment units, duplexes, and commercial properties across Tulsa, Broken Arrow, Bixby, Jenks, Owasso, Sand Springs, Glenpool, and Sapulpa. Standard service usually completes within 1 to 3 business days, and when scheduling allows we attempt the first visit the same day or within 24 hours. Servers also work evenings and weekends and try at varied times of day, because tenants are rarely home at noon on a Tuesday.
+                            </p>
+                            <ul className="list-disc ml-6 space-y-2 text-gray-700">
+                                <li><strong>Apartment complexes and property managers:</strong> we handle bulk notice delivery and ongoing tenant documents across the county. Ask about volume arrangements.</li>
+                                <li><strong>Tenant moved out?</strong> Skip tracing can find their current address.</li>
+                                <li><strong>Workplace service:</strong> personal delivery at a tenant&apos;s job is often allowed and handled with discretion.</li>
+                                <li><strong>Unit looks abandoned?</strong> We document the condition, like an empty unit or utilities off, alongside the service attempt.</li>
+                            </ul>
                         </div>
                     </section>
 

@@ -155,7 +155,7 @@ export default function OklahomaLandlordTenantEvictionTimelines() {
                 <Link href="/eviction-notice-service" className="rounded-lg border border-slate-300 bg-white px-3 py-2 font-semibold text-slate-800 hover:bg-slate-100 transition">
                   Eviction Notice Service (book delivery)
                 </Link>
-                <Link href="/seo/eviction-notice-process-server" className="rounded-lg border border-slate-300 bg-white px-3 py-2 font-semibold text-slate-800 hover:bg-slate-100 transition">
+                <Link href="/eviction-notice-service" className="rounded-lg border border-slate-300 bg-white px-3 py-2 font-semibold text-slate-800 hover:bg-slate-100 transition">
                   Tulsa Eviction Service (same-day/rush)
                 </Link>
                 <Link href="/blog/how-to-serve-eviction-notices-in-oklahoma" className="rounded-lg border border-slate-300 bg-white px-3 py-2 font-semibold text-slate-800 hover:bg-slate-100 transition">

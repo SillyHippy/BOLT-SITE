@@ -164,6 +164,7 @@ export default function SheriffVsPrivateProcessServerOklahoma() {
               <li><strong>Service Attempts</strong>: The assigned officer attempts service at the provided address during their regular duties.</li>
               <li><strong>Return of Service</strong>: Once service is completed (or determined to be unsuccessful), the officer completes a return of service affidavit, which is filed with the court or returned to you.</li>
             </ol>
+            <p>One more thing worth knowing: Oklahoma gives you a hard clock. Under 12 O.S. 2004, service must be completed within 180 days of filing, or your case can be dismissed. The sheriff usually makes only one to three attempts, during business hours, before returning the papers unserved. At that point you can ask the court for substituted service under 12 O.S. 2004.1, such as publication or certified mail, but multiple attempts at varied hours from a private server often get the job done faster.</p>
 
             <h3>Sheriff&apos;s Office Hours and Limitations</h3>
             <p>Most Oklahoma sheriff&apos;s civil desks operate Monday through Friday, 8:30 AM to 5:00 PM, with a lunch closure midday. The Tulsa County Sheriff&apos;s Office Civil Desk, for example, is open from 8:30 AM to 12:00 PM and 1:00 PM to 5:00 PM, Monday through Friday only.</p>

@@ -21,7 +21,7 @@ const SLUGS = [
   'how-long-does-process-serving-take-oklahoma',
   'what-if-process-server-cant-find-person-oklahoma',
   'how-to-serve-divorce-papers-oklahoma',
-  'certified-mail-vs-personal-service-oklahoma',
+  'process-server-vs-certified-mail-oklahoma',
   'oklahoma-180-day-rule-service-process',
   'questions-to-ask-before-hiring-process-server',
 ];

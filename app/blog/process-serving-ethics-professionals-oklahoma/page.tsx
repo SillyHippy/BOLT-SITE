@@ -264,7 +264,7 @@ export default function BlogPost() {
 
           <p>This enforcement pipeline is what protects you as an attorney and your clients as litigants. A server with something to lose behaves differently than one with nothing to lose. Oklahoma's system creates accountability at every stage — from the first application to the final revocation. When you hire a licensed Oklahoma process server, you're not just hiring someone to hand over papers. You're hiring someone who has passed a character screening, posted a financial bond, and faces career-ending consequences if they betray your trust.</p>
 
-          <p>Ethical process servers also prioritize safety and professionalism in the field. <Link href="/blog/process-server-safety-guide-protecting-field-oklahoma" className="text-blue-600 hover:underline">See our safety guide for more on responsible service practices</Link>. If you have questions about verifying a process server's credentials, <Link href="/contact" className="text-blue-600 hover:underline">our team is happy to help</Link>.</p>
+          <p>Ethical process servers also prioritize safety and professionalism in the field. <Link href="/blog/process-server-safety-guide-oklahoma" className="text-blue-600 hover:underline">See our safety guide for more on responsible service practices</Link>. If you have questions about verifying a process server's credentials, <Link href="/contact" className="text-blue-600 hover:underline">our team is happy to help</Link>.</p>
 
           <div className="bg-blue-50 border-l-4 border-blue-600 p-6 my-8 rounded-r-lg">
             <p className="text-gray-800 font-medium mb-2">Don't leave your case to chance.</p>

@@ -102,7 +102,7 @@ const brokenArrowFAQs = [
   },
   {
     question: "What types of legal documents do you serve in Broken Arrow?",
-    answer: "We serve all types of legal documents including divorce papers, child custody documents, eviction notices, small claims court papers, subpoenas, civil complaints, restraining orders, and all other court-ordered service of process. For specialized eviction services, visit our <Link href='/seo/eviction-notice-process-server' className='text-blue-600 hover:text-blue-800 underline'>eviction notice process server page</Link>."
+    answer: "We serve all types of legal documents including divorce papers, child custody documents, eviction notices, small claims court papers, subpoenas, civil complaints, restraining orders, and all other court-ordered service of process. For specialized eviction services, visit our <Link href='/eviction-notice-service' className='text-blue-600 hover:text-blue-800 underline'>eviction notice process server page</Link>."
   },
   {
     question: "Do you provide skip tracing services in Broken Arrow?",
@@ -385,7 +385,7 @@ export default function BrokenArrowProcessServer() {
                   <Building2 className="w-12 h-12 text-blue-600 mx-auto mb-4" />
                   <h3 className="text-lg font-semibold mb-2">Eviction Services</h3>
                   <p className="text-gray-600 mb-4">Specialized eviction notice service for Broken Arrow landlords and property managers.</p>
-                  <Link href="/seo/eviction-notice-process-server" className="text-blue-600 hover:text-blue-800 underline">
+                  <Link href="/eviction-notice-service" className="text-blue-600 hover:text-blue-800 underline">
                     Learn About Eviction Services →
                   </Link>
                 </div>

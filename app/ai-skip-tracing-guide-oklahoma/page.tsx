@@ -214,7 +214,8 @@ export default function AISkipTracingGuideOklahoma() {
             <li><strong>Permissible Purpose:</strong> Every search must be backed by a documented permissible purpose under FCRA Section 604, such as litigation support or judgment collection.</li>
             <li><strong>Automated Monitoring:</strong> AI systems must have real-time compliance monitoring, flagging searches that may violate guidelines and maintaining detailed audit trails.</li>
             <li><strong>Data Retention & Disposal:</strong> Systems must implement automated data lifecycle management, including secure deletion protocols meeting federal standards.</li>
-          </ul>
+          <li><strong>Beyond FCRA:</strong> professional platforms also automate Gramm-Leach-Bliley, Driver's Privacy Protection Act, and TCPA compliance, and keep database access inside Oklahoma&apos;s unlawful computer access statute (21 O.S. § 1953).</li>
+</ul>
           <h3 className="text-2xl font-semibold mb-3">🔒 Privacy Protection and Data Security</h3>
           <p className="mb-4">Modern platforms must implement comprehensive security frameworks following NIST guidelines, including military-grade encryption and privacy-by-design principles.</p>
           <ul className="list-disc ml-6 space-y-2 mb-4">
@@ -267,11 +268,11 @@ export default function AISkipTracingGuideOklahoma() {
             </ul>
             <h3 className="text-2xl font-semibold mb-3">📈 Return on Investment & Productivity</h3>
             <p className="mb-4">AI implementation fundamentally transforms operational efficiency. The break-even point is typically achieved within 8-12 months.</p>
+            <p className="mb-4">Compared side by side, AI platforms run $0.02 to $0.25 per record with 85 to 97% accuracy, while manual skip tracing runs $50 to $500 per record at 70 to 80%.</p>
             <div className="overflow-x-auto shadow-md rounded-lg">
                 <table className="min-w-full bg-white">
                     <thead className="bg-gray-800 text-white">
                         <tr>
-                    _id: 665796262425026e649842c6
                           <th className="text-left py-3 px-4 uppercase font-semibold text-sm">Metric</th>
                             <th className="text-left py-3 px-4 uppercase font-semibold text-sm">Traditional</th>
                             <th className="text-left py-3 px-4 uppercase font-semibold text-sm">AI-Enhanced</th>
@@ -286,6 +287,7 @@ export default function AISkipTracingGuideOklahoma() {
                     </tbody>
                 </table>
             </div>
+            <p className="mb-4">For Oklahoma cases the bigger payoff is time. Under 12 O.S. § 2004(I) you have 180 days from filing to complete service, and service by publication under 12 O.S. § 2004(C)(3) costs $200 to $600 in newspaper fees plus a four week wait. Results that arrive in seconds or hours instead of days buy back that clock, and the automated audit trail doubles as documented due diligence supporting a publication request if the trace comes up empty.</p>
         </section>
 
         <section id="future-trends" className="mb-8">

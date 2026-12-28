@@ -257,7 +257,7 @@ export default function BlogPost() {
           <h2 className="text-2xl font-semibold mb-4">Related Articles</h2>
           <ul className="list-disc pl-6 space-y-2 text-gray-700">
             <li><Link href="/blog/small-claims-tulsa-county-filing-guide" className="text-blue-600 hover:underline">Small Claims Tulsa County Filing Guide</Link></li>
-            <li><Link href="/blog/divorce-papers-served-oklahoma-tulsa" className="text-blue-600 hover:underline">Divorce Papers Served in Oklahoma (Tulsa)</Link></li>
+            <li><Link href="/blog/how-to-serve-divorce-papers-oklahoma" className="text-blue-600 hover:underline">Divorce Papers Served in Oklahoma (Tulsa)</Link></li>
             <li><Link href="/blog/process-serving-all-77-oklahoma-counties" className="text-blue-600 hover:underline">Process Serving All 77 Oklahoma Counties</Link></li>
             <li><Link href="/blog/oklahoma-court-filing-services" className="text-blue-600 hover:underline">Oklahoma Court Filing Services</Link></li>
           </ul>

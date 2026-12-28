@@ -304,6 +304,18 @@ export default function BlogPost() {
             Tulsa, Oklahoma City, and rural counties to ensure eviction papers
             are served quickly and correctly, keeping your case on track.
           </p>
+          <p className="text-gray-700 leading-relaxed mb-6">
+            Oklahoma eviction paperwork comes in a few standard forms: five-day
+            notices for nonpayment of rent, ten-day notices for lease
+            violations, and thirty-day notices to end a month-to-month
+            tenancy. When personal service is not possible, the tape-and-mail
+            method applies: the notice is posted on the premises and mailed to
+            the tenant. Beyond the document types above, we also serve adoption
+            notices, termination of parental rights papers, and paternity
+            establishment documents, plus service on government entities, which
+            usually means delivering to the specific office or officer the law
+            designates.
+          </p>
 
           <h3 className="text-xl font-bold text-[#4A3C7D] mt-8 mb-3">
             5. Small Claims Court Documents

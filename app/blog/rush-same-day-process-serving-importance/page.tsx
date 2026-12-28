@@ -144,6 +144,22 @@ export default function BlogPost() {
         </section>
 
         <section className="bg-white rounded-lg shadow-sm p-6 mb-8">
+          <h2 className="text-2xl font-semibold mb-4">Matching Speed to Your Case</h2>
+          <p className="mb-4">
+            Not sure which tier fits? Work backward from your deadline. Oklahoma&apos;s 180-day service window (12 O.S. § 2004(I)) starts at filing, so the days you have left matter as much as the court date. Rough guide:
+          </p>
+          <ul className="list-disc pl-6 space-y-2 text-gray-700 mb-4">
+            <li>Filed less than 90 days ago with no hearing on the calendar? Standard service is the economical choice.</li>
+            <li>Hearing 3 to 7 days out, or your case is past day 120? Rush service buys a safe margin.</li>
+            <li>Hearing within 48 hours, a protective order that does nothing until served, or day 160 and counting? Go same-day.</li>
+            <li>Defendant dodging service? Triple-attempt rush packs three attempts into 72 hours to build the diligence record.</li>
+          </ul>
+          <p className="mb-4">
+            Two practical notes. Oklahoma allows service any day or hour, so weekends and holidays are fair game, though filing the return affidavit may wait until the courthouse opens. And you can upgrade to a faster tier mid-assignment by calling our office.
+          </p>
+        </section>
+
+        <section className="bg-white rounded-lg shadow-sm p-6 mb-8">
           <h2 className="text-2xl font-semibold mb-4">How Just Legal Solutions Handles Same-Day Requests</h2>
           <p className="mb-4">
             When you submit a same-day process serving request to Just Legal Solutions, our team springs into action immediately. Your documents are reviewed for completeness and compliance requirements, then assigned to a dedicated server in the service area. We prioritize same-day requests above all standard and even some rush assignments to ensure the fastest possible execution.
@@ -186,9 +202,8 @@ export default function BlogPost() {
         <section className="bg-white rounded-lg shadow-sm p-6 mb-8">
           <h2 className="text-2xl font-semibold mb-4">Related Articles</h2>
           <ul className="list-disc pl-6 space-y-2 text-gray-700">
-            <li><Link href="/blog/standard-vs-rush-vs-same-day-process-serving" className="text-blue-600 hover:underline">Standard vs. Rush vs. Same-Day Process Serving: What&apos;s the Difference?</Link></li>
             <li><Link href="/blog/oklahoma-180-day-rule-service-process" className="text-blue-600 hover:underline">Understanding Oklahoma&apos;s 180-Day Rule for Service of Process</Link></li>
-            <li><Link href="/blog/process-server-vs-sheriff-oklahoma" className="text-blue-600 hover:underline">Process Server vs. Sheriff: Which Is Better in Oklahoma?</Link></li>
+            <li><Link href="/blog/sheriff-vs-private-process-server-oklahoma" className="text-blue-600 hover:underline">Process Server vs. Sheriff: Which Is Better in Oklahoma?</Link></li>
             <li><Link href="/blog/process-serving-demand-growing-oklahoma" className="text-blue-600 hover:underline">Why Process Serving Demand Is Growing in Oklahoma</Link></li>
           </ul>
         </section>
@@ -199,7 +214,7 @@ export default function BlogPost() {
           <ul className="list-disc pl-6 space-y-2 text-gray-700">
             <li><Link href="/blog/how-to-serve-a-subpoena-oklahoma" className="text-blue-600 hover:underline">How to Serve a Subpoena in Oklahoma</Link></li>
             <li><Link href="/blog/serve-out-of-state-defendant-oklahoma" className="text-blue-600 hover:underline">Serving Out-of-State Defendants in Oklahoma Cases</Link></li>
-            <li><Link href="/blog/certified-mail-vs-personal-service-oklahoma" className="text-blue-600 hover:underline">Certified Mail vs Personal Service in Oklahoma</Link></li>
+            <li><Link href="/blog/process-server-vs-certified-mail-oklahoma" className="text-blue-600 hover:underline">Certified Mail vs Personal Service in Oklahoma</Link></li>
           </ul>
         </section>
 

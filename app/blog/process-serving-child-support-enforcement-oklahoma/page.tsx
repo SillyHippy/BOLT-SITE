@@ -260,7 +260,7 @@ export default function BlogPost() {
           </p>
 
           <p>
-            This is where skip-tracing capabilities become invaluable. A process server who can locate an evasive obligor and serve them in the same engagement saves weeks of delay. At Just Legal Solutions, we integrate <Link href="/blog/ai-skip-tracing-finding-evasive-defendants-oklahoma">skip-tracing for evasive defendants</Link> directly into our service workflow, so location and service happen as a single coordinated effort rather than sequential steps with gaps in between. For attorneys managing multiple contempt cases, that efficiency compounds quickly.
+            This is where skip-tracing capabilities become invaluable. A process server who can locate an evasive obligor and serve them in the same engagement saves weeks of delay. At Just Legal Solutions, we integrate <Link href="/ai-skip-tracing-guide-oklahoma">skip-tracing for evasive defendants</Link> directly into our service workflow, so location and service happen as a single coordinated effort rather than sequential steps with gaps in between. For attorneys managing multiple contempt cases, that efficiency compounds quickly.
           </p>
 
           <h3>Bench Warrants: The Last Resort When Service Succeeds but the Obligor Doesn\u2019t Appear</h3>

@@ -1208,7 +1208,7 @@ export default function UltimateGuidePage() {
               <ul className="list-disc pl-5 my-4">
                   <li><strong>Summons and Complaints</strong></li>
                   <li><strong>Subpoenas</strong></li>
-                  <li><strong><Link href="/seo/eviction-notice-process-server">Eviction Notices</Link></strong></li>
+                  <li><strong><Link href="/eviction-notice-service">Eviction Notices</Link></strong></li>
                   <li><strong>Court Filings</strong></li>
               </ul>
               <p className="text-sm text-gray-700">We also offer <Link href="/courier-services-tulsa" className="text-blue-600 hover:underline font-semibold">secure legal courier services in Tulsa</Link> for time-sensitive document deliveries between law offices, courts, and opposing counsel.</p>

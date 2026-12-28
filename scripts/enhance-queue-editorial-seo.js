@@ -18,7 +18,7 @@ const PROCESS_LINKS = [
   { href: '/blog/how-to-hire-a-process-server-oklahoma', label: 'How to Hire a Process Server in Oklahoma' },
   { href: '/blog/how-to-serve-a-subpoena-oklahoma', label: 'How to Serve a Subpoena in Oklahoma' },
   { href: '/blog/serve-out-of-state-defendant-oklahoma', label: 'Serving Out-of-State Defendants in Oklahoma Cases' },
-  { href: '/blog/certified-mail-vs-personal-service-oklahoma', label: 'Certified Mail vs Personal Service in Oklahoma' },
+  { href: '/blog/process-server-vs-certified-mail-oklahoma', label: 'Certified Mail vs Personal Service in Oklahoma' },
 ];
 
 const NOTARY_LINKS = [

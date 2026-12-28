@@ -195,6 +195,11 @@ export default function BlogPost() {
             A mobile notary is the practical answer here because Form 718 closings happen wherever the sale happens — a driveway in Broken Arrow, a parking lot in Norman, a farm gate in Woodward. The notary brings the journal, witnesses the oath, and both parties walk away with a complete, notarized package instead of a maybe-valid title.
           </p>
 
+          <h2>Who Must Sign, and What Can Void a Title</h2>
+          <p>
+            Two rules catch sellers off guard. First, only the seller's signature gets notarized; the buyer does not need to appear before the notary. If the title lists two owners joined by "OR," either one can sign alone, while "AND," "AND/OR," or no conjunction means every owner must sign and be sworn in. Names must match the front of the title exactly; if a name changed since issuance, sign as printed on the title. Second, a title showing white-out, erasure, or correction fluid is void under Okla. Admin. Code § 670:20-37-8, so fix mistakes with a duplicate title, not correction tape. The buyer's 30-day window runs from the notary date, not the sale date, and certain vehicle types with notary dates after November 1, 2023 get two months. Out-of-state sellers can use remote online notarization under 49 O.S. §§ 201-214 instead of flying back.
+          </p>
+
           <h2>The Bill of Sale: When It's Needed and When It's Optional</h2>
           <p>
             There's a lot of confusion about the humble bill of sale, so let's separate what's required from what's smart.
@@ -269,7 +274,7 @@ export default function BlogPost() {
               Related Legal Guides
             </h2>
             <div className="grid sm:grid-cols-2 gap-6">
-              <Link href="/blog/vehicle-title-transfer-notarization-oklahoma" className="group block bg-white p-6 rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-all hover:border-blue-300">
+              <Link href="/blog/vehicle-title-bill-sale-notary-oklahoma" className="group block bg-white p-6 rounded-xl border border-gray-200 shadow-sm hover:shadow-md transition-all hover:border-blue-300">
                 <span className="text-xs font-semibold tracking-wider text-blue-600 uppercase mb-2 block">Title Transfers</span>
                 <h3 className="text-lg font-bold text-gray-900 group-hover:text-blue-700 transition-colors mb-2">Oklahoma Vehicle Title Notarization: What Sellers Must Know</h3>
                 <p className="text-sm text-gray-600">Seller signature rules, electronic titles, and common title mistakes.</p>

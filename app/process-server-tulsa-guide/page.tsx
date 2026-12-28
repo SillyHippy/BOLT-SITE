@@ -254,7 +254,7 @@ export default function ProcessServerTulsaGuide() {
               <p className="text-blue-700 mb-3">For reliable, licensed process serving throughout Tulsa County, consider these specialized services:</p>
               <ul className="list-disc ml-6 text-blue-700 space-y-1">
                 <li><Link href="/tulsa-process-server" className="underline hover:text-blue-900">Comprehensive Tulsa Process Server Services</Link> - Complete legal document delivery</li>
-                <li><Link href="/seo/eviction-notice-process-server" className="underline hover:text-blue-900">Eviction Notice Process Server</Link> - Specialized landlord-tenant document delivery</li>
+                <li><Link href="/eviction-notice-service" className="underline hover:text-blue-900">Eviction Notice Process Server</Link> - Specialized landlord-tenant document delivery</li>
                 <li><Link href="/family-law-service-guide-tulsa" className="underline hover:text-blue-900">Family Law Document Service</Link> - Divorce papers and child custody orders</li>
                 <li><Link href="/resources" className="underline hover:text-blue-900">Legal Resources & Guides</Link> - Educational materials and FAQs</li>
               </ul>

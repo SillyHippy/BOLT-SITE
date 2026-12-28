@@ -195,7 +195,7 @@ export default function EvictionNoticeGuide() {
                 <Link href="/eviction-notice-service" className="rounded-lg border border-slate-300 bg-white px-3 py-2 font-semibold text-slate-800 hover:bg-slate-100 transition">
                   Book Eviction Notice Service
                 </Link>
-                <Link href="/seo/eviction-notice-process-server" className="rounded-lg border border-slate-300 bg-white px-3 py-2 font-semibold text-slate-800 hover:bg-slate-100 transition">
+                <Link href="/eviction-notice-service" className="rounded-lg border border-slate-300 bg-white px-3 py-2 font-semibold text-slate-800 hover:bg-slate-100 transition">
                   Tulsa Same-Day Eviction Service
                 </Link>
                 <Link href="/blog/oklahoma-landlord-tenant-eviction-timelines" className="rounded-lg border border-slate-300 bg-white px-3 py-2 font-semibold text-slate-800 hover:bg-slate-100 transition">

@@ -422,7 +422,7 @@ export default function BlogPost() {
           <ul className="list-disc pl-6 space-y-2 text-gray-700">
             <li>
               <Link
-                href="/blog/become-licensed-process-server-oklahoma"
+                href="/blog/become-process-server-oklahoma"
                 className="text-blue-600 hover:underline"
               >
                 How to Become a Licensed Process Server in Oklahoma

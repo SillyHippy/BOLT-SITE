@@ -386,7 +386,7 @@ export default function TulsaProcessServerPage() {
             <Card className="border-l-4 border-l-red-500">
               <CardContent className="p-6">
                 <h3 className="font-bold text-lg mb-3 text-red-800">Eviction & Forcible Detainer</h3>
-                <p className="text-gray-700">Serving notices to tenants in strict accordance with Oklahoma&apos;s landlord-tenant laws. For comprehensive eviction guidance, visit our <Link href="/seo/eviction-notice-process-server" className="text-red-600 hover:text-red-800 underline">specialized eviction notice process server page</Link>.</p>
+                <p className="text-gray-700">Serving notices to tenants in strict accordance with Oklahoma&apos;s landlord-tenant laws. For comprehensive eviction guidance, visit our <Link href="/eviction-notice-service" className="text-red-600 hover:text-red-800 underline">specialized eviction notice process server page</Link>.</p>
               </CardContent>
             </Card>
             <Card className="border-l-4 border-l-yellow-500">
@@ -757,7 +757,7 @@ export default function TulsaProcessServerPage() {
                   </div>
                   <div className="flex-1">
                     <h3 className="text-lg font-bold text-gray-900 mb-3">What legal documents can you serve?</h3>
-                    <p className="text-gray-700 leading-relaxed">We serve all types of legal documents including summons, complaints, subpoenas, <Link href="/seo/eviction-notice-process-server" className="text-red-600 hover:text-red-800 underline font-medium">eviction notices</Link>, and <Link href="/family-law-service-guide-tulsa" className="text-purple-600 hover:text-purple-800 underline font-medium">family law documents</Link> like divorce papers and child support petitions. We also provide <Link href="/courier-services-tulsa" className="text-blue-600 hover:text-blue-800 underline font-medium">legal courier services</Link> throughout Tulsa County.</p>
+                    <p className="text-gray-700 leading-relaxed">We serve all types of legal documents including summons, complaints, subpoenas, <Link href="/eviction-notice-service" className="text-red-600 hover:text-red-800 underline font-medium">eviction notices</Link>, and <Link href="/family-law-service-guide-tulsa" className="text-purple-600 hover:text-purple-800 underline font-medium">family law documents</Link> like divorce papers and child support petitions. We also provide <Link href="/courier-services-tulsa" className="text-blue-600 hover:text-blue-800 underline font-medium">legal courier services</Link> throughout Tulsa County.</p>
                   </div>
                 </div>
               </div>

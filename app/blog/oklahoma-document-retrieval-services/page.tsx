@@ -209,7 +209,7 @@ export default function BlogPost() {
           <h2 className="text-2xl font-semibold mb-4">Related Oklahoma Resources</h2>
           <ul className="list-disc pl-6 space-y-2 text-gray-700">
             <li><Link href="/blog/serve-out-of-state-defendant-oklahoma" className="text-blue-600 hover:underline">Serving Out-of-State Defendants in Oklahoma Cases</Link></li>
-            <li><Link href="/blog/certified-mail-vs-personal-service-oklahoma" className="text-blue-600 hover:underline">Certified Mail vs Personal Service in Oklahoma</Link></li>
+            <li><Link href="/blog/process-server-vs-certified-mail-oklahoma" className="text-blue-600 hover:underline">Certified Mail vs Personal Service in Oklahoma</Link></li>
             <li><Link href="/blog/how-to-hire-a-process-server-oklahoma" className="text-blue-600 hover:underline">How to Hire a Process Server in Oklahoma</Link></li>
           </ul>
         </section>

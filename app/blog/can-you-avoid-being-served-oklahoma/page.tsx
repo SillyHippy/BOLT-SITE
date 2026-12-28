@@ -278,6 +278,10 @@ export default function CanYouAvoidBeingServedOklahoma() {
             </ul>
             <p>What started as a simple lawsuit can become significantly more expensive simply because you tried to avoid service.</p>
 
+            <h2>Trying to Serve Someone Who Is Dodging You?</h2>
+            <p>If you are the one holding the summons, an evasive defendant is a puzzle, not a dead end. Skip tracing usually turns up the real pattern: someone who has abandoned their official address still keeps a predictable life, often at a girlfriend or boyfriend&apos;s apartment, a gym, a favorite bar, or a relative&apos;s house. Our servers plan attempts around where the person actually is, and Oklahoma courts have even approved service by email, text message, or social media messaging when personal service keeps failing and the method is reasonably likely to reach the defendant.</p>
+            <p>One more thing to keep in mind: a defendant who deliberately obstructs service can face court sanctions, and the costs of extra attempts and skip tracing often end up charged against them.</p>
+
             <h2>Real Consequences of Avoiding Service</h2>
             <p>Let&apos;s talk about what actually happens when you successfully avoid personal service. The consequences are rarely what defendants expect.</p>
 

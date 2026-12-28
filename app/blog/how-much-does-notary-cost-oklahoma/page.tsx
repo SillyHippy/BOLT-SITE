@@ -95,7 +95,10 @@ export default function BlogPost() {
             Oklahoma notary fees are governed by the <strong>Oklahoma Notary Public Act</strong>, codified in <strong>Title 49 of the Oklahoma Statutes, Section 1-101 et seq.</strong>. State law sets the maximum fees that a notary public may charge for specific notarial acts. These caps exist to protect consumers from price gouging while ensuring notaries are fairly compensated for their services.
           </p>
           <p className="mb-4">
-            Under Oklahoma law, the maximum fee for an <strong>acknowledgment</strong> or <strong>jurat</strong> is <strong>$5 per signature</strong>. This is the baseline fee for the most common notarial acts. An acknowledgment is a declaration by the signer that they voluntarily signed the document, while a jurat is an oath or affirmation that the contents of the document are true. Both require the signer to appear in person before the notary, provide satisfactory identification, and sign the document (or acknowledge their signature) in the notary&apos;s presence.
+            Under <strong>49 O.S. § 5</strong>, the maximum fee for an <strong>acknowledgment</strong> or <strong>jurat</strong> is <strong>$5 per notarial act</strong>. This is the baseline fee for the most common notarial acts. An acknowledgment is a declaration by the signer that they voluntarily signed the document, while a jurat is an oath or affirmation that the contents of the document are true. Both require the signer to appear in person before the notary, provide satisfactory identification, and sign the document (or acknowledge their signature) in the notary&apos;s presence.
+          </p>
+          <p className="mb-4">
+            The cap counts acts, not documents: two signatures that each need an acknowledgment are two separate acts, up to $10 in statutory fees even on one page.
           </p>
           <p className="mb-4">
             Additional notarial acts, such as administering an oath or affirmation without a document, certifying a copy of a document, or noting a protest of a negotiable instrument, may also have set fee limits. However, acknowledgments and jurats represent the vast majority of notarizations performed in Oklahoma.
@@ -134,7 +137,7 @@ export default function BlogPost() {
 
           <h3 className="text-xl font-semibold mt-6 mb-3">After-Hours and Weekend Premiums</h3>
           <p className="mb-4">
-            Mobile notaries who offer evening, weekend, or holiday appointments typically charge a premium for these non-standard hours. After-hours fees can range from $15 to $50, and weekend appointments may carry a similar surcharge. If you need a notary at 8 PM on a Saturday or on a holiday, expect to pay more than you would for a Tuesday afternoon appointment.
+            Mobile notaries who offer evening, weekend, or holiday appointments typically charge a premium for these non-standard hours. After-hours fees can range from $15 to $50, and weekend appointments may carry a similar surcharge. Holidays and same-hour emergency calls can run higher, often $50 to $130. If you need a notary at 8 PM on a Saturday or on a holiday, expect to pay more than you would for a Tuesday afternoon appointment.
           </p>
           <p className="mb-4">
             At Just Legal Solutions, we offer flexible scheduling including evenings and weekends. We clearly communicate any premiums when you book, so there are no surprises.
@@ -200,7 +203,7 @@ export default function BlogPost() {
             Oklahoma authorized online remote notarization (RON) through legislative updates in recent years, allowing notaries to notarize documents via secure audio-video technology. RON offers convenience for signers who cannot meet a notary in person, but it comes with its own pricing structure.
           </p>
           <p className="mb-4">
-            Remote online notarization typically costs between <strong>$25 and $50</strong> per notarial act, plus any platform fees. RON platforms charge notaries a subscription or per-transaction fee, which is typically passed on to the client. While RON can be convenient, it is not suitable for all documents, and some institutions, particularly those handling real estate transactions, still require traditional in-person notarization.
+            Remote online notarization typically costs up to <strong>$25 per notarial act</strong>, the statutory cap under 49 O.S. § 209, plus any platform fees. RON platforms charge notaries a subscription or per-transaction fee, which is typically passed on to the client. While RON can be convenient, it is not suitable for all documents, and some institutions, particularly those handling real estate transactions, still require traditional in-person notarization.
           </p>
           <p className="mb-4">
             It is also important to note that not all Oklahoma notaries offer RON services. Notaries must register specifically for remote notarization, use an approved technology platform, and comply with additional state requirements. If you believe RON might work for your situation, ask your notary service whether they offer it and whether the receiving party will accept a remotely notarized document.
@@ -231,6 +234,13 @@ export default function BlogPost() {
           <h3 className="text-xl font-semibold mt-6 mb-3">Mobile Notary Services</h3>
           <p className="mb-4">
             Mobile notary services, like those offered by Just Legal Solutions, provide the highest level of convenience and flexibility. You choose the time and location, and the notary comes to you. While mobile notary fees are higher than walk-in options, the convenience, flexibility, and personalized service make them the preferred choice for many individuals and businesses across Oklahoma.
+          </p>
+        </section>
+
+        <section className="bg-white rounded-lg shadow-sm p-6 mb-8">
+          <h2 className="text-2xl font-semibold mb-4">Charges Oklahoma Notaries Cannot Collect</h2>
+          <p className="mb-4">
+            Notarizing an absentee ballot affidavit must be free; a notary cannot collect even the standard $5 fee for it. A notary also cannot bill you for legal advice or for deciding which documents you need, and an inflated administrative fee that hides more than $5 per act is a red flag. Suspected overcharges can be reported to the Oklahoma Secretary of State, which commissions and disciplines notaries.
           </p>
         </section>
 

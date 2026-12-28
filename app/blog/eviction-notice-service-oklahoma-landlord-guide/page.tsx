@@ -141,7 +141,7 @@ export default function BlogPost() {
         <section className="bg-white rounded-lg shadow-sm p-6 mb-8">
           <h2 className="text-2xl font-semibold mb-4">Related Articles</h2>
           <ul className="list-disc pl-6 space-y-2 text-gray-700">
-            <li><Link href="/blog/types-legal-documents-process-server-deliver" className="text-blue-600 hover:underline">What Legal Documents Can a Process Server Deliver? Complete List</Link></li>
+            <li><Link href="/blog/what-documents-can-process-server-deliver-oklahoma" className="text-blue-600 hover:underline">What Legal Documents Can a Process Server Deliver? Complete List</Link></li>
             <li><Link href="/blog/how-to-serve-business-llc-oklahoma" className="text-blue-600 hover:underline">How to Serve a Business or LLC in Oklahoma</Link></li>
             <li><Link href="/blog/oklahoma-180-day-rule-service-process" className="text-blue-600 hover:underline">Oklahoma's 180-Day Rule for Service of Process</Link></li>
             <li><Link href="/blog/understanding-proof-of-service-oklahoma" className="text-blue-600 hover:underline">Understanding Proof of Service in Oklahoma</Link></li>

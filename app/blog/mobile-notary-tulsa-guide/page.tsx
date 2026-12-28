@@ -216,7 +216,7 @@ export default function MobileNotaryTulsaGuide() {
               </table>
             </div>
 
-            <p>For the full Oklahoma notary fee structure, see our <Link href="/blog/oklahoma-notary-fees-guide">Oklahoma notary fees guide</Link>.</p>
+            <p>For the full Oklahoma notary fee structure, see our <Link href="/blog/how-much-does-notary-cost-oklahoma">Oklahoma notary fees guide</Link>.</p>
 
             <h2>RON — When Remote Beats Mobile</h2>
             <p>Oklahoma authorized <strong>Remote Online Notarization under 49 O.S. § 209</strong> with a $25 cap. RON happens by secure video conference: the signer joins from a webcam, ID is verified electronically, and the notary signs and seals digitally. RON is a great fit when:</p>
@@ -292,7 +292,7 @@ export default function MobileNotaryTulsaGuide() {
                 <h3 className="font-bold text-gray-900 group-hover:text-blue-600 transition-colors">Notary Services</h3>
                 <p className="text-gray-600 text-sm mt-2">Mobile, in-office, RON, hospital and after-hours visits.</p>
               </Link>
-              <Link href="/blog/oklahoma-notary-fees-guide" className="bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:border-blue-200 hover:shadow-md transition-all group">
+              <Link href="/blog/how-much-does-notary-cost-oklahoma" className="bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:border-blue-200 hover:shadow-md transition-all group">
                 <h3 className="font-bold text-gray-900 group-hover:text-blue-600 transition-colors">Oklahoma Notary Fees Guide</h3>
                 <p className="text-gray-600 text-sm mt-2">$5 cap, RON max, travel and surcharge breakdown.</p>
               </Link>

@@ -265,6 +265,10 @@ export default function ProcessServingHOABlog() {
             Management companies often have specific procedures for accepting service on behalf of their client associations. Professional process servers experienced with HOA matters understand these procedures and can efficiently complete service while ensuring proper documentation for court proceedings.
           </p>
 
+          <p>
+            A few facts round out the picture. Oklahoma counts roughly 1,000 to 2,000 community associations with about 100,000 residents living under community governance. HOA litigation is dual-sided: associations pursue delinquent owners, but homeowners and contractors also sue associations, and the incorporated HOA gets served through its registered agent under 18 O.S. §2010, verified through the Oklahoma Secretary of State database; if no agent can be found after diligent effort, service may proceed through the Secretary of State under Title 12 procedures. Individual board members named personally are served as individuals, like any other defendant. Timing matters too: 12 O.S. §2004(I) requires the summons and petition to be served within 180 days of filing or the court may dismiss the action, unless good cause is shown. And sheriff's deputies typically take two to six weeks for service compared to five to ten days for a private server.
+          </p>
+
           <h2>Gated Community Access Challenges for Process Servers</h2>
 
           <p>

@@ -885,7 +885,7 @@ export const shorts: Video[] = [
     description: 'Quick overview of common Oklahoma notary fee limits and service costs.',
     datePublished: '2026-04-26',
     duration: 'PT60S',
-    relatedPage: '/blog/oklahoma-notary-fees-guide',
+    relatedPage: '/blog/how-much-does-notary-cost-oklahoma',
     category: 'Notary',
     isShort: true,
   },

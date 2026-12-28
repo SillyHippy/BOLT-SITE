@@ -159,7 +159,7 @@ export default function BlogPost() {
             <li><Link href="/blog/how-to-serve-legal-papers-oklahoma-step-by-step" className="text-blue-600 hover:underline">How to Serve Legal Papers: A Step-by-Step Guide for Oklahoma</Link></li>
             <li><Link href="/process-serving-mistakes-guide" className="text-blue-600 hover:underline">Common Process Serving Mistakes in Oklahoma and How to Avoid Them</Link></li>
             <li><Link href="/blog/oklahoma-180-day-rule-service-process" className="text-blue-600 hover:underline">Understanding Oklahoma&apos;s 180-Day Rule for Service of Process</Link></li>
-            <li><Link href="/blog/process-server-vs-sheriff-oklahoma" className="text-blue-600 hover:underline">Process Server vs. Sheriff: Which Is Better in Oklahoma?</Link></li>
+            <li><Link href="/blog/sheriff-vs-private-process-server-oklahoma" className="text-blue-600 hover:underline">Process Server vs. Sheriff: Which Is Better in Oklahoma?</Link></li>
           </ul>
         </section>
 
@@ -169,7 +169,7 @@ export default function BlogPost() {
           <ul className="list-disc pl-6 space-y-2 text-gray-700">
             <li><Link href="/blog/how-to-serve-a-subpoena-oklahoma" className="text-blue-600 hover:underline">How to Serve a Subpoena in Oklahoma</Link></li>
             <li><Link href="/blog/serve-out-of-state-defendant-oklahoma" className="text-blue-600 hover:underline">Serving Out-of-State Defendants in Oklahoma Cases</Link></li>
-            <li><Link href="/blog/certified-mail-vs-personal-service-oklahoma" className="text-blue-600 hover:underline">Certified Mail vs Personal Service in Oklahoma</Link></li>
+            <li><Link href="/blog/process-server-vs-certified-mail-oklahoma" className="text-blue-600 hover:underline">Certified Mail vs Personal Service in Oklahoma</Link></li>
           </ul>
         </section>
 

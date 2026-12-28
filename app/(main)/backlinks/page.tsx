@@ -51,7 +51,7 @@ const internalUrls = [
   '/security-policy',
   '/service-areas/bixby',
   '/service-areas/broken-arrow',
-  '/seo/eviction-notice-process-server',
+  '/eviction-notice-service',
   '/service-areas/glenpool',
   '/service-areas/jenks',
   '/seo/legal-posting-process-server',

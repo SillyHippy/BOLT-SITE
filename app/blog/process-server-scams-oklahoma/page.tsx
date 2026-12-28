@@ -159,7 +159,7 @@ export default function ProcessServerScamsOklahomaPage() {
             <h2>Related Guides</h2>
             <ul>
               <li>
-                <Link href="/blog/do-process-servers-call-ahead">
+                <Link href="/blog/do-process-servers-call-before-serving">
                   Do Process Servers Call Ahead? Oklahoma Guide
                 </Link>
               </li>

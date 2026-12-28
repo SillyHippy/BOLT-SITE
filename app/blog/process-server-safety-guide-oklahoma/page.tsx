@@ -458,6 +458,20 @@ export default function BlogPost() {
             attempt service from a public area or schedule a different
             approach.
           </p>
+          <p className="mb-4">
+            Oklahoma also has protections written specifically for servers. HB
+            1162, the 2021 Process Server Safety Act, permanently bars anyone
+            convicted of a violent felony or a registrable sex offense from
+            getting a process server license, adds stronger CLEET background
+            checks, and raises the penalty for assaulting a server: under 21
+            O.S. § 650.6 it is a felony carrying up to five years in prison
+            and a $5,000 fine. The law followed the 2019 shooting of a Tulsa
+            process server serving eviction papers. Before a risky serve, check
+            Erin's List, a national database of past assaults and threats at
+            specific addresses, and remember that Stand Your Ground (21 O.S. §
+            1289.25) only protects you when you are lawfully present and did
+            not provoke the encounter.
+          </p>
         </section>
 
         <section className="bg-white rounded-lg shadow-sm p-6 mb-8">
@@ -524,7 +538,7 @@ export default function BlogPost() {
             </li>
             <li>
               <Link
-                href="/blog/process-server-vs-sheriff-oklahoma"
+                href="/blog/sheriff-vs-private-process-server-oklahoma"
                 className="text-blue-600 hover:underline"
               >
                 Process Server vs. Sheriff: Which Is Better in Oklahoma?

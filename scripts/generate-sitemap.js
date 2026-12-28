@@ -393,7 +393,7 @@ function generateSitemap() {
     ...discoverBlogCategoryUrls(),
 
     // SEO Landing Pages
-    '/seo/eviction-notice-process-server',
+    '/eviction-notice-service',
     '/seo/legal-posting-process-server',
     '/seo/what-is-a-process-server',
 

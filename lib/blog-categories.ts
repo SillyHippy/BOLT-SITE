@@ -93,7 +93,7 @@ export const BLOG_CATEGORIES: readonly BlogCategory[] = [
     posts: [
       { slug: 'mobile-notary-tulsa-guide', title: 'Mobile Notary in Tulsa \u2014 When, Why, and How Much', description: 'When mobile notary makes sense (hospital, jail, business, after-hours), Tulsa metro coverage, and pricing starting at $25 per act plus travel.', date: '2026-04-19' },
       { slug: 'loan-signing-agent-oklahoma', title: 'Loan Signing Agents in Oklahoma \u2014 What You Need to Know', description: 'NNA certification, mortgage closing process, common LSA documents, package pricing, and how it differs from a regular notary.', date: '2026-04-19' },
-      { slug: 'oklahoma-notary-fees-guide', title: 'Oklahoma Notary Fees & Rules 2026 \u2014 Complete Guide', description: 'The $5 maximum per act under 49 O.S. \u00A7 5, RON pricing, mobile travel fees, after-hours surcharges, and how total cost is calculated.', date: '2026-04-07' },
+      { slug: 'how-much-does-notary-cost-oklahoma', title: 'Oklahoma Notary Fees & Rules 2026 \u2014 Complete Guide', description: 'The $5 maximum per act under 49 O.S. \u00A7 5, RON pricing, mobile travel fees, after-hours surcharges, and how total cost is calculated.', date: '2026-04-07' },
       { slug: 'ron-vs-mobile-notary-oklahoma', title: 'RON vs. Mobile Notary in Oklahoma', description: 'Remote Online Notarization vs. mobile notary \u2014 when to use each, identity verification, recording requirements, and pricing.', date: '2026-04-08' },
       { slug: 'estate-planning-notarization-oklahoma', title: 'Estate Planning Notarization in Oklahoma', description: 'Wills, trusts, healthcare directives, and powers of attorney \u2014 what needs notarization and witnessing requirements.', date: '2026-04-08' },
       { slug: 'power-of-attorney-guide-oklahoma', title: 'Oklahoma Power of Attorney Guide', description: 'Durable, medical, financial POAs in Oklahoma, statutory forms, witness/notary requirements, and revocation procedures.', date: '2026-04-08' },
@@ -131,7 +131,7 @@ export const BLOG_CATEGORIES: readonly BlogCategory[] = [
     posts: [
       { slug: 'sheriff-vs-private-process-server-oklahoma', title: 'Sheriff vs. Private Process Server in Oklahoma', description: 'Cost comparison, speed, success rates, flexibility, and which counties have backed-up sheriff departments.', date: '2026-04-08' },
       { slug: 'diy-vs-professional-service-oklahoma', title: 'DIY vs. Professional Service of Process', description: 'When you can serve papers yourself (rarely), who qualifies, risks of improper service, and cost of doing it wrong.', date: '2026-04-08' },
-      { slug: 'certified-mail-vs-personal-service-oklahoma', title: 'Certified Mail vs. Personal Service in Oklahoma', description: 'Which case types allow certified mail, when personal service is required, and strategic considerations.', date: '2026-04-08' },
+      { slug: 'process-server-vs-certified-mail-oklahoma', title: 'Certified Mail vs. Personal Service in Oklahoma', description: 'Which case types allow certified mail, when personal service is required, and strategic considerations.', date: '2026-04-08' },
     ],
   },
   {

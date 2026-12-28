@@ -262,6 +262,10 @@ export default function ServeOutOfStateDefendantOklahoma() {
             </div>
             <p>Before attempting service in another state, research that state&apos;s specific requirements or engage a local professional who understands the nuances.</p>
 
+            <h3>How Long Out-of-State Service Takes</h3>
+            <p>Interstate service runs on a slower clock than in-state work. Expect the first attempt within 3 to 7 business days after the assignment reaches a server in the target state, with completion in about 5 to 14 business days for a cooperative recipient. Rush coordination can cut the first attempt to 24 to 48 hours where a local server has capacity. Rural areas, states with few servers, and severe weather stretch all of that, so build in extra time instead of betting the 180-day deadline on a best case.</p>
+            <p>The most common interstate mistakes are assuming Oklahoma rules apply everywhere, hiring an unlicensed server in a state that requires licensing, and filing an affidavit that satisfies the target state but gets rejected by an Oklahoma court for missing elements. Have the out-of-state return of service reviewed against your own court&apos;s standards before you file it.</p>
+
             <h3>Coordination Between Jurisdictions</h3>
             <p>Successful interstate service often requires coordination between Oklahoma counsel and professionals in the target state. Experienced process serving companies maintain networks of licensed servers across the country, enabling seamless cross-border service while ensuring compliance with both jurisdictions&apos; requirements.</p>
 

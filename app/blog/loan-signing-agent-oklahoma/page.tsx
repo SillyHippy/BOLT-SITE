@@ -276,7 +276,7 @@ export default function LoanSigningAgentOklahoma() {
               </table>
             </div>
 
-            <p>Mobile notary services (non-loan-signing) start at $25 per act plus travel — see our <Link href="/blog/mobile-notary-tulsa-guide">mobile notary Tulsa guide</Link> for that breakdown. For comparison with all Oklahoma notary fees, see <Link href="/blog/oklahoma-notary-fees-guide">our notary fees guide</Link>.</p>
+            <p>Mobile notary services (non-loan-signing) start at $25 per act plus travel — see our <Link href="/blog/mobile-notary-tulsa-guide">mobile notary Tulsa guide</Link> for that breakdown. For comparison with all Oklahoma notary fees, see <Link href="/blog/how-much-does-notary-cost-oklahoma">our notary fees guide</Link>.</p>
 
             <h2>How a Typical Oklahoma Closing Goes</h2>
             <ol>
@@ -326,7 +326,7 @@ export default function LoanSigningAgentOklahoma() {
                 <h3 className="font-bold text-gray-900 group-hover:text-blue-600 transition-colors">Notary Services</h3>
                 <p className="text-gray-600 text-sm mt-2">Mobile notary, RON, hospital visits, and after-hours appointments.</p>
               </Link>
-              <Link href="/blog/oklahoma-notary-fees-guide" className="bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:border-blue-200 hover:shadow-md transition-all group">
+              <Link href="/blog/how-much-does-notary-cost-oklahoma" className="bg-white rounded-xl p-6 shadow-sm border border-gray-100 hover:border-blue-200 hover:shadow-md transition-all group">
                 <h3 className="font-bold text-gray-900 group-hover:text-blue-600 transition-colors">Oklahoma Notary Fees Guide</h3>
                 <p className="text-gray-600 text-sm mt-2">$5 cap, RON max, travel fees, and surcharges explained.</p>
               </Link>

@@ -127,7 +127,7 @@ export default function BlogPost() {
         <section className="bg-white rounded-lg shadow-sm p-6 mb-8">
           <h2 className="text-2xl font-semibold mb-4">Step 5: What If the Person Avoids Service?</h2>
           <p className="mb-4">One of the most frustrating challenges in any legal case is when a defendant actively avoids being served. Whether they are hiding, refusing to answer the door, or constantly evading attempts, this situation requires a strategic approach and professional persistence.</p>
-          <p className="mb-4">The first response to an elusive defendant is increased attempt frequency and strategic timing. A professional process server will vary the days and times of attempts to catch the defendant off guard. Early morning attempts before work, evening attempts after dinner, and weekend attempts when people are more likely to be home can all be effective. At Just Legal Solutions, our <Link href="/blog/someone-avoids-being-served-oklahoma-options" className="text-blue-600 hover:underline">strategies for serving evasive defendants</Link> include stakeouts, surveillance-based attempts, and coordination with information about the defendant\'s routine.</p>
+          <p className="mb-4">The first response to an elusive defendant is increased attempt frequency and strategic timing. A professional process server will vary the days and times of attempts to catch the defendant off guard. Early morning attempts before work, evening attempts after dinner, and weekend attempts when people are more likely to be home can all be effective. At Just Legal Solutions, our <Link href="/blog/can-you-avoid-being-served-oklahoma" className="text-blue-600 hover:underline">strategies for serving evasive defendants</Link> include stakeouts, surveillance-based attempts, and coordination with information about the defendant\'s routine.</p>
           <p className="mb-4">If multiple diligent attempts at the known address are unsuccessful, your process server should research alternative addresses. This may include checking property records, searching for recent address changes, verifying employment locations, and reviewing any available public records. Sometimes a defendant who has moved can be located with a bit of investigative work.</p>
           <p className="mb-4">When personal service truly cannot be achieved despite diligent effort, Oklahoma courts allow you to pursue alternative service methods. Your attorney can file a motion with the court requesting permission for substituted service, service by certified mail, or service by publication. The court will require documented evidence of all attempts made by your process server, which is why thorough documentation from the beginning is so critical.</p>
           <p className="mb-4">Remember that time is of the essence. Under Oklahoma\'s <Link href="/blog/oklahoma-180-day-rule-service-process" className="text-blue-600 hover:underline">180-day rule (12 O.S. 2004)</Link>, service must be completed within 180 days of filing. If you are dealing with an evasive defendant, the sooner you engage a professional process server with experience in difficult services, the more time you have to exhaust all options before the deadline.</p>
@@ -149,7 +149,7 @@ export default function BlogPost() {
             <li><Link href="/blog/complete-guide-to-hiring-process-server-oklahoma" className="text-blue-600 hover:underline">The Complete Guide to Hiring a Process Server in Oklahoma (2026)</Link></li>
             <li><Link href="/process-serving-mistakes-guide" className="text-blue-600 hover:underline">Common Process Serving Mistakes in Oklahoma and How to Avoid Them</Link></li>
             <li><Link href="/blog/oklahoma-180-day-rule-service-process" className="text-blue-600 hover:underline">Understanding Oklahoma&apos;s 180-Day Rule for Service of Process</Link></li>
-            <li><Link href="/blog/someone-avoids-being-served-oklahoma-options" className="text-blue-600 hover:underline">What to Do When Someone Avoids Being Served in Oklahoma</Link></li>
+            <li><Link href="/blog/can-you-avoid-being-served-oklahoma" className="text-blue-600 hover:underline">What to Do When Someone Avoids Being Served in Oklahoma</Link></li>
           </ul>
         </section>
 
@@ -158,7 +158,7 @@ export default function BlogPost() {
           <h2 className="text-2xl font-semibold mb-4">Related Oklahoma Resources</h2>
           <ul className="list-disc pl-6 space-y-2 text-gray-700">
             <li><Link href="/blog/serve-out-of-state-defendant-oklahoma" className="text-blue-600 hover:underline">Serving Out-of-State Defendants in Oklahoma Cases</Link></li>
-            <li><Link href="/blog/certified-mail-vs-personal-service-oklahoma" className="text-blue-600 hover:underline">Certified Mail vs Personal Service in Oklahoma</Link></li>
+            <li><Link href="/blog/process-server-vs-certified-mail-oklahoma" className="text-blue-600 hover:underline">Certified Mail vs Personal Service in Oklahoma</Link></li>
             <li><Link href="/blog/how-to-hire-a-process-server-oklahoma" className="text-blue-600 hover:underline">How to Hire a Process Server in Oklahoma</Link></li>
           </ul>
         </section>

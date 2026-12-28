@@ -399,6 +399,16 @@ export default function BlogPost() {
               the situation and ensure your rights are protected.
             </li>
           </ol>
+          <p className="mb-4">
+            If the calls keep coming, ignoring them does not stall the lawsuit.
+            Repeated unanswered calls typically lead to in-person attempts at
+            known addresses, and if personal delivery keeps failing, other
+            methods Oklahoma law allows, such as leaving documents with a
+            qualifying adult at your residence. Advance calls are also rare in
+            evasive-defendant or time-sensitive cases for exactly this reason;
+            they show up more often in routine civil matters where the goal is
+            quick, low-friction service.
+          </p>
         </section>
 
         {/* Section 9 */}
@@ -451,7 +461,7 @@ export default function BlogPost() {
           <ul className="list-disc pl-6 space-y-2 text-gray-700">
             <li>
               <Link
-                href="/blog/someone-avoids-being-served-oklahoma-options"
+                href="/blog/can-you-avoid-being-served-oklahoma"
                 className="text-blue-600 hover:underline"
               >
                 Someone Avoiding Being Served? Oklahoma Options
@@ -475,7 +485,7 @@ export default function BlogPost() {
             </li>
             <li>
               <Link
-                href="/blog/become-licensed-process-server-oklahoma"
+                href="/blog/become-process-server-oklahoma"
                 className="text-blue-600 hover:underline"
               >
                 How to Become a Licensed Process Server in Oklahoma
@@ -488,7 +498,7 @@ export default function BlogPost() {
         <section className="bg-white rounded-lg shadow-sm p-6 mb-8">
           <h2 className="text-2xl font-semibold mb-4">Related Oklahoma Resources</h2>
           <ul className="list-disc pl-6 space-y-2 text-gray-700">
-            <li><Link href="/blog/certified-mail-vs-personal-service-oklahoma" className="text-blue-600 hover:underline">Certified Mail vs Personal Service in Oklahoma</Link></li>
+            <li><Link href="/blog/process-server-vs-certified-mail-oklahoma" className="text-blue-600 hover:underline">Certified Mail vs Personal Service in Oklahoma</Link></li>
             <li><Link href="/blog/how-to-hire-a-process-server-oklahoma" className="text-blue-600 hover:underline">How to Hire a Process Server in Oklahoma</Link></li>
             <li><Link href="/blog/how-to-serve-a-subpoena-oklahoma" className="text-blue-600 hover:underline">How to Serve a Subpoena in Oklahoma</Link></li>
           </ul>

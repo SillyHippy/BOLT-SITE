@@ -416,7 +416,7 @@ export default function NowataProcessServer() {
                   <ul className="space-y-2">
                     <li><Link href="/law-firm-services" className="text-blue-600 hover:underline">Law Firm Services</Link></li>
                     <li><Link href="/weekend-emergency" className="text-blue-600 hover:underline">Emergency Process Service</Link></li>
-                    <li><Link href="/seo/eviction-notice-process-server" className="text-blue-600 hover:underline">Eviction Notice Service</Link></li>
+                    <li><Link href="/eviction-notice-service" className="text-blue-600 hover:underline">Eviction Notice Service</Link></li>
                     <li><Link href="/contact" className="text-blue-600 hover:underline">Contact Us</Link></li>
                     <li><Link href="/seo/what-is-a-process-server" className="text-blue-600 hover:underline">What is a Process Server?</Link></li>
                   </ul>

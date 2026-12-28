@@ -6,7 +6,7 @@ const liveDir = 'c:\\Users\\ianna\\OneDrive\\Desktop\\GitHub\\BOLT-SITE\\app\\bl
 const queueDir = 'c:\\Users\\ianna\\OneDrive\\Desktop\\GitHub\\BOLT-SITE\\content\\blog-queue\\app\\blog';
 
 const newLiveSlugs = [
-    'ai-skip-tracing-finding-evasive-defendants-oklahoma',
+    'ai-skip-tracing-guide-oklahoma',
     'automation-streamlines-legal-document-workflow-oklahoma',
     'calendar-management-court-deadline-tracking-virtual-support-oklahoma',
     'client-portals-legal-services-secure-document-access-oklahoma',

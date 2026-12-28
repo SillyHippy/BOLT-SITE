@@ -208,6 +208,9 @@ export default function BlogPost() {
           <p className="mb-4">
             If you encounter someone offering legal advice or document preparation services without being a licensed attorney, you can report the matter to the Oklahoma Bar Association or the Oklahoma Secretary of State's office. Protecting consumers from UPL is one reason Oklahoma maintains clear boundaries between notarial and legal services.
           </p>
+          <p className="mb-4">
+            Watch out for the "notario publico" trap as well. In much of Latin America, a notario is a fully trained lawyer, and some people here exploit that confusion to sell legal services they have no license to give, often to immigrant communities. Oklahoma law bars non-attorneys from using titles that imply legal authority. It is also worth knowing that the two roles can live in one person: many attorneys hold notary commissions, and when they notarize they follow the same rules as any other notary, including never notarizing their own signature or a transaction where they represent one of the parties.
+          </p>
         </section>
 
         {/* Section 8: Common Situations Requiring Both */}

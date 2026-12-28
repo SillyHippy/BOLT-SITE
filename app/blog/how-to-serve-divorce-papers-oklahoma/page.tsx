@@ -555,6 +555,9 @@ export default function HowToServeDivorcePapersOklahoma() {
               When filing for divorce in a county other than where your spouse currently resides — for example, filing in Tulsa County while your spouse has relocated to Wagoner, Creek, or Okmulgee County — service must be accomplished in the county where your spouse actually lives or can be found. Just Legal Solutions coordinates multi-county service across a single case, so geographic complications do not create additional barriers for clients.
             </p>
             <p>
+              Tulsa-specific notes: a Tulsa County divorce petition is filed at the Tulsa County District Court at 500 S. Denver Avenue, and cases with minor children require extra paperwork on top of the petition and summons: a parenting plan, child support computation worksheets, and proof that both parents completed the mandatory parenting education course. One timing detail that surprises people: the 90-day waiting period in cases with children runs from the filing date, not the service date, so a spouse who is hard to find may be served weeks later while the waiting period is already partly or fully elapsed. During that window the court may also enter temporary orders covering custody, support, and use of marital property until the final decree.
+            </p>
+            <p>
               For clients in the Tulsa metropolitan area, Glenpool, Broken Arrow, Jenks, Owasso, and surrounding communities, same-day and next-day service attempts are available in most situations. Review our service areas page for county-specific coverage details.
             </p>
 

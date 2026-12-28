@@ -175,7 +175,7 @@ export default function BlogPost() {
         <section className="bg-white rounded-lg shadow-sm p-6 mb-8">
           <h2 className="text-2xl font-semibold mb-4">Related Articles</h2>
           <ul className="list-disc pl-6 space-y-2 text-gray-700">
-            <li><Link href="/blog/types-legal-documents-process-server-deliver" className="text-blue-600 hover:underline">Types of Legal Documents a Process Server Can Deliver</Link></li>
+            <li><Link href="/blog/what-documents-can-process-server-deliver-oklahoma" className="text-blue-600 hover:underline">Types of Legal Documents a Process Server Can Deliver</Link></li>
             <li><Link href="/blog/understanding-proof-of-service-oklahoma" className="text-blue-600 hover:underline">Understanding Proof of Service: Why Your Case Depends On It</Link></li>
             <li><Link href="/blog/how-to-serve-legal-papers-oklahoma-step-by-step" className="text-blue-600 hover:underline">How to Serve Legal Papers in Oklahoma: Step-by-Step</Link></li>
             <li><Link href="/blog/electronic-service-process-oklahoma-eservice" className="text-blue-600 hover:underline">Electronic Service of Process in Oklahoma: eService Guide</Link></li>
@@ -187,7 +187,7 @@ export default function BlogPost() {
           <h2 className="text-2xl font-semibold mb-4">Related Oklahoma Resources</h2>
           <ul className="list-disc pl-6 space-y-2 text-gray-700">
             <li><Link href="/blog/serve-out-of-state-defendant-oklahoma" className="text-blue-600 hover:underline">Serving Out-of-State Defendants in Oklahoma Cases</Link></li>
-            <li><Link href="/blog/certified-mail-vs-personal-service-oklahoma" className="text-blue-600 hover:underline">Certified Mail vs Personal Service in Oklahoma</Link></li>
+            <li><Link href="/blog/process-server-vs-certified-mail-oklahoma" className="text-blue-600 hover:underline">Certified Mail vs Personal Service in Oklahoma</Link></li>
             <li><Link href="/blog/how-to-hire-a-process-server-oklahoma" className="text-blue-600 hover:underline">How to Hire a Process Server in Oklahoma</Link></li>
           </ul>
         </section>

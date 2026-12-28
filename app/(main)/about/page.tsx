@@ -277,10 +277,10 @@ export default function AboutPage() {
               We provide prompt, professional, and legally compliant delivery of all court documents. This includes civil summons and complaints, <Link href="/tulsa-process-server" className="text-blue-600 hover:text-blue-800">subpoenas</Link>, divorce papers, <Link href="/urgent-process-server" className="text-blue-600 hover:text-blue-800">restraining orders</Link>, and <Link href="/tulsa-process-server" className="text-blue-600 hover:text-blue-800">small claims documents</Link>.
             </p>
 
-            <h3 className="text-2xl font-semibold text-gray-800 mb-4">4. <Link href="/seo/eviction-notice-process-server" className="text-blue-600 hover:text-blue-800">Specialized Services for Landlords and Property Managers</Link></h3>
+            <h3 className="text-2xl font-semibold text-gray-800 mb-4">4. <Link href="/eviction-notice-service" className="text-blue-600 hover:text-blue-800">Specialized Services for Landlords and Property Managers</Link></h3>
 
             <p className="mb-6">
-              We offer fast and efficient service of <Link href="/seo/eviction-notice-process-server" className="text-blue-600 hover:text-blue-800">eviction notices (5-day and 30-day notices)</Link> and <Link href="/seo/legal-posting-process-server" className="text-blue-600 hover:text-blue-800">legal posting</Link>. Our rapid service helps landlords regain control of their properties faster, ensuring all actions are taken in strict accordance with state statutes.
+              We offer fast and efficient service of <Link href="/eviction-notice-service" className="text-blue-600 hover:text-blue-800">eviction notices (5-day and 30-day notices)</Link> and <Link href="/seo/legal-posting-process-server" className="text-blue-600 hover:text-blue-800">legal posting</Link>. Our rapid service helps landlords regain control of their properties faster, ensuring all actions are taken in strict accordance with state statutes.
             </p>
 
             <h3 className="text-2xl font-semibold text-gray-800 mb-4">5. <Link href="/courier-services-tulsa" className="text-blue-600 hover:text-blue-800">Secure Legal Courier Services</Link></h3>
