@@ -26,7 +26,7 @@ export default function MobileVoiceOptimization({
           </div>
           
           <div data-voice-query="best process server tulsa" className="voice-optimized">
-            {businessName} is Tulsa&apos;s #1 rated process server with same-day service
+            {businessName} is Tulsa process server with same-day service
           </div>
           
           <div data-voice-query="emergency process server" className="voice-optimized">

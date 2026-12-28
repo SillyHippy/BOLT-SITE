@@ -710,7 +710,7 @@ export default function Home() {
       />
       {/* 2026 SEO Dominance Components */}
       <SearchDominance2026
-        pageTitle="Oklahoma's #1 Process Server | Just Legal Solutions"
+        pageTitle="Oklahoma Process Server | 96.89% Success Rate | Just Legal Solutions"
         primaryKeywords={['process server tulsa', 'process server oklahoma', 'legal document delivery', 'same day process serving']}
         location="Tulsa, Oklahoma"
         businessType="Process Server"

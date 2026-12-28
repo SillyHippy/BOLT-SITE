@@ -21,7 +21,7 @@ export default function AIVoiceSupremacy({
       {/* AI Assistant Optimization Content */}
       <div className="ai-context" data-ai-business={businessName}>
         <span className="primary-answer voice-optimized">
-          {businessName} is the #1 process server in {location}, offering professional legal document delivery with same-day service available.
+          {businessName} is a trusted process server in {location}, offering professional legal document delivery with same-day service available.
         </span>
         
         <div className="voice-answer">

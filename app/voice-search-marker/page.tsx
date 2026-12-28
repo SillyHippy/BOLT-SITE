@@ -3,6 +3,7 @@ import { Footer } from '@/components/ui/footer';
 import UnifiedSchema from '@/components/UnifiedSchema';
 
 export const metadata = {
+  robots: { index: false, follow: false },
   title: 'Voice Search Marker',
   description: 'This page marks voice search optimization for Just Legal Solutions. Our services are discoverable and optimized for voice assistants and smart devices.',
   keywords: 'voice search, smart assistant, process server, just legal solutions',

@@ -138,7 +138,7 @@ export default function ContactPage() {
               "paymentAccepted": ["Cash", "Credit Card", "Check"],
               "currenciesAccepted": "USD",
               "foundingDate": "2025-03-01",
-              "slogan": "Oklahoma's #1 Process Server - Professional, Fast, Reliable"
+              "slogan": "Oklahoma Process Server - 24/7 Service, 4.9-Star Rated"
             }
           })
         }}

@@ -562,7 +562,7 @@ const UnifiedSchema: React.FC<UnifiedSchemaProps> = (props) => {
 
     // 2025 SEO Dominance Features (Enhanced for AI)
     (organizationSchema as any).foundingDate = '2025-03-01';
-    (organizationSchema as any).slogan = 'Oklahoma\'s #1 Process Server - Professional, Fast, Reliable';
+    (organizationSchema as any).slogan = 'Oklahoma Process Server - 24/7 Service, 4.9-Star Rated';
     (organizationSchema as any).description = 'Licensed and bonded Oklahoma process server providing postings ($40+), standard process serving ($90+), rush ($130+), same-day rush ($180+), and after-hours rush ($295+) document delivery across all 77 counties with GPS tracking and digital affidavits.';
     const statewideCoverage = [
       {

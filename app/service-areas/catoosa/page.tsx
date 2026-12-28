@@ -160,7 +160,7 @@ export default function CatoosaProcessServer() {
                   <div className="text-sm text-blue-100">Rush Available</div>
                 </div>
                 <div className="bg-white/10 backdrop-blur-sm rounded-lg p-4">
-                  <div className="text-2xl md:text-3xl font-bold text-blue-300">99.7%</div>
+                  <div className="text-2xl md:text-3xl font-bold text-blue-300">96.89%</div>
                   <div className="text-sm text-blue-100">Success Rate</div>
                 </div>
                 <div className="bg-white/10 backdrop-blur-sm rounded-lg p-4">

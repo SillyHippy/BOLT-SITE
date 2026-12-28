@@ -243,7 +243,7 @@ export default function TulsaCountyProcessServer() {
                   <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
                     <Award className="w-8 h-8 text-green-600" />
                   </div>
-                  <h3 className="text-2xl font-bold text-gray-900 mb-2">99.7% Success Rate</h3>
+                  <h3 className="text-2xl font-bold text-gray-900 mb-2">96.89% Success Rate</h3>
                   <p className="text-green-600 font-semibold mb-4">County-Wide Excellence</p>
                   <p className="text-gray-700">
                     Proven track record across all Tulsa County communities, from downtown Tulsa to rural areas

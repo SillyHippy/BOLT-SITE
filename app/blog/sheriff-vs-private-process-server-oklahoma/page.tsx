@@ -124,7 +124,7 @@ export default function SheriffVsPrivateProcessServerOklahoma() {
           </h1>
         <div className="bg-green-50 border-2 border-green-300 p-4 rounded-lg mb-6">
           <h2 className="text-lg font-bold text-green-900 mb-2">Quick Answer</h2>
-          <p className="text-gray-800"><strong>Oklahoma sheriffs charge $25–$50 per attempt with limited hours and jurisdiction</strong>; private process servers like Just Legal Solutions offer <strong>faster turnaround, 24/7 service, statewide coverage, and GPS verification</strong>. Private servers are bonded and licensed under 12 O.S. § 158.1. Call <strong>(539) 367-6832</strong>.</p>
+          <p className="text-gray-800"><strong>Oklahoma sheriff's offices typically charge about $50 per case, with limited hours and jurisdiction</strong>; private process servers like Just Legal Solutions offer <strong>faster turnaround, 24/7 service, statewide coverage, and GPS verification</strong>. Private servers are bonded and licensed under 12 O.S. § 158.1. Call <strong>(539) 367-6832</strong>.</p>
         </div>
 
 

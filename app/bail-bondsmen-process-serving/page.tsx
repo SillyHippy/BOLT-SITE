@@ -542,7 +542,7 @@ export default function BailBondsmenProcessServingPage() {
                     href="/contact"
                     className="flex items-center justify-center gap-2 w-full px-4 py-3 bg-white border border-gray-300 text-gray-900 rounded-lg font-semibold hover:border-rose-400 hover:text-rose-700 transition"
                   >
-                    joseph@justlegalsolutions.org
+                    info@justlegalsolutions.org
                   </a>
                 </div>
                 <p className="text-xs text-gray-500 mt-4 text-center">

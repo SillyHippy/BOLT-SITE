@@ -185,7 +185,7 @@ const personSchema = {
     areaServed: 'US-OK',
     availableLanguage: 'English',
   },
-  email: 'joseph@justlegalsolutions.org',
+  email: 'info@justlegalsolutions.org',
   telephone: '+1-539-367-6832',
 };
 
@@ -376,7 +376,7 @@ export default function JosephIannazziPage() {
                     className="flex items-center gap-2 px-4 py-3 bg-white border border-gray-300 text-gray-900 rounded-lg font-semibold hover:border-blue-400 hover:text-blue-700 transition"
                   >
                     <Mail className="w-5 h-5" aria-hidden="true" />
-                    <span>joseph@justlegalsolutions.org</span>
+                    <span>info@justlegalsolutions.org</span>
                   </a>
                 </div>
 

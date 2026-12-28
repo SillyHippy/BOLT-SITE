@@ -578,7 +578,7 @@ export default function ProcessServingForInsuranceCompanies() {
                 <div>
                   <h2 className="text-2xl font-bold text-gray-900 mb-3">Client Success: Statewide Subrogation Service</h2>
                   <p className="text-gray-700 mb-4">
-                    When a Tulsa insurance carrier needed service on 12 claimants across 5 Oklahoma counties for a subrogation case, our <Link href="/gps-tracked-process-serving" className="text-blue-600 hover:text-blue-800 underline">GPS-verified process servers</Link> completed all 12 serves within 8 business days with a 100% success rate, providing court-ready <Link href="/affidavit-of-service" className="text-blue-600 hover:text-blue-800 underline">affidavits of service</Link> for each. See our <Link href="/blog/how-to-serve-a-subpoena-oklahoma" className="text-blue-600 hover:text-blue-800 underline">subpoena service guide</Link> for more on multi-party service strategy.
+                    When a Tulsa insurance carrier needed service on 12 claimants across 5 Oklahoma counties for a subrogation case, our <Link href="/gps-tracked-process-serving" className="text-blue-600 hover:text-blue-800 underline">GPS-verified process servers</Link> completed all 12 serves within 8 business days with a 96.89% success rate, providing court-ready <Link href="/affidavit-of-service" className="text-blue-600 hover:text-blue-800 underline">affidavits of service</Link> for each. See our <Link href="/blog/how-to-serve-a-subpoena-oklahoma" className="text-blue-600 hover:text-blue-800 underline">subpoena service guide</Link> for more on multi-party service strategy.
                   </p>
                   <div className="flex flex-wrap gap-6 text-sm">
                     <div className="flex items-center gap-2">
@@ -595,7 +595,7 @@ export default function ProcessServingForInsuranceCompanies() {
                     </div>
                     <div className="flex items-center gap-2">
                       <CheckCircle className="w-5 h-5 text-green-500" />
-                      <span className="font-semibold text-gray-800">100% success rate</span>
+                      <span className="font-semibold text-gray-800">96.89% success rate</span>
                     </div>
                   </div>
                   <p className="text-sm text-gray-500 italic mt-4">Details generalized for client confidentiality.</p>

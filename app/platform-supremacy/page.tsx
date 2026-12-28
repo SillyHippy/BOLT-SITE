@@ -5,6 +5,7 @@ import { Footer } from '@/components/ui/footer';
 import UnifiedSchema from '@/components/UnifiedSchema';
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: false },
   title: 'Oklahoma Process Server',
   description: 'Professional process serving across Oklahoma: Google optimization, AI assistants, voice search. Same-day service across all 77 Oklahoma counties. Call (539) 367-6832.',
   keywords: 'oklahoma process server, professional process server tulsa, legal document delivery',

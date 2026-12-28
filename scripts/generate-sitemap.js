@@ -92,8 +92,6 @@ function generateSitemap() {
 
   // URLs to exclude (redirect pages, internal tools, utility pages)
   const excludeUrls = [
-    '/faq', // Redirects to /ultimate-guide-process-serving-oklahoma
-    '/faq/', // Trailing slash variant
     '/services', // Redirects to /pricing
     '/services/', // Trailing slash variant
     // 2026-12-27 cost-guide consolidation (301 → keeper /blog/process-serving-cost-guide-oklahoma or /pricing)
