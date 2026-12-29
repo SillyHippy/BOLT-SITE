@@ -6808,6 +6808,42 @@
       },
       "warnings": [],
       "mode": "published"
+    },
+    {
+      "slug": "divorce-papers-served-oklahoma-tulsa",
+      "title": "Getting Divorced in Tulsa? How Divorce Papers Are Served",
+      "category": "Notary Services",
+      "releasedAt": "2026-12-29T21:40:42.055Z",
+      "releaseDate": "2026-12-29",
+      "quality": {
+        "words": 3431,
+        "headings": 21,
+        "paragraphs": 40
+      },
+      "images": {
+        "referenced": [],
+        "copiedBySlugCount": 0
+      },
+      "warnings": [],
+      "mode": "published"
+    },
+    {
+      "slug": "become-licensed-process-server-oklahoma",
+      "title": "How to Become a Licensed Process Server in Oklahoma",
+      "category": "Process Serving",
+      "releasedAt": "2026-12-29T21:40:42.057Z",
+      "releaseDate": "2026-12-29",
+      "quality": {
+        "words": 3016,
+        "headings": 32,
+        "paragraphs": 37
+      },
+      "images": {
+        "referenced": [],
+        "copiedBySlugCount": 0
+      },
+      "warnings": [],
+      "mode": "published"
     }
   ],
   "failures": [
