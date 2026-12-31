@@ -6844,6 +6844,44 @@
       },
       "warnings": [],
       "mode": "published"
+    },
+    {
+      "slug": "in-state-vs-out-of-state-service-process-oklahoma",
+      "title": "In-State vs Out-of-State Service of Process: Oklahoma Attorney Guide",
+      "category": "Notary Services",
+      "releasedAt": "2026-12-31T21:15:36.626Z",
+      "releaseDate": "2026-12-31",
+      "quality": {
+        "words": 3164,
+        "headings": 24,
+        "paragraphs": 42
+      },
+      "images": {
+        "referenced": [],
+        "copiedBySlugCount": 0
+      },
+      "warnings": [
+        "FAQ answers short: 1 answers under 20 words"
+      ],
+      "mode": "published"
+    },
+    {
+      "slug": "common-process-serving-mistakes-oklahoma",
+      "title": "10 Common Process Serving Mistakes That Can Ruin Your Case",
+      "category": "Process Serving",
+      "releasedAt": "2026-12-31T21:15:36.628Z",
+      "releaseDate": "2026-12-31",
+      "quality": {
+        "words": 3456,
+        "headings": 18,
+        "paragraphs": 40
+      },
+      "images": {
+        "referenced": [],
+        "copiedBySlugCount": 0
+      },
+      "warnings": [],
+      "mode": "published"
     }
   ],
   "failures": [
